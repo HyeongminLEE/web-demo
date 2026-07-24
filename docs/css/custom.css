@@ -1,0 +1,25 @@
+/* Change this value to update the site-wide page background. */
+:root {
+  --site-background: #ffffff;
+}
+
+body {
+  background-color: var(--site-background);
+}
+
+/* Keep the News date selector as the only monospace text on the site. */
+body,
+button,
+.button,
+input,
+select,
+textarea,
+code,
+kbd,
+pre,
+samp,
+var,
+.monospace,
+.message {
+  font-family: Inter, Arial, sans-serif;
+}

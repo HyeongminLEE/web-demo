@@ -2,6 +2,7 @@
 <html lang="en-us">
 
 <head>
+ <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&family=Roboto+Mono:wght@400&display=swap" rel="stylesheet">
  
 <script async src="https://www.googletagmanager.com/gtag/js?id=UA-108616338-2"></script>
 <script>
@@ -11,7 +12,7 @@
 
   gtag('config', 'UA-108616338-2');
 </script>
-  <meta name="generator" content="Hugo 0.40.1" />
+  <meta name="generator" content="Hugo 0.133.0">
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -31,23 +32,12 @@
   <meta name="author" content="newpixcom">
 
 
-  <meta property="og:title" content="Research Area" />
-<meta property="og:description" content="" />
-<meta property="og:type" content="website" />
-<meta property="og:url" content="http://mvp.yonsei.ac.kr/research/" />
-
-
-
-
-
-
-
-
-
-
-
-
-
+  <meta property="og:url" content="http://mvp.yonsei.ac.kr/research/">
+  <meta property="og:site_name" content="MVP LAB">
+  <meta property="og:title" content="Research Area">
+  <meta property="og:description" content="3D Vision / ADASImage / Video ProcessingHuman AnalysisVisual Surveillance3D Vision / ADAS[top]Image / Video Processing[top]Human Analysis[top]Visual Surveillance[top]">
+  <meta property="og:locale" content="en_us">
+  <meta property="og:type" content="website">
 
   
 
@@ -57,9 +47,7 @@
   
   
   
-  
-  
-  <link href="http://mvp.yonsei.ac.kr/research/index.xml" rel="alternate" type="application/rss+xml" title="MVP LAB" /> 
+  <link href="/research/index.xml" rel="alternate" type="application/rss&#43;xml" title="MVP LAB" /> 
 
   <link rel="canonical" href="http://mvp.yonsei.ac.kr/research/">  
 
@@ -98,15 +86,42 @@
       <ul>
        
        
-    <li><a href="/members/" >Members</a></li>
     
-    <li><a href="/research/"  class="active">Research</a></li>
+    <li class="members-menu has-submenu">
+      <a href="/members/students/" aria-expanded="false" >Members</a>
+      <ul class="nav-submenu" hidden>
+        <li><a href="/professor/">Professor</a></li>
+        <li><a href="/members/students/">Students</a></li>
+        <li><a href="/members/alumni/">Alumni</a></li>
+      </ul>
+    </li>
     
-    <li><a href="/publications/" >Publications</a></li>
+    
+    
+    <li><a href="/research/" >Research</a></li>
+    
+    
+    
+    <li class="publications-menu has-submenu">
+      <a href="/publications/" aria-expanded="false" >Publications</a>
+      <ul class="nav-submenu" hidden>
+        <li><a href="/publications/">International Conference</a></li>
+        <li><a href="/publications-int-conf/">International Journal</a></li>
+        <li><a href="/publications-dom/">Domestic Publication</a></li>
+        <li><a href="/publications-int-pat/">International Patent</a></li>
+        <li><a href="/publications-dom-pat/">Domestic Patent</a></li>
+        <li><a href="/publications-std/">Standardization</a></li>
+      </ul>
+    </li>
+    
+    
     
     <li><a href="/projects/" >Projects</a></li>
     
+    
+    
     <li><a href="/contact/" >Contact</a></li>
+    
     
       </ul>
     </nav>
@@ -116,6 +131,42 @@
       </ul>
     </nav>
   </div>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      document.querySelectorAll(".has-submenu").forEach(function (menu) {
+        var toggle = menu.firstElementChild;
+        var submenu = menu.querySelector(".nav-submenu");
+        var isMobile = function () {
+          return window.matchMedia("(max-width: 768px)").matches;
+        };
+        var setSubmenu = function (isOpen) {
+          submenu.hidden = !isOpen;
+          toggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
+        };
+        var showSubmenu = function () {
+          if (!isMobile()) setSubmenu(true);
+        };
+        var hideSubmenu = function () {
+          if (!isMobile()) setSubmenu(false);
+        };
+
+        menu.addEventListener("mouseenter", showSubmenu);
+        menu.addEventListener("mouseleave", hideSubmenu);
+        menu.addEventListener("focusin", showSubmenu);
+        menu.addEventListener("focusout", function () {
+          window.setTimeout(function () {
+            if (!menu.contains(document.activeElement)) hideSubmenu();
+          });
+        });
+        toggle.addEventListener("click", function (event) {
+          if (!isMobile()) return;
+
+          event.preventDefault();
+          setSubmenu(submenu.hidden);
+        });
+      });
+    });
+  </script>
  </header>
   <main>
 
@@ -127,7 +178,7 @@
 <style>
     .big-title{
         border-bottom: 2px solid;
-        font-size: 40px;
+        font-size: 25px;
         padding-bottom: 6px;
         font-weight: bold;
         text-align: center;
@@ -155,7 +206,6 @@
         width: 250px;
         }
 </style>
-
 <div id="action-buttons">
 <a class="button outline big" href="#adas" style="margin-bottom: 10px">3D Vision / ADAS</a>
 <a class="button outline big" href="#video" style="margin-bottom: 10px">Image / Video Processing</a>
@@ -163,11 +213,9 @@
 <a class="button outline big" href="#human">Human Analysis</a>
 <a class="button outline big" href="#vision">Visual Surveillance</a>
 </div>
-
-<p></br>
-<div class="big-title" id="adas">3D Vision / ADAS</div></p>
-
-<p><img alt="Baseline" width="" height="" src="/img_research/adas/1.JPG">
+</br>
+<div class="big-title" id="adas">3D Vision / ADAS</div>
+<img alt="Baseline" width="" height="" src="/img_research/adas/1.JPG">
 <img alt="Baseline" width="" height="" src="/img_research/adas/2.JPG">
 <img alt="Baseline" width="" height="" src="/img_research/adas/3.JPG">
 <!--<img alt="Baseline" width="" height="" src="/img_research/adas/4.JPG">-->
@@ -179,35 +227,30 @@
 <img alt="Baseline" width="" height="" src="/img_research/adas/10.JPG">
 <img alt="Baseline" width="" height="" src="/img_research/adas/11.JPG">
 <!--<img alt="Baseline" width="" height="" src="/img_research/adas/12.JPG">-->
-<a href="#top-of-page" id="teleport">[top]</a></p>
-
-<p></br>
+<a href="#top-of-page" id="teleport">[top]</a>
 </br>
 </br>
 </br>
-<div class="big-title" id="video">Image / Video Processing</div></p>
-
-<p><img alt="Baseline" width="" height="" src="/img_research/video/1.JPG">
+</br>
+<div class="big-title" id="video">Image / Video Processing</div>
+<img alt="Baseline" width="" height="" src="/img_research/video/1.JPG">
 <img alt="Baseline" width="" height="" src="/img_research/video/2.JPG">
 <img alt="Baseline" width="" height="" src="/img_research/video/3.JPG">
 <img alt="Baseline" width="" height="" src="/img_research/video/4.JPG">
 <img alt="Baseline" width="" height="" src="/img_research/video/5.JPG">
-<a href="#top-of-page" id="teleport">[top]</a></p>
-
-<p></br>
+<a href="#top-of-page" id="teleport">[top]</a>
 </br>
 </br>
 </br>
-<div class="big-title" id="human">Human Analysis</div></p>
-
-<p><img alt="Baseline" width="" height="" src="/img_research/human/1.JPG">
+</br>
+<div class="big-title" id="human">Human Analysis</div>
+<img alt="Baseline" width="" height="" src="/img_research/human/1.JPG">
 <img alt="Baseline" width="" height="" src="/img_research/human/2.JPG">
 <img alt="Baseline" width="" height="" src="/img_research/human/3.JPG">
 <img alt="Baseline" width="" height="" src="/img_research/human/4.JPG">
 <img alt="Baseline" width="" height="" src="/img_research/human/5.JPG">
-<a href="#top-of-page" id="teleport">[top]</a></p>
-
-<p></br>
+<a href="#top-of-page" id="teleport">[top]</a>
+</br>
 </br>
 </br>
 </br>
@@ -217,8 +260,7 @@
 <img alt="Baseline" width="" height="" src="/img_research/vision/3.JPG">
 <img alt="Baseline" width="" height="" src="/img_research/vision/4.JPG">
 <img alt="Baseline" width="" height="" src="/img_research/vision/5.JPG">
-<img alt="Baseline" width="" height="" src="/img_research/vision/6.JPG"></p>
-
+<img alt="Baseline" width="" height="" src="/img_research/vision/6.JPG">
 <p><a href="#top-of-page" id="teleport">[top]</a></p>
 
 </div>

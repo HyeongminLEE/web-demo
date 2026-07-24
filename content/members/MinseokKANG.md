@@ -1,6 +1,6 @@
 +++
 title = "Minseok Kang"
-description = "M.S/Ph.D 4th"
+description = "M.S/Ph.D"
 weight = 340
 draft = false
 toc = true
@@ -18,7 +18,7 @@ bref = "/members/MinseokKANG.jpg"
             <ul class="member_info">
                 <li style="font-size: 18px"><b>Research Area</b>
                     <ul class="interest">
-                        <li style="margin-bottom: 5px">TBD</li>
+                        <li style="margin-bottom: 5px">Video Understanding</li>
                     </ul>
                 </li>
                 <li style="font-size: 18px"><b>E-mail</b>
@@ -26,9 +26,13 @@ bref = "/members/MinseokKANG.jpg"
                         <li style="margin-bottom: 5px">louis0503@yonsei.ac.kr</li>
                     </ul>
                 </li>
+                <li style="font-size: 18px"><b>Links</b>
+                    <ul class="interest">
+                        <li style="margin-bottom: 5px"><a href="https://minseokii.github.io">Homepage</a></li>
+                        <li style="margin-bottom: 5px"><a href="https://github.com/minseokii">Github</a></li>
+                    </ul>
+                </li>
             </ul>
-
-
          </td>
     </tr>
 </table>

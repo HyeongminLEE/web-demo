@@ -2,6 +2,7 @@
 <html lang="en-us">
 
 <head>
+ <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&family=Roboto+Mono:wght@400&display=swap" rel="stylesheet">
  
 <script async src="https://www.googletagmanager.com/gtag/js?id=UA-108616338-2"></script>
 <script>
@@ -11,7 +12,7 @@
 
   gtag('config', 'UA-108616338-2');
 </script>
-  <meta name="generator" content="Hugo 0.40.1" />
+  <meta name="generator" content="Hugo 0.133.0">
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -30,34 +31,23 @@
   <meta name="author" content="newpixcom">
 
 
-  <meta property="og:title" content="Welcome to Kube" />
-<meta property="og:description" content="This article is just a demo post and shows you the style of common used elements writing in pure markdown without HTML code." />
-<meta property="og:type" content="article" />
-<meta property="og:url" content="http://mvp.yonsei.ac.kr/blog/welcome/" />
-
-
-
-<meta property="article:published_time" content="2017-03-02T21:56:55&#43;01:00"/>
-
-<meta property="article:modified_time" content="2017-03-02T21:56:55&#43;01:00"/>
-
-
-
-
-
-
-
-
-
-
+  <meta property="og:url" content="http://mvp.yonsei.ac.kr/blog/welcome/">
+  <meta property="og:site_name" content="MVP LAB">
+  <meta property="og:title" content="Welcome to Kube">
+  <meta property="og:description" content="This article is just a demo post and shows you the style of common used elements writing in pure markdown without HTML code.">
+  <meta property="og:locale" content="en_us">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="blog">
+    <meta property="article:published_time" content="2017-03-02T21:56:55+01:00">
+    <meta property="article:modified_time" content="2017-03-02T21:56:55+01:00">
+    <meta property="article:tag" content="Markdown">
+    <meta property="article:tag" content="Example">
 
   
 
 
 
 
-  
-  
   
   
   
@@ -99,15 +89,42 @@
       <ul>
        
        
-    <li><a href="/members/" >Members</a></li>
+    
+    <li class="members-menu has-submenu">
+      <a href="/members/students/" aria-expanded="false" >Members</a>
+      <ul class="nav-submenu" hidden>
+        <li><a href="/professor/">Professor</a></li>
+        <li><a href="/members/students/">Students</a></li>
+        <li><a href="/members/alumni/">Alumni</a></li>
+      </ul>
+    </li>
+    
+    
     
     <li><a href="/research/" >Research</a></li>
     
-    <li><a href="/publications/" >Publications</a></li>
+    
+    
+    <li class="publications-menu has-submenu">
+      <a href="/publications/" aria-expanded="false" >Publications</a>
+      <ul class="nav-submenu" hidden>
+        <li><a href="/publications/">International Conference</a></li>
+        <li><a href="/publications-int-conf/">International Journal</a></li>
+        <li><a href="/publications-dom/">Domestic Publication</a></li>
+        <li><a href="/publications-int-pat/">International Patent</a></li>
+        <li><a href="/publications-dom-pat/">Domestic Patent</a></li>
+        <li><a href="/publications-std/">Standardization</a></li>
+      </ul>
+    </li>
+    
+    
     
     <li><a href="/projects/" >Projects</a></li>
     
+    
+    
     <li><a href="/contact/" >Contact</a></li>
+    
     
       </ul>
     </nav>
@@ -117,22 +134,52 @@
       </ul>
     </nav>
   </div>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      document.querySelectorAll(".has-submenu").forEach(function (menu) {
+        var toggle = menu.firstElementChild;
+        var submenu = menu.querySelector(".nav-submenu");
+        var isMobile = function () {
+          return window.matchMedia("(max-width: 768px)").matches;
+        };
+        var setSubmenu = function (isOpen) {
+          submenu.hidden = !isOpen;
+          toggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
+        };
+        var showSubmenu = function () {
+          if (!isMobile()) setSubmenu(true);
+        };
+        var hideSubmenu = function () {
+          if (!isMobile()) setSubmenu(false);
+        };
+
+        menu.addEventListener("mouseenter", showSubmenu);
+        menu.addEventListener("mouseleave", hideSubmenu);
+        menu.addEventListener("focusin", showSubmenu);
+        menu.addEventListener("focusout", function () {
+          window.setTimeout(function () {
+            if (!menu.contains(document.activeElement)) hideSubmenu();
+          });
+        });
+        toggle.addEventListener("click", function (event) {
+          if (!isMobile()) return;
+
+          event.preventDefault();
+          setSubmenu(submenu.hidden);
+        });
+      });
+    });
+  </script>
  </header>
   <main>
 <div class="push-center" itemscope itemtype="http://schema.org/BlogPosting">
     
-<meta itemprop="name" content="Welcome to Kube">
-<meta itemprop="description" content="This article is just a demo post and shows you the style of common used elements writing in pure markdown without HTML code.">
-
-
-<meta itemprop="datePublished" content="2017-03-02T21:56:55&#43;01:00" />
-<meta itemprop="dateModified" content="2017-03-02T21:56:55&#43;01:00" />
-<meta itemprop="wordCount" content="634">
-
-
-
-<meta itemprop="keywords" content="markdown,example," />
-
+  <meta itemprop="name" content="Welcome to Kube">
+  <meta itemprop="description" content="This article is just a demo post and shows you the style of common used elements writing in pure markdown without HTML code.">
+  <meta itemprop="datePublished" content="2017-03-02T21:56:55+01:00">
+  <meta itemprop="dateModified" content="2017-03-02T21:56:55+01:00">
+  <meta itemprop="wordCount" content="634">
+  <meta itemprop="keywords" content="Markdown,Example">
 <div id="hero">
     <h1 itemprop="headline">  Welcome to Kube</h1>
     
@@ -153,68 +200,54 @@
 <div id="post-box">
 <div id="post" itemprop="articleBody">
     
-    
-
-<h1 id="welcome-to-kube-an-open-source-documentation-like-theme-for-hugo">Welcome to Kube – an open source documentation like theme for Hugo</h1>
-
+    <h1 id="welcome-to-kube--an-open-source-documentation-like-theme-for-hugo">Welcome to Kube – an open source documentation like theme for Hugo</h1>
 <p>Hi there and welcome to kube - my two theme for the static site generator <a href="https://gohugo.io/">hugo</a>. kube is open source and can be found on <a href="https://kube.elemnts.org/">kube</a>. This article is just a demo post and shows you the style of common used elements.</p>
-
 <p>Bear claw danish chocolate lollipop soufflé jelly. Apple pie chocolate cake
 jelly-o icing bonbon. Gingerbread pastry fruitcake muffin chocolate bar
 cheesecake. Sugar plum bonbon bonbon lemon drops gummies.</p>
-
-<h2 id="inline-text-styles-a-link-http-kube-elemnts-org">Inline 🦄  Text Styles <a href="http://kube.elemnts.org">a link</a></h2>
-
+<h2 id="inline---text-styles-a-linkhttpkubeelemntsorg">Inline 🦄  Text Styles <a href="http://kube.elemnts.org">a link</a></h2>
 <p>Chocolate tiramisu pastry <a href="http://zutrinken.com">a link</a> cotton candy sesame snaps. Dessert cake chocolate bar <strong>a bold part</strong> sugar plum bonbon 🐓💨 marshmallow lollipop toffee soufflé. Donut caramels chocolate bar. Oat cake cookie <mark>a marked part</mark> cheesecake donut. Jelly-o <code>&lt;some&gt; $code</code> marzipan cake. Bonbon sesame snaps chocolate <em>an italic part</em> oat cake pudding sweet roll caramels bonbon. Soufflé muffin 👻 gummies sugar plum dessert bonbon bear claw. Sweet ice cream jujubes. Marzipan sugar plum pastry chocolate <kbd>⌘</kbd>+<kbd>A</kbd> bar fruitcake. Lollipop lollipop brownie.</p>
-
-<h2 id="ordered-unordered-lists">Ordered &amp; Unordered Lists</h2>
-
+<h2 id="ordered--unordered-lists">Ordered &amp; Unordered Lists</h2>
 <p>Cake jelly-o chocolate cake sugar plum carrot cake lollipop bonbon. Jelly beans pudding oat cake pie.</p>
-
 <ul>
 <li>Jelly beans pudding oat cake pie.</li>
 <li>Cupcake cupcake oat cake candy lemon</li>
 <li>Drops marzipan icing. Dessert topping croissant fruitcake sesame snaps cotton candy sweet danish</li>
 <li>Sweet roll sweet sugar plum donut
-
 <ul>
 <li>Bear claw gingerbread cake donut chocolate bar</li>
 <li>Topping cake fruitcake fruitcake</li>
-</ul></li>
+</ul>
+</li>
 <li>Ice cream icing chupa chups cupcake jelly-o candy</li>
 <li>Croissant jujubes topping tart soufflé pudding
-
 <ul>
 <li>Cheesecake caramels icing</li>
 <li>Cake jelly-o chocolate cake sugar plum carrot cake lollipop bonbon</li>
-</ul></li>
 </ul>
-
+</li>
+</ul>
 <p>Ice cream icing chupa chups cupcake jelly-o candy. Croissant jujubes topping tart soufflé pudding. Cheesecake caramels icing.</p>
-
 <ol>
 <li>Drops marzipan icing. Dessert topping croissant fruitcake sesame snaps cotton candy sweet danish</li>
+</ol>
+<ul>
 <li>Sweet roll sweet sugar plum donut
-
 <ul>
 <li>Bear claw gingerbread cake donut chocolate bar</li>
 <li>Topping cake fruitcake fruitcake</li>
-</ul></li>
+</ul>
+</li>
+</ul>
+<ol start="3">
 <li>Ice cream icing chupa chups cupcake jelly-o candy</li>
 </ol>
-
 <p>Liquorice marshmallow sweet macaroon. Cotton candy pastry ice cream fruitcake tiramisu jelly beans dragée.</p>
-
 <dl><dt>Ice cream</dt><dd>icing chupa chups cupcake jelly-o candy. Croissant jujubes topping tart soufflé pudding</dd><dt>Cake</dt><dd>Jelly beans pudding oat cake pie</dd><dt>Drops marzipan icing</dt><dd>Cake jelly-o chocolate cake sugar plum carrot cake lollipop</dd></dl>
-
 <p>Soufflé tart topping gummi bears jujubes lollipop ice cream pudding. Apple pie jelly-o powder powder sweet.</p>
-
 <p>Cake soufflé icing gingerbread topping jujubes. Chocolate cake pudding sweet biscuit cake. Soufflé tart topping gummi bears jujubes lollipop ice cream pudding. Apple pie jelly-o powder powder sweet. Halvah chocolate bar cotton candy sugar plum cake.</p>
-
 <h2 id="tables-blockquotes-and-codeblocks">Tables, Blockquotes and Codeblocks</h2>
-
 <p>Apple pie chocolate cake jelly-o icing bonbon. Gingerbread pastry fruitcake muffin chocolate bar cheesecake. Sugar plum bonbon bonbon lemon drops gummies.</p>
-
 <table>
 <thead>
 <tr>
@@ -222,46 +255,34 @@ cheesecake. Sugar plum bonbon bonbon lemon drops gummies.</p>
 <th>WMYN</th>
 </tr>
 </thead>
-
 <tbody>
 <tr>
 <td>Red</td>
 <td>Cyan</td>
 </tr>
-
 <tr>
 <td>Green</td>
 <td>Magenta</td>
 </tr>
-
 <tr>
 <td>Yellow</td>
 <td>Black</td>
 </tr>
 </tbody>
 </table>
-
 <p>Brownie oat cake tart caramels croissant lollipop pastry soufflé lemon drops. Cotton candy pastry ice cream fruitcake tiramisu jelly beans dragée.</p>
-
 <blockquote>
 <p>Jelly beans dessert toffee caramels brownie ice cream croissant chupa chups liquorice. Danish sweet roll croissant. Powder sugar plum powder danish wafer cake.</p>
-
 <p>Candy jelly beans jujubes muffin. Bear claw danish chocolate lollipop soufflé jelly.</p>
 </blockquote>
-
 <p>Cake soufflé icing gingerbread topping jujubes. Chocolate cake pudding sweet biscuit cake. Soufflé tart topping gummi bears jujubes lollipop ice cream pudding.</p>
-
 <p>Apple pie jelly-o powder powder sweet. Halvah chocolate bar cotton candy sugar plum cake. Liquorice marshmallow sweet macaroon.</p>
-
 <pre><code>&lt;blockquote&gt;
     &lt;p&gt;For example.&lt;/p&gt;
 &lt;/blockquote&gt;
 </code></pre>
-
 <p>Macaroon jelly toffee cheesecake muffin lollipop dragée cake gummies. Cotton candy biscuit cupcake. Cupcake chupa chups carrot cake. Chocolate bar donut gummies wafer pastry sesame snaps oat cake.</p>
-
-<hr />
-
+<hr>
 <p>Apple pie chocolate cake jelly-o icing bonbon. Gingerbread pastry fruitcake muffin chocolate bar cheesecake. Sugar plum bonbon bonbon lemon drops gummies. Brownie oat cake tart caramels croissant lollipop pastry soufflé lemon drops. Jelly beans dessert toffee caramels brownie ice cream croissant chupa chups liquorice. Danish sweet roll croissant. Powder sugar plum powder danish wafer cake. Candy jelly beans jujubes muffin. Bear claw danish chocolate lollipop soufflé jelly.</p>
 
 
@@ -302,10 +323,10 @@ cheesecake. Sugar plum bonbon bonbon lemon drops gummies.</p>
     2 Mar, 2017
   </time>
   
-    in <span itemprop="articleSection"><a href="/categories/general/">general</a></span>
+    in <span itemprop="articleSection">&lt;a href=&#34;/categories/general/&#34;&gt;general&lt;/a&gt;</span>
   
   
-    and tagged <a href="/tags/example/">example</a> and <a href="/tags/markdown/">markdown</a>
+    and tagged &lt;a href=&#34;/tags/example/&#34;&gt;example&lt;/a&gt; and &lt;a href=&#34;/tags/markdown/&#34;&gt;markdown&lt;/a&gt;
   
   using <span itemprop="wordCount">634</span> words.
 </p>

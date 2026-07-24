@@ -1,15 +1,1129 @@
 {{ define "title"}} {{ .Title}} {{end}}
 {{ define "header"}} {{ partial "header" .}} {{end}}
-
 {{ define "main" }}
 
-<div id="hero" class="wrap">
-  <h1 id="top-of-page">{{.Title }}</h1>
-</div>
+
+<span id="top-of-page" aria-hidden="true"></span>
 <div id="kube-pub">
-{{.Content}}
+
+
+<style>
+    .paper-title{
+        margin-bottom: 0;
+        color: black;
+        font-size: 17px;
+        }
+    .paper-author{
+        font-size: 15px;
+        }
+    #teleport{
+        text-decoration: none;
+        color: #3794de;
+        display: block;
+        text-align: right;
+        font-size: 19px;
+        }
+    #teleport:hover{
+        text-decoration: none;
+        font-weight: bold;
+        color: #3794de;
+        display: block;
+        text-align: right;
+        }
+    .button{
+        width: 250px;
+        }
+    .author{
+        color: #313439;
+        text-decoration: none;
+        }
+    .author:hover{
+        color: #313439;
+        text-decoration: underline;
+        }
+    .publication-archive {
+        margin-top: 32px;
+        }
+    .publication-archive summary {
+        cursor: pointer;
+        color: #313439;
+        font-size: 20px;
+        font-weight: bold;
+        }
+    .publication-archive[open] summary {
+        margin-bottom: 15px;
+        }
+</style>
+
+
+
+      <h2 id="h2-style-font-size-35px-international-conference-h2">
+        <h2 style="font-size: 35px;">International Conference</h2>
+      </h2>
+
+      <p><br />
+        <h3 style="border-bottom: 2px solid; font-size: 25px;">2026</h3>
+      </p>
+      
+      <h5 class="paper-title">
+        Revisiting Weakly-Supervised Video Scene Graph Generation via Pair Affinity Learning
+      </h5>
+      <div class="paper-author">
+        Minseok Kang, Minhyeok Lee, Minjung Kim, Jungho Lee, Donghyeong Kim, Sungmin Woo, Inseok Jeon, Sangyoun Lee
+      </div>
+      <span style="font-size: 16px"><em> European Conference on Computer Vision (<b>ECCV</b>)</em>, 2026.</span>
+      <span style="font-size: 15px">
+        [<a href="https://arxiv.org/pdf/2603.21559">Paper</a>] [<a href="https://github.com/minseokii/PAWS">Code</a>]
+      </span>
+      </p>
+
+      <h5 class="paper-title">
+        MoRGS: Efficient Per-Gaussian Motion Reasoning for Streamable Dynamic 3D Scenes
+      </h5>
+      <div class="paper-author">
+        Wonjoon Lee, Sungmin Woo, Donghyeong Kim, Jungho Lee, Sangheon Park, Sangyoun Lee
+      </div>
+      <span style="font-size: 16px"><em> Computer Vision and Pattern Recognition (<b>CVPR</b>)</em>, 2026.</span>
+      <span style="font-size: 15px">
+        [<a href="https://arxiv.org/pdf/2603.25042">Paper</a>] [<a href="https://github.com/LeeWonJoon9868/MoRGS">Code</a>] [<a href="https://leewonjoon9868.github.io/MoRGS/">Project Page</a>]
+      </span>
+      </p>
+
+      <h5 class="paper-title">
+        SwiftVGGT: A Scalable Visual Geometry Grounded Transformer for Large-Scale Scenes
+      </h5>
+      <div class="paper-author">
+        Jungho Lee, Minhyeok Lee, Sunghun Yang, Minseok Kang, Sangyoun Lee
+      </div>
+      <span style="font-size: 16px"><em> Computer Vision and Pattern Recognition (<b>CVPR</b> Findings)</em>, 2026.</span>
+      <span style="font-size: 15px">
+        [<a href="https://arxiv.org/pdf/2511.18290">Paper</a>] [<a href="https://github.com/Jho-Yonsei/SwiftVGGT">Code</a>] [<a href="https://jho-yonsei.github.io/SwiftVGGT/">Project Page</a>]
+      </span>
+      </p>
+
+      <h5 class="paper-title">
+        Seen-to-Scene: Keep the Seen, Generate the Unseen for Video Outpainting
+      </h5>
+      <div class="paper-author">
+        Inseok Jeon, Minhyeok Lee, Seunghoon Lee, Minseok Kang, Suhwan Cho, Sangyoon Lee
+      </div>
+      <span style="font-size: 16px"><em> Computer Vision and Pattern Recognition (<b>CVPR</b> Findings)</em>, 2026.</span>
+      <span style="font-size: 15px">
+        [<a href="https://arxiv.org/pdf/2604.14648">Paper</a>] [<a href="https://github.com/InSeokJeon/Seen_to_Scene">Code</a>]
+      </span>
+      </p>
+
+      <h5 class="paper-title">
+        Cross Pseudo Labeling for Weakly Supervised Video Anomaly Detection
+      </h5>
+      <div class="paper-author">
+        Dayeon Lee*, Donghyeong Kim*, Chaewon Park, Sungmin Woo, Sangyoun Lee
+      </div>
+      <span style="font-size: 16px"><em> International Conference on Acoustics, Speech, and Signal Processing (<b>ICASSP</b>)</em>, 2026.</span>
+      <span style="font-size: 15px">
+        [<a href="https://arxiv.org/pdf/2602.17077">Paper</a>] [<a href="https://github.com/eastbrother87/CPLVAD">Code</a>]
+      </span>
+      </p>
+
+      <h5 class="paper-title">
+        Class-Aware Queries for Robust Multi-View 3D Object Detection
+      </h5>
+      <div class="paper-author">
+        Chaeyeon Sung, Sungmin Woo, Sangyoun Lee
+      </div>
+      <span style="font-size: 16px"><em> International Conference on Robotics and Automation (<b>ICRA</b>)</em>, 2026.</span>
+      </p>
+
+
+      <h5 class="paper-title">
+        MonoCLUE: Object-Aware Clustering Enhances Monocular 3D Object Detection
+      </h5>
+      <div class="paper-author">
+        Sunghun Yang, Minhyeok Lee, Jungho Lee, Sangyoun Lee
+      </div>
+      <span style="font-size: 16px"><em>The Association for the Advancement of Artificial Intelligence (<b>AAAI</b>)</em>, 2026.</span>
+      <span style="font-size: 15px">
+        [<a href="https://arxiv.org/pdf/2511.07862">Paper</a>] [<a href="https://github.com/SungHunYang/MonoCLUE">Code</a>]
+      </span>
+      </p>
+
+
+      <p><br />
+        <h3 style="border-bottom: 2px solid; font-size: 25px;">2025</h3>
+      </p>
+
+
+      <h5 class="paper-title">
+        DualFocus: Depth from Focus with Spatio-Focal Dual Variational Constraints
+      </h5>
+      <div class="paper-author">
+        Sungmin Woo, Sangyoun Lee
+      </div>
+      <span style="font-size: 16px"><em> Neural Information Processing Systems (<b>NeurIPS</b>)</em>, 2025.</span>
+      <span style="font-size: 15px">
+        [<a href="https://arxiv.org/pdf/2509.21992">Paper</a>]
+      </span>
+      </p>
+
+      <h5 class="paper-title">
+        Empower Words: DualGround for Structured Phrase and Sentence-Level Temporal Grounding
+      </h5>
+      <div class="paper-author">
+        Minseok Kang, Minhyeok Lee, Minjung Kim, Donghyeong Kim, Sangyoun Lee
+      </div>
+      <span style="font-size: 16px"><em> Neural Information Processing Systems (<b>NeurIPS</b>)</em>, 2025.</span>
+      <span style="font-size: 15px">
+        [<a href="https://arxiv.org/pdf/2510.20244">Paper</a>]
+      </span>
+      </p>
+
+      <h5 class="paper-title">
+        CoMoGaussian: Continuous Motion-Aware Gaussian Splatting from Motion-Blurred Images
+      </h5>
+      <div class="paper-author">
+        Jungho Lee, Donghyeong Kim, Dogyoon Lee, Suhwan Cho, Minhyeok Lee, Wonjoon Lee, Taeoh Kim, Dongyoon Wee, Sangyoun Lee
+      </div>
+      <span style="font-size: 16px"><em> International Conference on Computer Vision (<b>ICCV</b>)</em>, 2025.</span>
+      <span style="font-size: 15px">
+        [<a href="https://arxiv.org/pdf/2503.05332">Paper</a>] [<a href="https://github.com/Jho-Yonsei/CoMoGaussian">Code</a>] [<a href="https://jho-yonsei.github.io/CoMoGaussian/">Project Page</a>]
+      </span>
+      </p>
+      
+
+      <h5 class="paper-title">SMURF: Continuous Dynamics for Motion-Deblurring Radiance Fields</h5>
+      <div class="paper-author">
+        Jungho Lee, Dogyoon Lee, Minhyeok Lee, Donghyung Kim, Sangyoun Lee
+      </div>
+      <span style="font-size: 16px"><em> Computer Vision and Pattern Recognition (<b>CVPR</b> Workshops)</em>, 2025.</span>
+      <span style="font-size: 15px">
+        [<a href="https://arxiv.org/pdf/2403.07547">Paper</a>] [<a href="https://github.com/Jho-Yonsei/SMURF">Code</a>] [<a href="https://jho-yonsei.github.io/SMURF/">Project Page</a>]
+      </span>
+      </p>
+
+      <h5 class="paper-title">
+        CoCoGaussian: Leveraging Circle of Confusion for Gaussian Splatting from Defocused Images
+      </h5>
+      <div class="paper-author">
+        Jungho Lee, Suhwan Cho, Taeoh Kim, Ho-Deok Jang, Minhyeok Lee, Geonho Cha, Dongyoon Wee, Dogyoon Lee, Sangyoun Lee
+      </div>
+      <span style="font-size: 16px"><em> Computer Vision and Pattern Recognition (<b>CVPR</b>)</em>, 2025.</span>
+      <span style="font-size: 15px">
+        [<a href="https://arxiv.org/pdf/2412.16028">Paper</a>] [<a href="https://github.com/Jho-Yonsei/CoCoGaussian">Code</a>] [<a href="https://jho-yonsei.github.io/CoCoGaussian/">Project Page</a>]
+      </span>
+      </p>
+
+      <h5 class="paper-title">
+        <span style="color: royalblue; font-weight: bold;">[Oral]</span> Effective SAM Combination for Open-Vocabulary Semantic Segmentation
+      </h5>
+      <div class="paper-author">
+        Minhyeok Lee, Suhwan Cho, Jungho Lee, Sunghun Yang, Heeseung Choi, Ig-Jae Kim, Sangyoun Lee
+      </div>
+      <span style="font-size: 16px"><em> Computer Vision and Pattern Recognition (<b>CVPR</b>)</em>, 2025.</span>
+      <span style="font-size: 15px">
+        [<a href="https://arxiv.org/pdf/2411.14723">Paper</a>]
+      </span>
+      </p>
+
+      <h5 class="paper-title">
+        Elevating Flow-Guided Video Inpainting with Reference Generation
+      </h5>
+      <div class="paper-author">
+        Suhwan Cho, Seoung Wug Oh, Sangyoun Lee, Joon-Young Lee
+      </div>
+      <span style="font-size: 16px"><em> The Association for the Advancement of Artificial Intelligence (<b>AAAI</b>)</em>, 2025.</span>
+      <span style="font-size: 15px">
+        [<a href="https://arxiv.org/pdf/2412.08975">Paper</a>] [<a href="https://github.com/suhwan-cho/rgvi">Code</a>]
+      </span>
+      </p>
+
+      <h5 class="paper-title">
+        Video Diffusion Models are Strong Video Inpainter
+      </h5>
+      <div class="paper-author">
+        Minhyeok Lee, Suhwan Cho, Chajin Shin, Jungho Lee, Sunghun Yang, Sangyoun Lee
+      </div>
+      <span style="font-size: 16px"><em> The Association for the Advancement of Artificial Intelligence (<b>AAAI</b>)</em>, 2025.</span>
+      <span style="font-size: 15px">
+        [<a href="https://arxiv.org/pdf/2408.11402">Paper</a>] [<a href="https://github.com/Hydragon516/FFF-VDI">Code</a>]
+      </span>
+      </p>
+
+
+      <p><br />
+        <h3 style="border-bottom: 2px solid; font-size: 25px;">2024</h3>
+      </p>
+
+
+      <p>
+        <h5 class="paper-title">Towards Multi-Domain Learning for Generalizable Video Anomaly Detection</h5>
+        <div class="paper-author">
+          MyeongAh Cho, Taeoh Kim, Minho Shim, Dongyoon Wee, Sangyoun Lee
+        </div>
+        <span style="font-size: 16px"><em>Neural Information Processing Systems (<b>NeurIPS</b>)</em>, 2024.</span>
+        <span style="font-size: 15px">
+          [<a href="https://proceedings.neurips.cc/paper_files/paper/2024/file/59eb2d8ce0e4830f80780f7f78c67dec-Paper-Conference.pdf">Paper</a>]
+        </span>
+        </p>
+
+        <h5 class="paper-title">FIMP: Future Interaction Modeling for Multi-Agent Motion Prediction</h5>
+        <div class="paper-author">
+          Sungmin Woo, Minjung Kim, Donghyeong Kim, Sungjun Jang, Sangyoun Lee
+        </div>
+        <span style="font-size: 16px"><em>International Conference on Robotics and Automation (<b>ICRA</b>)</em>, 2024.</span>
+        <span style="font-size: 15px">
+          [<a href="https://arxiv.org/pdf/2401.16189">Paper</a>]
+        </span>  
+        </p>
+
+        <h5 class="paper-title">ProDepth: Boosting Self-Supervised Multi-Frame Monocular Depth with Probabilistic Fusion</h5>
+        <div class="paper-author">
+          Sungmin Woo*, Wonjoon Lee*, Woo Jin Kim, Dogyoon Lee, Sangyoun Lee
+        </div>
+        <span style="font-size: 16px"><em>European Conference on Computer Vision (<b>ECCV</b>)</em>, 2024.</span>
+        <span style="font-size: 15px">
+          [<a href="https://arxiv.org/pdf/2407.09303">Paper</a>] [<a href="https://github.com/Sungmin-Woo/ProDepth">Code</a>] [<a href="https://sungmin-woo.github.io/prodepth/">Project Page</a>]
+        </span>
+        </p>
+
+        <h5 class="paper-title">Guided Slot Attention for Unsupervised Video Object Segmentation</h5>
+        <div class="paper-author">
+          Minhyeok Lee, Suhwan Cho, Dogyoon Lee, Chaewon Park, Jungho Lee, Sangyoun Lee
+        </div>
+        <span style="font-size: 16px"><em>Computer Vision and Pattern Recognition (<b>CVPR</b>)</em>, 2024.</span>
+        <span style="font-size: 15px">
+          [<a href="https://arxiv.org/pdf/2303.08314">Paper</a>] [<a href="https://github.com/Hydragon516/GSANet">Code</a>]
+        </span>
+        </p>
+
+
+        <h5 class="paper-title">Dual Prototype Attention for Unsupervised Video Object Segmentation</h5>
+        <div class="paper-author">
+          Suhwan Cho*, Minhyeok Lee*, Seunghoon Lee, Dogyoon Lee, Heeseung Choi, Ig-Jae Kim, Sangyoun Lee
+        </div>
+        <span style="font-size: 16px"><em>Computer Vision and Pattern Recognition (<b>CVPR</b>)</em>, 2024.</span>
+        <span style="font-size: 15px">
+          [<a href="https://arxiv.org/pdf/2211.12036">Paper</a>] [<a href="https://github.com/Hydragon516/DPA">Code</a>]
+        </span>
+        </p>
+
+
+      <p><br />
+      <h3 style="border-bottom: 2px solid; font-size: 25px;">2023</h3>
+      </p>
+
+<!--      <p>-->
+<!--      <h5 class="paper-title">MSV-RGNN: Multi-Scale Voxel Graph Neural Network for 3D Object Detection</h5>-->
+<!--      <div class="paper-author"><a href="http://mvp.yonsei.ac.kr/members/wonjoonlee/" class="author">Wonjoon Lee</a>, <a-->
+<!--          href="http://mvp.yonsei.ac.kr/members/sungminwoo/" class="author">Sungmin Woo</a>, <a-->
+<!--          href="http://mvp.yonsei.ac.kr/members/donghyeongkim/" class="author">Donghyeong Kim</a>, <a-->
+<!--          href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a> </div>-->
+<!--      <em>IEEE International Conference on Image Processing (ICIP 2023)</em>, Oct. 2023</p>-->
+
+<!--      <p>-->
+<!--      <h5 class="paper-title">Adaptive Graph Convolution Module for Salient Object Detection</h5>-->
+<!--      <div class="paper-author"><a href="http://mvp.yonsei.ac.kr/members/youngwoolee/" class="author">Yongwoo Lee</a>,-->
+<!--        <a href="http://mvp.yonsei.ac.kr/members/minhyeoklee/" class="author">Minhyeok Lee</a>, <a-->
+<!--          href="http://mvp.yonsei.ac.kr/members/suhwancho/" class="author">Suhwan Cho</a>, <a-->
+<!--          href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a> </div>-->
+<!--      <em>IEEE International Conference on Image Processing (ICIP 2023)</em>, Oct. 2023</p>-->
+
+<!--      <p>-->
+<!--      <h5 class="paper-title">TSANET: Temporal and Scale Alignment for Unsupervised Video Object Segmentation</h5>-->
+<!--      <div class="paper-author"><a href="http://mvp.yonsei.ac.kr/members/seunghoonlee/" class="author">Seunghoon-->
+<!--          Lee</a>, <a href="http://mvp.yonsei.ac.kr/members/suhwancho/" class="author">Suhwan Cho</a>, <a-->
+<!--          href="http://mvp.yonsei.ac.kr/members/dogyoonlee/" class="author">Dogyoon Lee</a>, <a-->
+<!--          href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a> </div>-->
+<!--      <em>IEEE International Conference on Image Processing (ICIP 2023)</em>, Oct. 2023</p>-->
+
+      <p>
+      <h5 class="paper-title">Leveraging Spatio-Temporal Dependency for Skeleton-Based Action Recognition</h5>
+      <div class="paper-author">
+        Jungho Lee, Minhyeok Lee, Suhwan Cho, Sungmin Woo, Sungjun Jang, Sangyoun Lee
+      </div>
+      <span style="font-size: 16px"><em>International Conference on Computer Vision (<b>ICCV</b>)</em>, 2023.</span>
+      <span style="font-size: 15px">
+        [<a href="https://arxiv.org/pdf/2212.04761">Paper</a>]
+      </span>
+      </p>
+
+      <p>
+      <h5 class="paper-title">Hierarchically Decomposed Graph Convolutional Networks for Skeleton-Based Action Recognition</h5>
+      <div class="paper-author">
+        Jungho Lee, Minhyeok Lee, Dogyoon Lee, Sangyoun Lee
+      </div>
+      <span style="font-size: 16px"><em>International Conference on Computer Vision (<b>ICCV</b>)</em>, 2023.</span>
+      <span style="font-size: 15px">
+        [<a href="https://arxiv.org/pdf/2208.10741">Paper</a>] [<a href="https://github.com/Jho-Yonsei/HD-GCN/">Code</a>]
+      </span>
+      </p>
+
+      <p>
+      <h5 class="paper-title">Exploring Discontinuity for Video Frame Interpolation</h5>
+      <div class="paper-author">
+        Sangjin Lee*, Hyeongmin Lee*, Chajin Shin, Hanbin Son, Sangyoun Lee
+      </div>
+      <span style="font-size: 16px"><em>Computer Vision and Pattern Recognition (<b>CVPR</b>)</em>, 2023.</span>
+      <span style="font-size: 15px">
+        [<a href="https://arxiv.org/pdf/2202.07291">Paper</a>] [<a href="https://github.com/pandatimo/Exploring-Discontinuity-for-VFI">Code</a>]
+      </span>  
+      </p>
+
+      <p>
+      <h5 class="paper-title">DP-NeRF: Deblurred Neural Radiance Field with Physical Scene Priors</h5>
+      <div class="paper-author">
+        Dogyoon Lee, Minhyeok Lee, Chajin Shin, Sangyoun Lee
+      </div>
+      <span style="font-size: 16px"><em>Computer Vision and Pattern Recognition (<b>CVPR</b>)</em>, 2023.</span>
+      <span style="font-size: 15px">
+        [<a href="https://arxiv.org/pdf/2211.12046">Paper</a>] [<a href="https://github.com/dogyoonlee/DP-NeRF">Code</a>] [<a href="https://dogyoonlee.github.io/dpnerf/">Project Page</a>]
+      </span>
+      </p>
+
+      <p>
+      <h5 class="paper-title">Look Around for Anomalies: Weakly-supervised Anomaly Detection via Context-Motion Relational Learning</h5>
+      <div class="paper-author">
+        MyeongAh Cho, Minjung Kim, Sangwon Hwang, Chaewon Park, Kyungjae Lee, Sangyoun Lee
+      </div>
+      <span style="font-size: 16px"><em>Computer Vision and Pattern Recognition (<b>CVPR</b>)</em>, 2023.</span>
+      <span style="font-size: 15px">
+        [<a href="https://openaccess.thecvf.com/content/CVPR2023/papers/Cho_Look_Around_for_Anomalies_Weakly-Supervised_Anomaly_Detection_via_Context-Motion_Relational_CVPR_2023_paper.pdf">Paper</a>]
+      </span>
+      </p>
+
+<!--      <p>-->
+<!--      <h5 class="paper-title">FAPM: Fast Adaptive Patch Memory for Real-time Industrial Anomaly Detection</h5>-->
+<!--      <div class="paper-author"><a href="http://mvp.yonsei.ac.kr/members/donghyeongkim/" class="author">Donghyeong-->
+<!--          Kim</a>, <a href="http://mvp.yonsei.ac.kr/members/chaewonpark/" class="author">Chaewon Park</a>, <a-->
+<!--          href="http://mvp.yonsei.ac.kr/members/suhwancho/" class="author">Suhwan Cho</a>, <a-->
+<!--          href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>-->
+<!--      <em>IEEE International Conference on Acoustics, Speech &amp; Signal Processing (ICASSP 2023)</em>, Jun. 2023</p>-->
+
+<!--      <p>-->
+<!--      <h5 class="paper-title">Two-stream Decoder Feature Normality Estimating Network for Industrial Anomaly Detection-->
+<!--      </h5>-->
+<!--      <div class="paper-author"><a href="http://mvp.yonsei.ac.kr/members/chaewonpark/" class="author">Chaewon Park</a>,-->
+<!--        <a href="http://mvp.yonsei.ac.kr/members/minhyeoklee/" class="author">Minhyeok Lee</a>, <a-->
+<!--          href="http://mvp.yonsei.ac.kr/members/donghyeongkim/" class="author">Donghyeong Kim</a>, <a-->
+<!--          href="http://mvp.yonsei.ac.kr/members/suhwancho/" class="author">Suhwan Cho</a>, <a-->
+<!--          href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>-->
+<!--      <em>IEEE International Conference on Acoustics, Speech &amp; Signal Processing (ICASSP 2023)</em>, Jun. 2023</p>-->
+
+      <p>
+      <h5 class="paper-title">Exploring Temporally Dynamic Data Augmentation for Video Recognition</h5>
+      <div class="paper-author">
+        Taeoh Kim, Jinhyung Kim, Minho Shim, Sangdoo Yun, Myunggu Kang, Dongyoon Wee, Sangyoun Lee
+      </div>
+      <span style="font-size: 16px"><em>International Conference on Learning Representations (<b>ICLR</b>)</em>, 2023.</span>
+      <span style="font-size: 15px">
+        [<a href="https://arxiv.org/pdf/2206.15015">Paper</a>]
+      </span>
+      </p>
+
+      <p>
+      <h5 class="paper-title">Unsupervised Video Object Segmentation via Prototype Memory Network</h5>
+      <div class="paper-author">
+        Minhyeok Lee, Suhwan Cho, Seunghoon Lee, Chaewon Park, Sangyoun Lee
+      </div>
+      <span style="font-size: 16px"><em>Winter Conference on Applications of Computer Vision (<b>WACV</b>)</em>, 2023.</span>
+      <span style="font-size: 15px">
+        [<a href="https://arxiv.org/pdf/2209.03712">Paper</a>] [<a href="https://github.com/Hydragon516/PMN">Code</a>]
+      </span>
+      </p>
+
+      <p>
+      <h5 class="paper-title">Treating Motion as Option to Reduce Motion Dependency in Unsupervised Video Object Segmentation</h5>
+      <div class="paper-author">
+        Suhwan Cho, Heansung Lee, Minhyeok Lee, Chaewon Park, Sungjun Jang, Minjung Kim, Sangyoun Lee
+      </div>
+      <span style="font-size: 16px"><em>Winter Conference on Applications of Computer Vision (<b>WACV</b>)</em>, 2023.</span>
+      <span style="font-size: 15px">
+        [<a href="https://arxiv.org/pdf/2209.03138">Paper</a>] [<a href="https://github.com/suhwan-cho/TMO">Code</a>]
+      </span>  
+      </p>
+
+      <p>
+      <h5 class="paper-title">Feature Disentanglement Learning with Switching and Aggregation for Video-based Person Re-Identification</h5>
+      <div class="paper-author">
+        Minjung Kim, MyeongAh Cho, Sangyoun Lee
+      </div>
+      <span style="font-size: 16px"><em>Winter Conference on Applications of Computer Vision (<b>WACV</b>)</em>, 2023.</span>
+      <span style="font-size: 15px">
+        [<a href="https://arxiv.org/pdf/2212.09498">Paper</a>]
+      </span>
+      </p>
+
+
+      <p><br />
+        <h3 style="border-bottom: 2px solid; font-size: 25px;">2022</h3>
+      </p>
+
+
+      <p>
+      <h5 class="paper-title">Tackling Background Distraction in Video Object Segmentation</h5>
+      <div class="paper-author">
+        Suhwan Cho, Heansung Lee, Minhyeok Lee, Chaewon Park, Sungjun Jang, Minjung Kim, Sangyoun Lee
+      </div>
+      <span style="font-size: 16px"><em>European Conference on Computer Vision (<b>ECCV</b>)</em>, 2022.</span>
+      <span style="font-size: 15px">
+        [<a href="https://arxiv.org/pdf/2207.06953">Paper</a>] [<a href="https://github.com/suhwan-cho/TBD">Code</a>]
+      </span>
+      </p>
+
+      <p>
+      <h5 class="paper-title">Expanded Adaptive Scaling Normalization for End to End Image Compression</h5>
+      <div class="paper-author">
+        Chajin Shin, Hyeongmin Lee, Hanbin Son, Sangjin Lee, Dogyoon Lee, Sangyoun Lee
+      </div>
+      <span style="font-size: 16px"><em>European Conference on Computer Vision (<b>ECCV</b>)</em>, 2022.</span>
+      <span style="font-size: 15px">
+        [<a href="https://arxiv.org/pdf/2208.03049">Paper</a>] [<a href="https://github.com/ChajinShin/EASN">Code</a>]
+      </span>
+      </p>
+
+      <p>
+      <h5 class="paper-title">SPSN: Superpixel Prototype Sampling Network for RGB-D Salient Object Detection</h5>
+      <div class="paper-author">
+        Minhyeok Lee*, Chaewon Park*, Suhwan Cho, Sangyoun Lee
+      </div>
+      <span style="font-size: 16px"><em>European Conference on Computer Vision (<b>ECCV</b>)</em>, 2022.</span>
+      <span style="font-size: 15px">
+        [<a href="https://arxiv.org/pdf/2207.07898">Paper</a>] [<a href="https://github.com/Hydragon516/SPSN">Code</a>]
+      </span>  
+      </p>
+
+<!--      <p>-->
+<!--      <h5 class="paper-title">Detection-Identification Balancing Margin Loss for One-stage Multi-object Tracking</h5>-->
+<!--      <div class="paper-author"><a href="http://mvp.yonsei.ac.kr/members/heansunglee/" class="author">Heansung Lee</a>,-->
+<!--        <a href="http://mvp.yonsei.ac.kr/members/suhwancho/" class="author">Suhwan Cho</a>, <a-->
+<!--          href="http://mvp.yonsei.ac.kr/members/sungjunjang/" class="author">Sungjun Jang</a>, <a-->
+<!--          href="http://mvp.yonsei.ac.kr/members/jungholee/" class="author">Jungho Lee</a>, <a-->
+<!--          href="http://mvp.yonsei.ac.kr/members/sungminwoo/" class="author">Sungmin Woo</a>, <a-->
+<!--          href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>-->
+<!--      <em>IEEE International Conference on Image Processing (ICIP 2022)</em>, Oct. 2022</p>-->
+
+<!--      <p>-->
+<!--      <h5 class="paper-title">Saliency Detection via Global Context Enhanced Feature Fusion and Edge Weighted Loss</h5>-->
+<!--      <div class="paper-author"><a href="http://mvp.yonsei.ac.kr/members/chaewonpark/" class="author">Chaewon-->
+<!--          Park&midast;</a>, <a href="http://mvp.yonsei.ac.kr/members/minhyeoklee/" class="author">Minhyeok-->
+<!--          Lee&midast;</a>, <a href="http://mvp.yonsei.ac.kr/members/myeongAhcho/" class="author">MyeongAh Cho</a>, <a-->
+<!--          href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a> (&midast;Equal Contribution)</div>-->
+<!--      <em>IEEE International Conference on Image Processing (ICIP 2022)</em>, Oct. 2022</p>-->
+
+<!--      <p>-->
+<!--      <h5 class="paper-title">Superpixel Group-Correlation Network for Co-Saliency Detection</h5>-->
+<!--      <div class="paper-author"><a href="http://mvp.yonsei.ac.kr/members/minhyeoklee/" class="author">Minhyeok-->
+<!--          Lee&midast;</a>, <a href="http://mvp.yonsei.ac.kr/members/chaewonpark/" class="author">Chaewon-->
+<!--          Park&midast;</a>, <a href="http://mvp.yonsei.ac.kr/members/suhwancho/" class="author">Suhwan Cho</a>, <a-->
+<!--          href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a> (&midast;Equal Contribution)</div>-->
+<!--      <em>IEEE International Conference on Image Processing (ICIP 2022)</em>, Oct. 2022</p>-->
+
+<!--      <p>-->
+<!--      <h5 class="paper-title">Occluded Person Re-Identification via Relational Adaptive Feature Correction Learning</h5>-->
+<!--      <div class="paper-author"><a href="http://mvp.yonsei.ac.kr/members/minjungkim/" class="author">Minjung Kim</a>, <a-->
+<!--          href="http://mvp.yonsei.ac.kr/members/myeongahcho/" class="author">MyeongAh Cho</a>, <a-->
+<!--          href="http://mvp.yonsei.ac.kr/members/heansunglee/" class="author">Heansung Lee</a>, <a-->
+<!--          href="http://mvp.yonsei.ac.kr/members/suhwancho/" class="author">Suhwan Cho</a>, <a-->
+<!--          href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>-->
+<!--      <em>IEEE International Conference on Acoustics, Speech &amp; Signal Processing (ICASSP 2022)</em>, May. 2022</p>-->
+
+      <p>
+      <h5 class="paper-title">Pixel-Level Bijective Matching for Video Object Segmentation</h5>
+      <div class="paper-author">
+        Suhwan Cho, Heansung Lee, Minjung Kim, Sungjun Jang, Sangyoun Lee
+      </div>
+      <span style="font-size: 16px"><em>Winter Conference on Applications of Computer Vision (<b>WACV</b>)</em>, 2022.</span>
+      <span style="font-size: 15px">
+        [<a href="https://arxiv.org/pdf/2110.01644">Paper</a>] [<a href="https://github.com/suhwan-cho/BMVOS">Code</a>]
+      </span>  
+      </p>
+
+      <p>
+      <h5 class="paper-title">EdgeConv with Attention Module for Monocular Depth Estimation</h5>
+      <div class="paper-author">
+        Minhyeok Lee, Sangwon Hwang, Chaewon Park, Sangyoun Lee
+      </div>
+      <span style="font-size: 16px"><em>Winter Conference on Applications of Computer Vision (<b>WACV</b>)</em>, 2022.</span>
+      <span style="font-size: 15px">
+        [<a href="https://arxiv.org/pdf/2106.08615">Paper</a>]
+      </span>  
+      </p>
+
+      <p>
+      <h5 class="paper-title">Robust Lane Detection via Expanded Self Attention</h5>
+      <div class="paper-author">
+        Minhyeok Lee, Junhyeop Lee, Dogyoon Lee, Woo Jin Kim, Sangwon Hwang, Sangyoun Lee
+      </div>
+      <span style="font-size: 16px"><em>Winter Conference on Applications of Computer Vision (<b>WACV</b>)</em>, 2022.</span>
+      <span style="font-size: 15px">
+        [<a href="https://arxiv.org/abs/2102.07037">Paper</a>] [<a href="https://github.com/Hydragon516/ESA-official">Code</a>]
+      </span>  
+      </p>
+
+      <p>
+      <h5 class="paper-title">FastAno: Fast Anomaly Detection via Spatio-temporal Patch Transformation</h5>
+      <div class="paper-author">
+        Chaewon Park, MyeongAh Cho, Minhyeok Lee, Sangyoun Lee
+      </div>
+      <span style="font-size: 16px"><em>Winter Conference on Applications of Computer Vision (<b>WACV</b>)</em>, 2022.</span>
+      <span style="font-size: 15px">
+        [<a href="https://arxiv.org/pdf/2106.08613">Paper</a>] [<a href="https://github.com/codnjsqkr/FastAno_official">Code</a>]
+      </span>  
+      </p>
+
+
+      <p><br />
+        <h3 style="border-bottom: 2px solid; font-size: 25px;">2021</h3>
+      </p>
+
+      <!-- <p>
+      <h5 class="paper-title">3D Mesh Transformation System using Multi-Object Tracking for Augmented Reality Services
+      </h5>
+      <div class="paper-author">Young-Suk Yoon, <a href="http://mvp.yonsei.ac.kr/members/sangwonhwang/"
+          class="author">Sangwon Hwang</a>, <a href="http://mvp.yonsei.ac.kr/members/heansunglee/"
+          class="author">Heansung Lee</a>, <a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a>
+      </div>
+      <em>International Conference on ICT Convergence (ICTC 2021)</em>, Oct. 2021</p>
+
+      <p>
+      <h5 class="paper-title">Test-Time Adaptation for Out-of-Distributed Image Inpainting</h5>
+      <div class="paper-author"><a href="http://mvp.yonsei.ac.kr/members/chajinshin/" class="author">Chajin Shin</a>, <a
+          href="http://mvp.yonsei.ac.kr/members/taeohkim/" class="author">Taeoh Kim</a>, <a
+          href="http://mvp.yonsei.ac.kr/members/sangjinlee/" class="author">Sangjin Lee</a>, <a
+          href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+      <em>IEEE International Conference on Image Processing (ICIP 2021)</em>, Sep. 2021</p>
+
+      <p>
+      <h5 class="paper-title">A NIR-to-VIS Face Recognition via Part Adaptive and Relation Attention Module</h5>
+      <div class="paper-author"><a href="http://mvp.yonsei.ac.kr/members/rushuangxu/" class="author">Rushuang Xu</a>, <a
+          href="http://mvp.yonsei.ac.kr/members/myeongahcho/" class="author">MyeongAh Cho</a>, <a
+          href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+      <em>IEEE International Conference on Image Processing (ICIP 2021)</em>, Sep. 2021</p> -->
+
+      <p>
+      <h5 class="paper-title">Regularization Strategy for Point Cloud via Rigidly Mixed Sample</h5>
+      <div class="paper-author">
+        Dogyoon Lee, Jaeha Lee, Junhyeop Lee, Hyeongmin Lee, Minhyeok Lee, Sungmin Woo, Sangyoun Lee
+      </div>
+      <span style="font-size: 16px"><em>Computer Vision and Pattern Recognition (<b>CVPR</b>)</em>, 2021.</span>
+      <span style="font-size: 15px">
+        [<a href="https://arxiv.org/pdf/2102.01929">Paper</a>] [<a href="https://github.com/dogyoonlee/RSMix">Code</a>]
+      </span>  
+      </p>
+
+
+      <p><br />
+        <h3 style="border-bottom: 2px solid; font-size: 25px;">2020</h3>
+      </p>
+
+
+      <p>
+      <h5 class="paper-title">Learning Temporally Invariant and Localizable Features via Data Augmentation for Video Recognition</h5>
+      <div class="paper-author">
+        Taeoh Kim*, Hyeongmin Lee*, Myeongah Cho*, Hoseong Lee, Dong Heon Cho, Sangyoun Lee
+      </div>
+      <span style="font-size: 16px"><em>European Conference on Computer Vision (<b>ECCV</b> Workshops)</em>, 2020.</span>
+      <span style="font-size: 15px">
+        [<a href="https://arxiv.org/pdf/2008.05721">Paper</a>] [<a href="https://github.com/taeoh-kim/temporal_data_augmentation">Code</a>]
+      </span>  
+      </p>
+
+      <p>
+      <h5 class="paper-title">AdaCoF: Adaptive Collaboration of Flows for Video Frame Interpolation</h5>
+      <div class="paper-author">
+        Hyeongmin Lee, Taeoh Kim, Tae-young Chung, Daehyun Pak, Yuseok Ban, Sangyoun Lee
+      </div>
+      <span style="font-size: 16px"><em>Computer Vision and Pattern Recognition (<b>CVPR</b>)</em>, 2020.</span>
+      <span style="font-size: 15px">
+        [<a href="https://arxiv.org/pdf/1907.10244">Paper</a>] [<a href="https://github.com/HyeongminLEE/AdaCoF-pytorch">Code</a>]
+      </span>  
+      </p>
+
+      <br>
+      <details class="publication-archive">
+        <summary>Before 2020</summary>
+        <div class="publication-archive-content">
+      
+      <p><br />
+        <h3 style="border-bottom: 2px solid; font-size: 25px;">2019</h3>
+      </p>
+
+      <p>
+      <h5 class="paper-title">SF-CNN: A Fast Compresssion Artifacts Removal via Spatial-to-Frequency Convolutional
+        Neural Networks</h5>
+      <div class="paper-author"><a href="http://mvp.yonsei.ac.kr/members/taeohkim/" class="author">Taeoh Kim</a>, <a
+          href="http://mvp.yonsei.ac.kr/members/hyeongminlee/" class="author">Hyeongmin Lee</a>, <a
+          href="http://mvp.yonsei.ac.kr/members/hanbinson/" class="author">Hanbin Son</a>, <a
+          href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+      <em>IEEE International Conference on Image Processing (ICIP 2019)</em>, Sep. 2019</p>
+
+      <p>
+      <h5 class="paper-title">N-RPN: Hard Example Learning for Region Proposal Networks</h5>
+      <div class="paper-author"><a href="http://mvp.yonsei.ac.kr/members/myeongahcho/" class="author">Myeong Ah Cho</a>,
+        <a href="http://mvp.yonsei.ac.kr/members/taeyoungchung/" class="author">Tae-young Chung</a>, <a
+          href="http://mvp.yonsei.ac.kr/members/hyeongminlee/" class="author">Hyeongmin Lee</a>, <a
+          href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+      <em>IEEE International Conference on Image Processing (ICIP 2019)</em>, Sep. 2019</p>
+
+      <p>
+      <h5 class="paper-title">Face Landmark Detection using Gaussian Guided Regression Network</h5>
+      <div class="paper-author"><a href="http://mvp.yonsei.ac.kr/members/yongjulee/" class="author">Yongju Lee</a>, <a
+          href="http://mvp.yonsei.ac.kr/members/taeohkim/" class="author">Taeoh Kim</a>, <a
+          href="http://mvp.yonsei.ac.kr/members/taejaejeon/" class="author">Taejae Jeon</a>, <a
+          href="http://mvp.yonsei.ac.kr/members/hanbyeolbae/" class="author">Hanbyeol Bae</a>, <a
+          href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+      <em>International Technical Conference on Circuits/Systems, Computers and Communications (ITC-CSCC 2019)</em>,
+      Jun. 2019</p>
+
+      <p>
+      <h5 class="paper-title">Online Adaptation for Siamese-based Visual Object Tracking</h5>
+      <div class="paper-author"><a href="http://mvp.yonsei.ac.kr/members/heansunglee/" class="author">Heansung Lee</a>,
+        <a href="http://mvp.yonsei.ac.kr/members/myeongahcho/" class="author">Myeong Ah Cho</a>, <a
+          href="http://mvp.yonsei.ac.kr/members/taeyoungchung/" class="author">Tae-young Chung</a>, <a
+          href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+      <em>International Technical Conference on Circuits/Systems, Computers and Communications (ITC-CSCC 2019)</em>,
+      Jun. 2019</p>
+
+      <p>
+      <h5 class="paper-title">NIR-to-VIS Face Recognition via Embedding Relations and Coordinates of the Pairwise
+        Features</h5>
+      <div class="paper-author"><a href="http://mvp.yonsei.ac.kr/members/myeongahcho/" class="author">Myeong Ah Cho</a>,
+        <a href="http://mvp.yonsei.ac.kr/members/taeyoungchung/" class="author">Tae-young Chung</a>, <a
+          href="http://mvp.yonsei.ac.kr/members/taeohkim/" class="author">Taeoh Kim</a>, <a
+          href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+      <em>IAPR International Conference on Biometrics (ICB 2019)</em>, Jun. 2019</p>
+
+      <p>
+      <h5 class="paper-title">Moving Object Detection via Foreground and Background Segmentation</h5>
+      <div class="paper-author"><a href="http://mvp.yonsei.ac.kr/members/woojinkim/" class="author">Woojin Kim</a>, <a
+          href="http://mvp.yonsei.ac.kr/members/sangwonhwang/" class="author">Sangwon Hwang</a>, <a
+          href="http://mvp.yonsei.ac.kr/members/junhyeoplee/" class="author">Junhyeop Lee</a>, <a
+          href="http://mvp.yonsei.ac.kr/members/jaesungchoi/" class="author">Jaesung Choi</a>, <a
+          href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+      <em>International Conference on Electronics, Information and Communication (ICEIC 2019)</em>, Jan. 2019</p>
+
+      <p>
+      <h5 class="paper-title">Face Recognition using Ensemble of CNNs</h5>
+      <div class="paper-author"><a href="http://mvp.yonsei.ac.kr/members/hanbyeolbae/" class="author">Hanbyeol Bae</a>,
+        <a href="http://mvp.yonsei.ac.kr/members/yongjulee/" class="author">Yongju Lee</a>, <a
+          href="http://mvp.yonsei.ac.kr/members/taejaejeon/" class="author">Taejae Jeon</a>, <a
+          href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+      <em>International Conference on Electronics, Information and Communication (ICEIC 2019)</em>, Jan. 2019</p>
+
+      <p>
+      <h5 class="paper-title">Simple Calibration Method between RGBD Camera and Omnidirectional Camera</h5>
+      <div class="paper-author"><a href="http://mvp.yonsei.ac.kr/members/minkyulee/" class="author">Minkyu Lee</a>, <a
+          href="http://mvp.yonsei.ac.kr/members/jaesungchoi/" class="author">Jaesung Choi</a>, <a
+          href="http://mvp.yonsei.ac.kr/members/woojinkim/" class="author">Woojin Kim</a>, <a
+          href="http://mvp.yonsei.ac.kr/members/yongjulee/" class="author">Yongju Lee</a>, <a
+          href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+      <em>International Conference on Electronics, Information and Communication (ICEIC 2019)</em>, Jan. 2019</p>
+
+      <p><br />
+        <h3 style="border-bottom: 2px solid; font-size: 25px;">2018</h3>
+      </p>
+
+      <p>
+      <h5 class="paper-title">CollaboNet: Collaboration of Generative Models by Unsupervised Classification</h5>
+      <div class="paper-author"><a href="http://mvp.yonsei.ac.kr/members/hyeongminlee/" class="author">Hyeongmin
+          Lee</a>, <a href="http://mvp.yonsei.ac.kr/members/taeohkim/" class="author">Taeoh Kim</a>, <a
+          href="http://mvp.yonsei.ac.kr/members/eungyeolsong/" class="author">Eungyeol Song</a>, <a
+          href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+      <em>IEEE International Conference on Image Processing (ICIP 2018)</em>, Oct. 2018</p>
+
+      <p>
+      <h5 class="paper-title">Adaptive In-Loop Filtering for Ringing Artifact Reduction using Noise Level Prediction in
+        HEVC</h5>
+      <div class="paper-author"><a href="http://mvp.yonsei.ac.kr/members/hanbinson/" class="author">Hanbin Son</a>, <a
+          href="http://mvp.yonsei.ac.kr/members/changhyunpark/" class="author">Changhyun Park</a>, <a
+          href="http://mvp.yonsei.ac.kr/members/taeohkim/" class="author">Taeoh Kim</a>, <a
+          href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+      <em>International Conference on Electronics, Information and Communication (ICEIC 2018)</em>, Jan. 2018</p>
+
+      <p>
+      <h5 class="paper-title">Compressed Video Noise Sensitivity Analysis for Blocking Artifact Reduction</h5>
+      <div class="paper-author"><a href="http://mvp.yonsei.ac.kr/members/changhyunpark/" class="author">Changhyun
+          Park</a>, <a href="http://mvp.yonsei.ac.kr/members/taeohkim/" class="author">Taeoh Kim</a>, <a
+          href="http://mvp.yonsei.ac.kr/members/hanbinson/" class="author">Hanbin Son</a>, Kyungjae Lee, <a
+          href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+      <em>International Conference on Electronics, Information and Communication (ICEIC 2018)</em>, Jan. 2018
+      
+      <p><br />
+        <h3 style="border-bottom: 2px solid; font-size: 25px;">2017</h3>
+      </p>
+
+      <p>
+      <h5 class="paper-title">Hierarchical Feature Augmentation for Detecting Keypoints in a Range Image</h5>
+      <div class="paper-author">Yuseok Ban, Kyungjae Lee, <a href="http://mvp.yonsei.ac.kr/professor/"
+          class="author">Sangyoun Lee</a></div>
+      <em>International Conference on Electronics, Information and Communication (ICEIC 2017)</em>, Jan. 2017</p>
+
+      <p>
+      <h5 class="paper-title">Side Obstacle Detection using Dynamic Programming based on Stereo Vision</h5>
+      <div class="paper-author"><a href="http://mvp.yonsei.ac.kr/members/taeyoungchung/" class="author">Tae-young
+          Chung</a>, Kyungjae Lee, <a href="http://mvp.yonsei.ac.kr/members/jaesungkim/" class="author">Jaesung Kim</a>,
+        <a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+      <em>International Conference on Electronics, Information and Communication (ICEIC 2017)</em>, Jan. 2017</p>
+
+      <p>
+      <h5 class="paper-title">Robust Face Recognition via Sparse Representation through Overlapping-Patch and Sparsity
+        Concentrartion Index</h5>
+      <div class="paper-author"><a href="http://mvp.yonsei.ac.kr/members/sangwonhwang/" class="author">Sangwon
+          Hwang</a>, <a href="http://mvp.yonsei.ac.kr/members/hanbyeolbae/" class="author">Hanbyeol Bae</a>, Kyungjae
+        Lee, <a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+      <em>International Conference on Electronics, Information and Communication (ICEIC 2017)</em>, Jan. 2017</p>
+
+      <p>
+      <h5 class="paper-title">A Video Coding System based on Coefficient Modeling Considering Visual Artifact</h5>
+      <div class="paper-author"><a href="http://mvp.yonsei.ac.kr/members/taeohkim/" class="author">Taeoh Kim</a>, <a
+          href="http://mvp.yonsei.ac.kr/members/changhyunpark/" class="author">Changhyun Park</a>, <a
+          href="http://mvp.yonsei.ac.kr/members/hanbinson/" class="author">Hanbin Son</a>, <a
+          href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+      <em>International Conference on Electronics, Information and Communication (ICEIC 2017)</em>, Jan. 2017
+
+      <p><br />
+        <h3 style="border-bottom: 2px solid; font-size: 25px;">2016</h3>
+      </p>
+
+      <h5 class="paper-title">3D Alignment of Face in a Single Image</h5>
+      <div class="paper-author"><a href="http://mvp.yonsei.ac.kr/members/eungyeolsong/" class="author">Eungyeol
+          Song</a>, Kyungjae Lee, <a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+      <em>International Technical Conference on Circuits/Systems, Computers and Communications (ITC-CSCC 2016)</em>,
+      Jul. 2016</p>
+
+      <p>
+      <h5 class="paper-title">Photometric Stereo with Relit Images from a Single Frontal Facce Image</h5>
+      <div class="paper-author"><a href="http://mvp.yonsei.ac.kr/members/junhyeoplee/" class="author">Junhyeop Lee</a>,
+        Kyungjae Lee, <a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+      <em>International Technical Conference on Circuits/Systems, Computers and Communications (ITC-CSCC 2016)</em>,
+      Jul. 2016</p>
+
+      <p>
+      <h5 class="paper-title">Road Surface Estimation using a Piecewise Linear Function in v-Disparity</h5>
+      <div class="paper-author">Kyungjae Lee, <a href="http://mvp.yonsei.ac.kr/members/jaesungkim/"
+          class="author">Jaesung Kim</a>, <a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a>
+      </div>
+      <em>International Technical Conference on Circuits/Systems, Computers and Communications (ITC-CSCC 2016)</em>,
+      Jul. 2016</p>
+
+      <p>
+      <h5 class="paper-title">Body pose estimation using context-based bag-of-features</h5>
+      <div class="paper-author">Yuseok Ban, <a href="http://mvp.yonsei.ac.kr/members/minkyulee/" class="author">Minkyu
+          Lee</a>, <a href="http://mvp.yonsei.ac.kr/members/jaesungchoi/" class="author">Jaesung Choi</a>, Kyungjae Lee,
+        <a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+      <em>International Conference on Electronics, Information and Communication (ICEIC 2016)</em>, Jan. 2016</p>
+
+      <p>
+      <h5 class="paper-title">Cascade Feature Selection and Projection for Rapid Human Face Recognition</h5>
+      <div class="paper-author"><a href="http://mvp.yonsei.ac.kr/members/minkyulee/" class="author">Minkyu Lee</a>,
+        Yuseok Ban, Kyungjae Lee, <a href="http://mvp.yonsei.ac.kr/members/jaesungchoi/" class="author">Jaesung
+          Choi</a>, <a href="http://mvp.yonsei.ac.kr/members/changhyunpark/" class="author">Changhyun Park</a>, <a
+          href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+      <em>International Conference on Electronics, Information and Communication (ICEIC 2016)</em>, Jan. 2016
+
+      <p><br />
+        <h3 style="border-bottom: 2px solid; font-size: 25px;">2015</h3>
+      </p>
+
+      <p>
+      <h5 class="paper-title">Geometric Surface Reconstruction via LM Optimazation algorithm</h5>
+      <div class="paper-author"><a href="http://mvp.yonsei.ac.kr/members/eungyeolsong/" class="author">Eungyeol
+          Song</a>, Junghyun Kim, <a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+      <em>International Technical Conference on Circuits/Systems, Computers and Communications (ITC-CSCC 2015)</em>,
+      Jul. 2015</p>
+
+      <p>
+      <h5 class="paper-title">Pedestrian Detection Using HOG, LBP and Color LBP</h5>
+      <div class="paper-author"><a href="http://mvp.yonsei.ac.kr/members/taejaejeon/" class="author">Taejae Jeon</a>, <a
+          href="http://mvp.yonsei.ac.kr/members/taeohkim/" class="author">Taeoh Kim</a>, Hyunhye Shin, <a
+          href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+      <em>International Technical Conference on Circuits/Systems, Computers and Communications (ITC-CSCC 2015)</em>,
+      Jul. 2015</p>
+
+      <p>
+      <h5 class="paper-title">Depth Reliability Measurement for Vehicle Stereo Vision</h5>
+      <div class="paper-author"><a href="http://mvp.yonsei.ac.kr/members/jaesungkim/" class="author">Jaesung Kim</a>, <a
+          href="http://mvp.yonsei.ac.kr/members/changhyunpark/" class="author">Changhyun Park</a>, Junghyun Kim, <a
+          href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+      <em>International Conference on Electronics, Information and Communication (ICEIC 2015)</em>, Jan. 2015</p>
+
+      <p>
+      <h5 class="paper-title">Fast Stream Switch Method for Real-time Transfer Protocol</h5>
+      <div class="paper-author"><a href="http://mvp.yonsei.ac.kr/members/daehyunpak/" class="author">Daehyun Pak</a>,
+        Seongwan Kim, Kyungmin Lim, <a href="http://mvp.yonsei.ac.kr/members/changhyunpark/" class="author">Changhyun
+          Park</a>, <a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+      <em>International Conference on Electronics, Information and Communication (ICEIC 2015)</em>, Jan. 2015</p>
+
+      <p>
+      <h5 class="paper-title">Multi Feature Concatenation for Human Face Recognition</h5>
+      <div class="paper-author"><a href="http://mvp.yonsei.ac.kr/members/jaesungchoi/" class="author">Jaesung Choi</a>,
+        Yuseok Ban, <a href="http://mvp.yonsei.ac.kr/members/hanbyeolbae/" class="author">Hanbyeol Bae</a>, <a
+          href="http://mvp.yonsei.ac.kr/members/minkyulee/" class="author">Minkyu Lee</a>, <a
+          href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+      <em>International Conference on Electronics, Information and Communication (ICEIC 2015)</em>, Jan. 2015</p>
+
+      <p>
+      <h5 class="paper-title">Generation of Neighborhood Euclidean Distance Maps for Rapid GrowCut</h5>
+      <div class="paper-author">Kyungjae Lee, <a href="http://mvp.yonsei.ac.kr/members/eungyeolsong/"
+          class="author">Eungyeol Song</a>, <a href="http://mvp.yonsei.ac.kr/members/taejaejeon/" class="author">Taejae
+          Jeon</a>, <a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+      <em>International Conference on Electronics, Information and Communication (ICEIC 2015)</em>, Jan. 2015
+
+      <p><br />
+        <h3 style="border-bottom: 2px solid; font-size: 25px;">2014</h3>
+      </p>
+
+      <p>
+      <h5 class="paper-title">Low-Delay Stream Switch Method for Real-Time Transfer Protocol</h5>
+      <div class="paper-author"><a href="http://mvp.yonsei.ac.kr/members/daehyunpak/" class="author">Daehyun Pak</a>,
+        Seongwan Kim, Kyungmin Lim, <a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+      <em>IEEE International Symposium on Consumer Electronics (ISCE 2014)</em>, Jun. 2014</p>
+
+      <p>
+      <h5 class="paper-title">3D Depth-based Head Pose Estimation using Iterative Closest Point</h5>
+      <div class="paper-author"><a href="http://mvp.yonsei.ac.kr/members/jaesungchoi/" class="author">Jaesung Choi</a>,
+        Joongrock Kim, Sooyeon Kim, Yuseok Ban, <a href="http://mvp.yonsei.ac.kr/members/minkyulee/"
+          class="author">Minkyu Lee</a>, <a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a>
+      </div>
+      <em>International Conference on Electronics, Information and Communication (ICEIC 2014)</em>, Jan. 2014</p>
+
+      <p>
+      <h5 class="paper-title">Enhancement of depth image using color segmentation method</h5>
+      <div class="paper-author">Kyungjae Lee, Jinkyu Hwang, <a href="http://mvp.yonsei.ac.kr/members/jaesungkim/"
+          class="author">Jaesung Kim</a>, <a href="http://mvp.yonsei.ac.kr/members/eungyeolsong/"
+          class="author">Eungyeol Song</a>, Jihun Oh, <a href="http://mvp.yonsei.ac.kr/professor/"
+          class="author">Sangyoun Lee</a></div>
+      <em>International Conference on Electronics, Information and Communication (ICEIC 2014)</em>, Jan. 2014</p>
+
+      <p>
+      <h5 class="paper-title">Rate-Distortion Optimization for Film Grain Noise</h5>
+      <div class="paper-author"><a href="http://mvp.yonsei.ac.kr/members/changhyunpark/" class="author">Changhyun
+          Park</a>, Jaeho Lee, <a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+      <em>International Conference on Electronics, Information and Communication (ICEIC 2014)</em>, Jan. 2014</p>
+
+      <p>
+      <h5 class="paper-title">Low Delay Video Streaming System for Interactive Broadcasting</h5>
+      <div class="paper-author"><a href="http://mvp.yonsei.ac.kr/members/daehyunpak/" class="author">Daehyun Pak</a>,
+        Seongwan Kim, Kyungmin Lim, <a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+      <em>International Conference on Electronics, Information and Communication (ICEIC 2014)</em>, Jan. 2014
+
+
+      <p><br />
+        <h3 style="border-bottom: 2px solid; font-size: 25px;">2013</h3>
+      </p>
+
+      <p>
+      <h5 class="paper-title">Fast CU Partitioning Skip Algorithm in HEVC Intra Prediction</h5>
+      <div class="paper-author">Kyungmin Lim, Seongwan Kim, Jaeho Lee, <a
+          href="http://mvp.yonsei.ac.kr/members/daehyunpak/" class="author">Daehyun Pak</a>, <a
+          href="http://mvp.yonsei.ac.kr/members/changhyunpark/" class="author">Changhyun Park</a>, <a
+          href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+      <em>International Technical Conference on Circuits/Systems, Computers and Communications (ITC-CSCC 2013)</em>,
+      Jul. 2013</p>
+
+      <p>
+      <h5 class="paper-title">Face Liveness Detection using Variable Focusing</h5>
+      <div class="paper-author">Sooyeon Kim, Sunjin Yu, Kwangtaek Kim, Yuseok Ban, <a
+          href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+      <em>IAPR International Conference on Biometrics (ICB 2013)</em>, Jun. 2013</p>
+
+      <p>
+      <h5 class="paper-title">Efficient PU Skip Algorithm for Fast Intra Prediction</h5>
+      <div class="paper-author">Kyungmin Lim, Sooyeon Kim, Jihun Oh, <a href="http://mvp.yonsei.ac.kr/professor/"
+          class="author">Sangyoun Lee</a></div>
+      <em>International Conference on Electronics, Information and Communication (ICEIC 2013)</em>, Feb. 2013</p>
+
+      <p>
+      <h5 class="paper-title">Non-linear Rate-Distortion Optimization Model for HEVC</h5>
+      <div class="paper-author">Seongwan Kim, Kyungjae Lee, <a href="http://mvp.yonsei.ac.kr/professor/"
+          class="author">Sangyoun Lee</a></div>
+      <em>International Conference on Electronics, Information and Communication (ICEIC 2013)</em>, Feb. 2013</p>
+
+      <p>
+      <h5 class="paper-title">Real-time 3D hand tracking using Directional pattern</h5>
+      <div class="paper-author"><a href="http://mvp.yonsei.ac.kr/members/jaesungkim/" class="author">Jaesung Kim</a>, <a
+          href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+      <em>International Conference on Electronics, Information and Communication (ICEIC 2013)</em>, Feb. 2013</p>
+
+      <p>
+      <h5 class="paper-title">The Early CU Termination Algorithm to Reduce the Complexity of HEVC</h5>
+      <div class="paper-author">Jaeho Lee, <a href="http://mvp.yonsei.ac.kr/members/daehyunpak/" class="author">Daehyun
+          Pak</a>, <a href="http://mvp.yonsei.ac.kr/members/changhyunpark/" class="author">Changhyun Park</a>, <a
+          href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+      <em>International Conference on Electronics, Information and Communication (ICEIC 2013)</em>, Feb. 2013</p>
+
+      <p>
+      <h5 class="paper-title">Context sharing scheme on HEVC Wavefront parallel processing</h5>
+      <div class="paper-author"><a href="http://mvp.yonsei.ac.kr/members/daehyunpak/" class="author">Daehyun Pak</a>, <a
+          href="http://mvp.yonsei.ac.kr/members/changhyunpark/" class="author">Changhyun Park</a>, <a
+          href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+      <em>International Conference on Electronics, Information and Communication (ICEIC 2013)</em>, Feb. 2013</p>
+
+      <p>
+      <h5 class="paper-title">A Novel Hole Filling Method Using Image Segmentation-Based Image In-Painting</h5>
+      <div class="paper-author">Jinkyu Hwang, Kyungjae Lee, <a href="http://mvp.yonsei.ac.kr/members/jaesungkim/"
+          class="author">Jaesung Kim</a>, <a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a>
+      </div>
+      <em>IEEE International Conference on Consumer Electronics (ICCE 2013)</em>, Jan. 2013
+      
+      <p><br />
+        <h3 style="border-bottom: 2px solid; font-size: 25px;">~ 2012</h3>
+      </p>
+
+      <p>
+      <h5 class="paper-title">Shadow based Hand Gesture Recognition System</h5>
+      <div class="paper-author">Sooyeon Kim, Joongrock Kim, Jinkyu Hwang, Yuseok Ban, <a
+          href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+      <em>International Conference on Electronics, Information and Communication (ICEIC 2012)</em>, Feb. 2012
+
+      <p>
+      <h5 class="paper-title">Automatic Head Pose Estimation from a Single Camera Using Projective Geometry</h5>
+      <div class="paper-author">Woowon Kim, Jinkyu Hwang, Sangheon Park, <a href="http://mvp.yonsei.ac.kr/professor/"
+          class="author">Sangyoun Lee</a></div>
+      <em>International Conference on Information, Communications &amp; Signal Processing (ICICS)</em>, Dec. 2011</p>
+
+      <p>
+      <h5 class="paper-title">Wavelet-based Facial Feature Extraction for Face Recognition</h5>
+      <div class="paper-author">Sooyeon Kim, Sang-ki Kim, Yuseok Ban, <a href="http://mvp.yonsei.ac.kr/professor/"
+          class="author">Sangyoun Lee</a></div>
+      <em>International Technical Conference on Circuits/Systems, Computers and Communications (ITC-CSCC 2011)</em>,
+      Jun. 2011</p>
+
+      <p>
+      <h5 class="paper-title">Robust 3D Face Shape Estimation using Multiple Deformable Models</h5>
+      <div class="paper-author">Jinkyu Hwang, Woowon Kim, Yuseok Ban, <a href="http://mvp.yonsei.ac.kr/professor/"
+          class="author">Sangyoun Lee</a></div>
+      <em>IEEE Conference on Industrial Electronics and Applications (ICIEA 2011)</em>, Jun. 2011</p>
+
+      <p>
+      <h5 class="paper-title">Registration Method between ToF and Color cameras for Face Recognition</h5>
+      <div class="paper-author">Joongrock Kim, Sangheon Park, Sooyeon Kim, <a href="http://mvp.yonsei.ac.kr/professor/"
+          class="author">Sangyoun Lee</a></div>
+      <em>IEEE Conference on Industrial Electronics and Applications (ICIEA 2011)</em>, Jun. 2011
+
+      <p>
+      <h5 class="paper-title">Thermal 3D Face Modeling System</h5>
+      <div class="paper-author">Sunjin Yu, Jongrock Kim, Kyungmin Lim, Woowon Kim, <a
+          href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+      <em>International Conference on Electronics, Information and Communication (ICEIC 2010)</em>, Jun. 2010</p>
+
+      <p>
+      <h5 class="paper-title">calibration between a Camera and laser for 3D Modeling</h5>
+      <div class="paper-author">Joongrock Kim, Sunjin Yu, Kyungmin Lim, Jinkyu Hwang, Sangheon Park, <a
+          href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+      <em>International Conference on Electronics, Information and Communication (ICEIC 2010)</em>, Jun. 2010
+
+      <p>
+      <h5 class="paper-title">Fingertips Detection and Tracking based on Active Shape Models and an Ellipse</h5>
+      <div class="paper-author">Sooyeon Kim, Younjung Park, Kyungmin Lim, Hyobin Lee, Sangki Kim, <a
+          href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+      <em>IEEE Technologies for Smart Nation (TENCON 2009)</em>, Nov. 2009</p>
+
+      <p>
+      <h5 class="paper-title">Face Recognition based on Non-intrusive 3-D Face Modeling System</h5>
+      <div class="paper-author">Joongrock Kim, Sunjin Yu, Jinkyu Hwang, Sooyeon Kim, <a
+          href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+      <em>International Technical Conference on Circuits Systems, Computers and Communications (ITC-CSCC 2009)</em>,
+      Jul. 2009</p>
+
+      <p>
+      <h5 class="paper-title">Nonintrusive 3-D Face Data Acquisition System</h5>
+      <div class="paper-author">Joongrock Kim, Sunjin Yu, Jinkyu Hwang, Sooyeon Kim, <a
+          href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+      <em>IEEE Conference on Industrial Electronics and Applications (ICIEA 2009)</em>, May. 2009</p>
+
+      <p>
+      <h5 class="paper-title">Reversible Watermarking with Localization for Biometric Images</h5>
+      <div class="paper-author">Hyobin Lee, Seongwan Kim, Jaeho Lee, Sooyeon Kim, <a
+          href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+      <em>International Conference on Control Automation Robotics &amp; Vision (ICARCV 2008)</em>, Dec. 2008</p>
+
+      <p>
+      <h5 class="paper-title">Face Detection using Multi-Modal Features</h5>
+      <div class="paper-author">Hyobin Lee, Seongwan Kim, Sooyeon Kim, <a href="http://mvp.yonsei.ac.kr/professor/"
+          class="author">Sangyoun Lee</a></div>
+      <em>IEEE International Conference on Control, Automation and Systems (ICCAS 2008)</em>, Oct. 2008</p>
+
+      <p>
+      <h5 class="paper-title">Pose-invariant Face Recognition</h5>
+      <div class="paper-author">Sunjin Yu, Joongrock Kim, Jinkyu Hwang, <a href="http://mvp.yonsei.ac.kr/professor/"
+          class="author">Sangyoun Lee</a></div>
+      <em>International Conference on Electronics, Information and Communication (ICEIC 2008)</em>, Jun. 2008</p>
+
+      <p>
+      <h5 class="paper-title">SVM-based Discriminant Analysis for face recognition</h5>
+      <div class="paper-author">Sang-Ki Kim, Kar-Ann Toh, <a href="http://mvp.yonsei.ac.kr/professor/"
+          class="author">Sangyoun Lee</a> </div>
+      <em>IEEE Conference on Industrial Electronics and Applications (ICIEA 2008)</em>, Jun. 2008</p>
+
+      <p>
+      <h5 class="paper-title">3D head pose-normalization using 2D and 3D interaction</h5>
+      <div class="paper-author">Joongrock Kim, Sunjin Yu,<a href="http://mvp.yonsei.ac.kr/professor/"
+          class="author">Sangyoun Lee</a></div>
+      <em>IEEE International Conference on Control, Automation and Systems (ICCAS 2007)</em>, Oct. 2007</p>
+
+      <p>
+      <h5 class="paper-title">An Encoding Scheme for Robust Face Recognition</h5>
+      <div class="paper-author">Sang-Ki Kim, Hyobin Lee, Kar-Ann Toh, <a href="http://mvp.yonsei.ac.kr/professor/"
+          class="author">Sangyoun Lee</a></div>
+      <em>IEEE Conference on Industrial Electronics and Applications (ICIEA 2007)</em>, May. 2007</p>
+
+      <p>
+      <h5 class="paper-title">Biometric Image Authentication using Watermarking</h5>
+      <div class="paper-author">Hyobin Lee, Jaehyuck Lim, Sunjin Yu, Sangki Kim, <a
+          href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+      <em>2006 SICE-ICASE International Joint Conference</em>, Oct. 2006</p>
+
+      <p>
+      <h5 class="paper-title">Fusion of Visual and Infrared Images for Face Recognition</h5>
+      <div class="paper-author">Sang-ki Kim, Hyobin Lee, Sunjin Yu, <a href="http://mvp.yonsei.ac.kr/professor/"
+          class="author">Sangyoun Lee</a></div>
+      <em>2006 SICE-ICASE International Joint Conference</em>, Oct. 2006</p>
+
+      <p>
+      <h5 class="paper-title">Robust Face Recognition by Fusion of Visual and Infrared Cues</h5>
+      <div class="paper-author">Sang-ki Kim, Hyobin Lee, Sunjin Yu, <a href="http://mvp.yonsei.ac.kr/professor/"
+          class="author">Sangyoun Lee</a></div>
+      <em>IEEE Conference on Industrial Electronics and Applications (ICIEA 2006)</em>, May. 2006</p>
+
+      <p>
+      <h5 class="paper-title">Parameter Optimization of Robust Face Recognition Systems</h5>
+      <div class="paper-author">Sunjin Yu, Sangki Kim, Hyobin Lee, Ildo Kim, Byoungwoo Kim, <a
+          href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+      <em>International Technical Conference on Circuits Systems, Computers and Communications (ITC-CSCC 2005)</em>,
+      Jul. 2005</p>
+
+      <p>
+      <h5 class="paper-title">Rapid shape acquisition for face recognition using the absolutely coded pattern</h5>
+      <div class="paper-author">Sungwoo Yang, <a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun
+          Lee</a>, Jaihie Kim</div>
+      <em>Intelligent Signal Processing and Communication Systems</em>, Nov. 2004</p>
+
+      <p>
+      <h5 class="paper-title">Face Description Using 2nd order LDA Mixture Model</h5>
+      <div class="paper-author">Min-Sub Kim, Daijin Kim, <a href="http://mvp.yonsei.ac.kr/professor/"
+          class="author">Sangyoun Lee</a>, WooYoung Lim</div>
+      <em>WebNet World Conference on the WWW and Internet</em>, Oct. 2001</p>
+
+      <p>
+      <h5 class="paper-title">Hanmir Multimedia Retrieval System</h5>
+      <div class="paper-author">Eunil Yun, Wooyoung Lim, Sun Jeong Kim, Sangyong Seo, <a
+          href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+      <em>WebNet World Conference on the WWW and Internet</em>, Mar. 2001</p>
+
+      <p>
+      <h5 class="paper-title">A New Image Search and Retrieval System using Text and Visual Features</h5>
+      <div class="paper-author"><a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a>, YoungSik
+        Choi</div>
+      <em>WebNet World Conference on the WWW and Internet</em>, Oct. 2000
+      <a href="#top-of-page" id="teleport">[top]</a></p>
+
+        </div>
+      </details>
+    </div>
+
 </div>
-{{ end }} 
-{{ define "footer" }} 
-  {{ partial "footer" . }} 
+
+{{ end }}
+{{ define "footer" }}
+  {{ partial "footer" . }}
 {{ end }}

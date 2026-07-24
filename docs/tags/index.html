@@ -2,6 +2,7 @@
 <html lang="en-us">
 
 <head>
+ <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&family=Roboto+Mono:wght@400&display=swap" rel="stylesheet">
  
 <script async src="https://www.googletagmanager.com/gtag/js?id=UA-108616338-2"></script>
 <script>
@@ -11,7 +12,7 @@
 
   gtag('config', 'UA-108616338-2');
 </script>
-  <meta name="generator" content="Hugo 0.40.1" />
+  <meta name="generator" content="Hugo 0.133.0">
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -31,23 +32,11 @@
   <meta name="author" content="newpixcom">
 
 
-  <meta property="og:title" content="Tags" />
-<meta property="og:description" content="" />
-<meta property="og:type" content="website" />
-<meta property="og:url" content="http://mvp.yonsei.ac.kr/tags/" />
-
-
-
-<meta property="og:updated_time" content="2017-03-02T21:56:55&#43;01:00"/>
-
-
-
-
-
-
-
-
-
+  <meta property="og:url" content="http://mvp.yonsei.ac.kr/tags/">
+  <meta property="og:site_name" content="MVP LAB">
+  <meta property="og:title" content="Tags">
+  <meta property="og:locale" content="en_us">
+  <meta property="og:type" content="website">
 
   
 
@@ -57,9 +46,7 @@
   
   
   
-  
-  
-  <link href="http://mvp.yonsei.ac.kr/tags/index.xml" rel="alternate" type="application/rss+xml" title="MVP LAB" /> 
+  <link href="/tags/index.xml" rel="alternate" type="application/rss&#43;xml" title="MVP LAB" /> 
 
   <link rel="canonical" href="http://mvp.yonsei.ac.kr/tags/">  
 
@@ -98,15 +85,42 @@
       <ul>
        
        
-    <li><a href="/members/" >Members</a></li>
+    
+    <li class="members-menu has-submenu">
+      <a href="/members/students/" aria-expanded="false" >Members</a>
+      <ul class="nav-submenu" hidden>
+        <li><a href="/professor/">Professor</a></li>
+        <li><a href="/members/students/">Students</a></li>
+        <li><a href="/members/alumni/">Alumni</a></li>
+      </ul>
+    </li>
+    
+    
     
     <li><a href="/research/" >Research</a></li>
     
-    <li><a href="/publications/" >Publications</a></li>
+    
+    
+    <li class="publications-menu has-submenu">
+      <a href="/publications/" aria-expanded="false" >Publications</a>
+      <ul class="nav-submenu" hidden>
+        <li><a href="/publications/">International Conference</a></li>
+        <li><a href="/publications-int-conf/">International Journal</a></li>
+        <li><a href="/publications-dom/">Domestic Publication</a></li>
+        <li><a href="/publications-int-pat/">International Patent</a></li>
+        <li><a href="/publications-dom-pat/">Domestic Patent</a></li>
+        <li><a href="/publications-std/">Standardization</a></li>
+      </ul>
+    </li>
+    
+    
     
     <li><a href="/projects/" >Projects</a></li>
     
+    
+    
     <li><a href="/contact/" >Contact</a></li>
+    
     
       </ul>
     </nav>
@@ -116,6 +130,42 @@
       </ul>
     </nav>
   </div>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      document.querySelectorAll(".has-submenu").forEach(function (menu) {
+        var toggle = menu.firstElementChild;
+        var submenu = menu.querySelector(".nav-submenu");
+        var isMobile = function () {
+          return window.matchMedia("(max-width: 768px)").matches;
+        };
+        var setSubmenu = function (isOpen) {
+          submenu.hidden = !isOpen;
+          toggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
+        };
+        var showSubmenu = function () {
+          if (!isMobile()) setSubmenu(true);
+        };
+        var hideSubmenu = function () {
+          if (!isMobile()) setSubmenu(false);
+        };
+
+        menu.addEventListener("mouseenter", showSubmenu);
+        menu.addEventListener("mouseleave", hideSubmenu);
+        menu.addEventListener("focusin", showSubmenu);
+        menu.addEventListener("focusout", function () {
+          window.setTimeout(function () {
+            if (!menu.contains(document.activeElement)) hideSubmenu();
+          });
+        });
+        toggle.addEventListener("click", function (event) {
+          if (!isMobile()) return;
+
+          event.preventDefault();
+          setSubmenu(submenu.hidden);
+        });
+      });
+    });
+  </script>
  </header>
   <main>
 
@@ -134,6 +184,13 @@
 </li>
   <li itemscope itemtype="http://schema.org/CreativeWork">
     <h2 class="title">
+        <a href="http://mvp.yonsei.ac.kr/tags/markdown/" itemprop="headline">Markdown</a>
+    </h2>
+    <hr>
+    
+</li>
+  <li itemscope itemtype="http://schema.org/CreativeWork">
+    <h2 class="title">
         <a href="http://mvp.yonsei.ac.kr/tags/prototype/" itemprop="headline">Prototype</a>
     </h2>
     <hr>
@@ -142,13 +199,6 @@
   <li itemscope itemtype="http://schema.org/CreativeWork">
     <h2 class="title">
         <a href="http://mvp.yonsei.ac.kr/tags/example/" itemprop="headline">Example</a>
-    </h2>
-    <hr>
-    
-</li>
-  <li itemscope itemtype="http://schema.org/CreativeWork">
-    <h2 class="title">
-        <a href="http://mvp.yonsei.ac.kr/tags/markdown/" itemprop="headline">Markdown</a>
     </h2>
     <hr>
     

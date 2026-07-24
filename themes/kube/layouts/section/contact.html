@@ -1,7 +1,7 @@
 {{ define "title"}} {{ .Title}} {{end}}
 {{ define "header"}} {{ partial "header" .}} {{end}}
-
 {{ define "main" }}
+
 
 <style>
   #map {
@@ -19,19 +19,14 @@
 </style>
 
 <div id="hero" class="wrap">
-  <h1>{{.Title }}</h1>
+  <h1>{{.Title}}</h1>
 </div>
 <div id="kube-faq" style="max-width: 800px !important;">
-<!--
-	<h2 style="margin-bottom: 5px; font-size: 33px">Location</h2>
-	<p style="border-top: solid; border-width: 2px">
-		<table cellpadding="0" cellspacing="0" width="462"> <tr> <td style="border:1px solid #cecece;"><a href="https://map.naver.com/?lng=8ec125c6d0b9218718c0339b157db93e&mapMode=0&pinId=18745696&lat=e0477a2a2b346acae44e5237db2e53af&dlevel=11&enc=b64&menu=location&bmType=place&pinType=site" target="_blank"><img src="http://prt.map.naver.com/mashupmap/print?key=p1569996972136_-171212833" width="460" height="340" alt="지도 크게 보기" title="지도 크게 보기" border="0" style="vertical-align:top;"/></a></td> </tr> <tr> <td> <table cellpadding="0" cellspacing="0" width="100%"> <tr> <td height="30" bgcolor="#f9f9f9" align="left" style="padding-left:9px; border-left:1px solid #cecece; border-bottom:1px solid #cecece;"> <span style="font-family: tahoma; font-size: 11px; color:#666;">2019.10.2</span>&nbsp;<span style="font-size: 11px; color:#e5e5e5;">|</span>&nbsp;<a style="font-family: dotum,sans-serif; font-size: 11px; color:#666; text-decoration: none; letter-spacing: -1px;" href="https://map.naver.com/?lng=8ec125c6d0b9218718c0339b157db93e&mapMode=0&pinId=18745696&lat=e0477a2a2b346acae44e5237db2e53af&dlevel=11&enc=b64&menu=location&bmType=place&pinType=site" target="_blank">지도 크게 보기</a> </td> <td width="98" bgcolor="#f9f9f9" align="right" style="text-align:right; padding-right:9px; border-right:1px solid #cecece; border-bottom:1px solid #cecece;"> <span style="float:right;"><span style="font-size:9px; font-family:Verdana, sans-serif; color:#444;">&copy;&nbsp;</span>&nbsp;<a style="font-family:tahoma; font-size:9px; font-weight:bold; color:#2db400; text-decoration:none;" href="https://www.navercorp.com" target="_blank">NAVER Corp.</a></span> </td> </tr> </table> </td> </tr> </table>
-	</p>
--->
 
 
-	<h2 style="margin-bottom: 5px; font-size: 33px">Contact</h2>
-	<p style="border-top: solid; border-width: 2px">
+
+	<!-- <h2 style="margin-bottom: 5px; font-size: 33px">Contact</h2>
+	<p style="border-top: solid; border-width: 2px"> -->
 
 
 		<ul id="contact-info">
@@ -55,13 +50,33 @@
                 <ul>
                     <li><b>Lab</b>: C507, The 3rd Engineering Building</li>
                     <li><b>Tel</b>: +82-2-2123-7843</li>
-                    <li><b>LAB Managers</b>: <a href="lwjinkorea@yonsei.ac.kr">lwjinkorea@yonsei.ac.kr</a> (<a id="labmanager" href="http://mvp.yonsei.ac.kr/members/wonjoonlee/">Wonjoon Lee</a>), <a href="2donghyung87@yonsei.ac.kr">2donghyung87@yonsei.ac.kr</a> (<a id="labmanager" href="http://mvp.yonsei.ac.kr/members/donghyeongkim/">Donghyeong Kim</a>) </li>
+                    <li><b>LAB Managers</b>: <a href="mvplab.yonsei@gmail.com">mvplab.yonsei@gmail.com</a> (<a id="labmanager" href="http://mvp.yonsei.ac.kr/members/wonjoonlee/">Wonjoon Lee</a>), (<a id="labmanager" href="http://mvp.yonsei.ac.kr/members/donghyeongkim/">Donghyeong Kim</a>) </li>
+                </ul>
+            </li>
+            <li>
+                <div style="font-weight: 900;">연세-KIST 융합연구원 인공지능 대학원생 모집</div>
+                <ul>
+                    <li>연세대와 KIST 간 공동융합연구사업</li>
+                    <li>
+                        <b>모집부분</b>: 인공지능
+                        <ul>
+                            <li><b>세부 연구 분야</b>: 고차원 시각-언어 융합</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <b>모집인원</b>: 3명
+                        <ul>
+                            <li>석사, 박사, 석박사 통합과정</li>
+                        </ul>
+                    </li>
+                    <li><b>E-mail</b>: <a href="mvplab.yonsei@gmail.com">mvplab.yonsei@gmail.com</a> (<a id="labmanager" href="http://mvp.yonsei.ac.kr/members/wonjoonlee/">Wonjoon Lee</a>) </li>
                 </ul>
             </li>
 		</ul>
 	</p>
 </div>
-{{ end }} 
-{{ define "footer" }} 
-  {{ partial "footer" . }} 
+
+{{ end }}
+{{ define "footer" }}
+  {{ partial "footer" . }}
 {{ end }}

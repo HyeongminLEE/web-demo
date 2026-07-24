@@ -6,7 +6,7 @@ title = "Research Area"
 <style>
     .big-title{
         border-bottom: 2px solid;
-        font-size: 40px;
+        font-size: 25px;
         padding-bottom: 6px;
         font-weight: bold;
         text-align: center;

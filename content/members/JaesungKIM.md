@@ -1,6 +1,6 @@
 +++
 title = "Jaesung Kim"
-description = "Ph.D 13th"
+description = "Ph.D 20th"
 weight = 35
 draft = false
 toc = true

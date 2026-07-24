@@ -2,6 +2,7 @@
 <html lang="en-us">
 
 <head>
+ <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&family=Roboto+Mono:wght@400&display=swap" rel="stylesheet">
  
 <script async src="https://www.googletagmanager.com/gtag/js?id=UA-108616338-2"></script>
 <script>
@@ -11,7 +12,7 @@
 
   gtag('config', 'UA-108616338-2');
 </script>
-  <meta name="generator" content="Hugo 0.40.1" />
+  <meta name="generator" content="Hugo 0.133.0">
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -30,34 +31,21 @@
   <meta name="author" content="newpixcom">
 
 
-  <meta property="og:title" content="Messages" />
-<meta property="og:description" content="Versatile and refined messages, ideal for daily use" />
-<meta property="og:type" content="article" />
-<meta property="og:url" content="http://mvp.yonsei.ac.kr/blog/messages/" />
-
-
-
-<meta property="article:published_time" content="2017-04-10T16:41:34&#43;01:00"/>
-
-<meta property="article:modified_time" content="2017-04-10T16:41:34&#43;01:00"/>
-
-
-
-
-
-
-
-
-
-
+  <meta property="og:url" content="http://mvp.yonsei.ac.kr/blog/messages/">
+  <meta property="og:site_name" content="MVP LAB">
+  <meta property="og:title" content="Messages">
+  <meta property="og:description" content="Versatile and refined messages, ideal for daily use">
+  <meta property="og:locale" content="en_us">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="blog">
+    <meta property="article:published_time" content="2017-04-10T16:41:34+01:00">
+    <meta property="article:modified_time" content="2017-04-10T16:41:34+01:00">
 
   
 
 
 
 
-  
-  
   
   
   
@@ -99,15 +87,42 @@
       <ul>
        
        
-    <li><a href="/members/" >Members</a></li>
+    
+    <li class="members-menu has-submenu">
+      <a href="/members/students/" aria-expanded="false" >Members</a>
+      <ul class="nav-submenu" hidden>
+        <li><a href="/professor/">Professor</a></li>
+        <li><a href="/members/students/">Students</a></li>
+        <li><a href="/members/alumni/">Alumni</a></li>
+      </ul>
+    </li>
+    
+    
     
     <li><a href="/research/" >Research</a></li>
     
-    <li><a href="/publications/" >Publications</a></li>
+    
+    
+    <li class="publications-menu has-submenu">
+      <a href="/publications/" aria-expanded="false" >Publications</a>
+      <ul class="nav-submenu" hidden>
+        <li><a href="/publications/">International Conference</a></li>
+        <li><a href="/publications-int-conf/">International Journal</a></li>
+        <li><a href="/publications-dom/">Domestic Publication</a></li>
+        <li><a href="/publications-int-pat/">International Patent</a></li>
+        <li><a href="/publications-dom-pat/">Domestic Patent</a></li>
+        <li><a href="/publications-std/">Standardization</a></li>
+      </ul>
+    </li>
+    
+    
     
     <li><a href="/projects/" >Projects</a></li>
     
+    
+    
     <li><a href="/contact/" >Contact</a></li>
+    
     
       </ul>
     </nav>
@@ -117,22 +132,51 @@
       </ul>
     </nav>
   </div>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      document.querySelectorAll(".has-submenu").forEach(function (menu) {
+        var toggle = menu.firstElementChild;
+        var submenu = menu.querySelector(".nav-submenu");
+        var isMobile = function () {
+          return window.matchMedia("(max-width: 768px)").matches;
+        };
+        var setSubmenu = function (isOpen) {
+          submenu.hidden = !isOpen;
+          toggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
+        };
+        var showSubmenu = function () {
+          if (!isMobile()) setSubmenu(true);
+        };
+        var hideSubmenu = function () {
+          if (!isMobile()) setSubmenu(false);
+        };
+
+        menu.addEventListener("mouseenter", showSubmenu);
+        menu.addEventListener("mouseleave", hideSubmenu);
+        menu.addEventListener("focusin", showSubmenu);
+        menu.addEventListener("focusout", function () {
+          window.setTimeout(function () {
+            if (!menu.contains(document.activeElement)) hideSubmenu();
+          });
+        });
+        toggle.addEventListener("click", function (event) {
+          if (!isMobile()) return;
+
+          event.preventDefault();
+          setSubmenu(submenu.hidden);
+        });
+      });
+    });
+  </script>
  </header>
   <main>
 <div class="push-center" itemscope itemtype="http://schema.org/BlogPosting">
     
-<meta itemprop="name" content="Messages">
-<meta itemprop="description" content="Versatile and refined messages, ideal for daily use">
-
-
-<meta itemprop="datePublished" content="2017-04-10T16:41:34&#43;01:00" />
-<meta itemprop="dateModified" content="2017-04-10T16:41:34&#43;01:00" />
-<meta itemprop="wordCount" content="251">
-
-
-
-<meta itemprop="keywords" content="" />
-
+  <meta itemprop="name" content="Messages">
+  <meta itemprop="description" content="Versatile and refined messages, ideal for daily use">
+  <meta itemprop="datePublished" content="2017-04-10T16:41:34+01:00">
+  <meta itemprop="dateModified" content="2017-04-10T16:41:34+01:00">
+  <meta itemprop="wordCount" content="251">
 <div id="hero">
     <h1 itemprop="headline">  Messages</h1>
     
@@ -153,33 +197,33 @@
 <div id="post-box">
 <div id="post" itemprop="articleBody">
     
-    <p><h3 class="section-head" id="h-usage"><a href="#h-usage">Usage</a></h3>
+    <h3 class="section-head" id="h-usage"><a href="#h-usage">Usage</a></h3>
 <div class="example">
   <div class="message open" data-component="message" data-loaded="true">
     You have 2 modules waiting to installation. <a href="#install">Install</a> <span class="close small"></span>
   </div>
-  <pre class="code">&lt;div <span class="hljs-class"><span class="hljs-keyword">class</span></span>=<span class="hljs-string">&ldquo;message&rdquo;</span> data-component=<span class="hljs-string">&ldquo;message&rdquo;</span>&gt; &hellip;  &lt;span <span class="hljs-class"><span class="hljs-keyword">class</span></span>=<span class="hljs-string">&ldquo;close small&rdquo;</span>&gt;<span class="xml"><span class="hljs-tag">&lt;/<span class="hljs-name">span</span>&gt;</span></span><span class="xml"><span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span></span></pre>
+  <pre class="code">&lt;div <span class="hljs-class"><span class="hljs-keyword">class</span></span>=<span class="hljs-string">"message"</span> data-component=<span class="hljs-string">"message"</span>&gt; ...  &lt;span <span class="hljs-class"><span class="hljs-keyword">class</span></span>=<span class="hljs-string">"close small"</span>&gt;<span class="xml"><span class="hljs-tag">&lt;/<span class="hljs-name">span</span>&gt;</span></span><span class="xml"><span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span></span></pre>
 </div>
 <div class="example">
   <div class="message error open" data-component="message" data-loaded="true">
     You have 2 modules waiting to installation. <a href="">Install</a> <span class="close small"></span>
   </div>
-  <pre class="code">&lt;div <span class="hljs-class"><span class="hljs-keyword">class</span></span>=<span class="hljs-string">&ldquo;message error&rdquo;</span> data-component=<span class="hljs-string">&ldquo;message&rdquo;</span>&gt; &hellip;  &lt;span <span class="hljs-class"><span class="hljs-keyword">class</span></span>=<span class="hljs-string">&ldquo;close small&rdquo;</span>&gt;<span class="xml"><span class="hljs-tag">&lt;/<span class="hljs-name">span</span>&gt;</span></span><span class="xml"><span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span></span></pre>
+  <pre class="code">&lt;div <span class="hljs-class"><span class="hljs-keyword">class</span></span>=<span class="hljs-string">"message error"</span> data-component=<span class="hljs-string">"message"</span>&gt; ...  &lt;span <span class="hljs-class"><span class="hljs-keyword">class</span></span>=<span class="hljs-string">"close small"</span>&gt;<span class="xml"><span class="hljs-tag">&lt;/<span class="hljs-name">span</span>&gt;</span></span><span class="xml"><span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span></span></pre>
 </div>
 <div class="example">
   <div class="message success open" data-component="message" data-loaded="true">
     You have 2 modules waiting to installation. <a href="">Install</a> <span class="close small"></span>
   </div>
-  <pre class="code">&lt;div <span class="hljs-class"><span class="hljs-keyword">class</span></span>=<span class="hljs-string">&ldquo;message success&rdquo;</span> data-component=<span class="hljs-string">&ldquo;message&rdquo;</span>&gt; &hellip;  &lt;span <span class="hljs-class"><span class="hljs-keyword">class</span></span>=<span class="hljs-string">&ldquo;close small&rdquo;</span>&gt;<span class="xml"><span class="hljs-tag">&lt;/<span class="hljs-name">span</span>&gt;</span></span><span class="xml"><span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span></span></pre>
+  <pre class="code">&lt;div <span class="hljs-class"><span class="hljs-keyword">class</span></span>=<span class="hljs-string">"message success"</span> data-component=<span class="hljs-string">"message"</span>&gt; ...  &lt;span <span class="hljs-class"><span class="hljs-keyword">class</span></span>=<span class="hljs-string">"close small"</span>&gt;<span class="xml"><span class="hljs-tag">&lt;/<span class="hljs-name">span</span>&gt;</span></span><span class="xml"><span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span></span></pre>
 </div>
 <div class="example">
   <div class="message warning open" data-component="message" data-loaded="true">
     <h5>Warning!</h5>You have 2 modules waiting to installation. <a href="">Install</a> <span class="close small"></span>
   </div>
-  <pre class="code skip"><span class="hljs-tag">&lt;<span class="hljs-name">div</span> <span class="hljs-attr">class</span>=<span class="hljs-string">&ldquo;message warning&rdquo;</span> <span class="hljs-attr">data-component</span>=<span class="hljs-string">&ldquo;message&rdquo;</span>&gt;</span>
-    <span class="hljs-tag">&lt;<span class="hljs-name">h5</span>&gt;</span>&hellip;<span class="hljs-tag">&lt;/<span class="hljs-name">h5</span>&gt;</span>
-    &hellip;
-    <span class="hljs-tag">&lt;<span class="hljs-name">span</span> <span class="hljs-attr">class</span>=<span class="hljs-string">&ldquo;close small&rdquo;</span>&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">span</span>&gt;</span>
+  <pre class="code skip"><span class="hljs-tag">&lt;<span class="hljs-name">div</span> <span class="hljs-attr">class</span>=<span class="hljs-string">"message warning"</span> <span class="hljs-attr">data-component</span>=<span class="hljs-string">"message"</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">h5</span>&gt;</span>...<span class="hljs-tag">&lt;/<span class="hljs-name">h5</span>&gt;</span>
+    ...
+    <span class="hljs-tag">&lt;<span class="hljs-name">span</span> <span class="hljs-attr">class</span>=<span class="hljs-string">"close small"</span>&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">span</span>&gt;</span>
 <span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span>
 </pre>
 </div>
@@ -187,19 +231,19 @@
   <div class="message focus open" data-component="message" data-loaded="true">
     You have 2 modules waiting to installation. <a href="">Install</a> <span class="close small"></span>
   </div>
-  <pre class="code">&lt;div <span class="hljs-class"><span class="hljs-keyword">class</span></span>=<span class="hljs-string">&ldquo;message focus&rdquo;</span> data-component=<span class="hljs-string">&ldquo;message&rdquo;</span>&gt; &hellip;  &lt;span <span class="hljs-class"><span class="hljs-keyword">class</span></span>=<span class="hljs-string">&ldquo;close small&rdquo;</span>&gt;<span class="xml"><span class="hljs-tag">&lt;/<span class="hljs-name">span</span>&gt;</span></span><span class="xml"><span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span></span></pre>
+  <pre class="code">&lt;div <span class="hljs-class"><span class="hljs-keyword">class</span></span>=<span class="hljs-string">"message focus"</span> data-component=<span class="hljs-string">"message"</span>&gt; ...  &lt;span <span class="hljs-class"><span class="hljs-keyword">class</span></span>=<span class="hljs-string">"close small"</span>&gt;<span class="xml"><span class="hljs-tag">&lt;/<span class="hljs-name">span</span>&gt;</span></span><span class="xml"><span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span></span></pre>
 </div>
 <div class="example">
   <div class="message black open" data-component="message" data-loaded="true">
     You have 2 modules waiting to installation. <a href="">Install</a> <span class="close small white"></span>
   </div>
-  <pre class="code">&lt;div <span class="hljs-class"><span class="hljs-keyword">class</span></span>=<span class="hljs-string">&ldquo;message black&rdquo;</span> data-component=<span class="hljs-string">&ldquo;message&rdquo;</span>&gt; &hellip;  &lt;span <span class="hljs-class"><span class="hljs-keyword">class</span></span>=<span class="hljs-string">&ldquo;close small&rdquo;</span>&gt;<span class="xml"><span class="hljs-tag">&lt;/<span class="hljs-name">span</span>&gt;</span></span><span class="xml"><span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span></span></pre>
+  <pre class="code">&lt;div <span class="hljs-class"><span class="hljs-keyword">class</span></span>=<span class="hljs-string">"message black"</span> data-component=<span class="hljs-string">"message"</span>&gt; ...  &lt;span <span class="hljs-class"><span class="hljs-keyword">class</span></span>=<span class="hljs-string">"close small"</span>&gt;<span class="xml"><span class="hljs-tag">&lt;/<span class="hljs-name">span</span>&gt;</span></span><span class="xml"><span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span></span></pre>
 </div>
 <div class="example">
   <div class="message inverted open" data-component="message" data-loaded="true">
     You have 2 modules waiting to installation. <a href="">Install</a> <span class="close small"></span>
   </div>
-  <pre class="code">&lt;div <span class="hljs-class"><span class="hljs-keyword">class</span></span>=<span class="hljs-string">&ldquo;message inverted&rdquo;</span> data-component=<span class="hljs-string">&ldquo;message&rdquo;</span>&gt; &hellip;  &lt;span <span class="hljs-class"><span class="hljs-keyword">class</span></span>=<span class="hljs-string">&ldquo;close small&rdquo;</span>&gt;<span class="xml"><span class="hljs-tag">&lt;/<span class="hljs-name">span</span>&gt;</span></span><span class="xml"><span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span></span></pre>
+  <pre class="code">&lt;div <span class="hljs-class"><span class="hljs-keyword">class</span></span>=<span class="hljs-string">"message inverted"</span> data-component=<span class="hljs-string">"message"</span>&gt; ...  &lt;span <span class="hljs-class"><span class="hljs-keyword">class</span></span>=<span class="hljs-string">"close small"</span>&gt;<span class="xml"><span class="hljs-tag">&lt;/<span class="hljs-name">span</span>&gt;</span></span><span class="xml"><span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span></span></pre>
 </div>
 <h3 class="section-head" id="h-options"><a href="#h-options">Options</a></h3>
 <table>
@@ -235,13 +279,13 @@
 </table>
 <h4>Set an option</h4>
 <p>Via data attribute:</p>
-<pre class="code skip">&lt;<span class="hljs-keyword">div</span> <span class="hljs-built_in">class</span>=<span class="hljs-string">&ldquo;message&rdquo;</span> data-component=<span class="hljs-string">&ldquo;message&rdquo;</span> data-close-selector=<span class="hljs-string">&rdquo;.my-custom-close&rdquo;</span>&gt;
-    &hellip; &lt;span <span class="hljs-built_in">class</span>=<span class="hljs-string">&ldquo;my-custom-close small&rdquo;</span>&gt;&lt;/span&gt;
+<pre class="code skip">&lt;<span class="hljs-keyword">div</span> <span class="hljs-built_in">class</span>=<span class="hljs-string">"message"</span> data-component=<span class="hljs-string">"message"</span> data-close-selector=<span class="hljs-string">".my-custom-close"</span>&gt;
+    ... &lt;span <span class="hljs-built_in">class</span>=<span class="hljs-string">"my-custom-close small"</span>&gt;&lt;/span&gt;
 &lt;/<span class="hljs-keyword">div</span>&gt;
 </pre>
 <p>Via Javascript:</p>
-<pre class="code skip"><span class="hljs-variable">$(</span><span class="hljs-string">&rsquo;#my-message&rsquo;</span>).message({
-    <span class="hljs-symbol">closeSelector:</span> <span class="hljs-string">&rsquo;.my-custom-close&rsquo;</span>
+<pre class="code skip"><span class="hljs-variable">$(</span><span class="hljs-string">'#my-message'</span>).message({
+    <span class="hljs-symbol">closeSelector:</span> <span class="hljs-string">'.my-custom-close'</span>
 });
 </pre>
 <h3 class="section-head" id="h-methods"><a href="#h-methods">Methods</a></h3>
@@ -268,7 +312,7 @@
   </tbody>
 </table>
 <h4>Example</h4>
-<pre class="code">$(<span class="hljs-string">&rsquo;#my-message&rsquo;</span>).<span class="hljs-keyword">message</span>(<span class="hljs-string">&lsquo;close&rsquo;</span>);</pre>
+<pre class="code">$(<span class="hljs-string">'#my-message'</span>).<span class="hljs-keyword">message</span>(<span class="hljs-string">'close'</span>);</pre>
 <h3 class="section-head" id="h-callbacks"><a href="#h-callbacks">Callbacks</a></h3>
 <table>
   <thead>
@@ -297,11 +341,11 @@
   </tbody>
 </table>
 <h4>Example</h4>
-<pre class="code skip">$(<span class="hljs-string">&rsquo;#my-message&rsquo;</span>).on(<span class="hljs-string">&lsquo;closed.message&rsquo;</span>, <span class="hljs-function"><span class="hljs-keyword">function</span>(<span class="hljs-params"></span>)
+<pre class="code skip">$(<span class="hljs-string">'#my-message'</span>).on(<span class="hljs-string">'closed.message'</span>, <span class="hljs-function"><span class="hljs-keyword">function</span>(<span class="hljs-params"></span>)
 </span>{
     <span class="hljs-comment">// do something</span>
 })
-</pre></p>
+</pre>
 
 
 </div>

@@ -1,0 +1,26 @@
+{{ define "title"}} {{ .Title}} {{end}}
+{{ define "header"}} {{ partial "header" .}} {{end}}
+
+{{ define "main" }}
+<style>
+  @media (max-width: 768px) {
+    table tr td:nth-child(1), table tr td:nth-child(2) {
+      display: block;
+      width: 100%;
+      margin: 0;
+    }
+  }
+</style>
+
+<div id="hero" class="wrap">
+  <h1>{{ .Title }}</h1>
+  <p>{{ .Params.description }}</p>
+</div>
+<ul id="posts">
+  {{ .RawContent | safeHTML }}
+</ul>
+{{ end }}
+
+{{ define "footer" }}
+  {{ partial "footer" . }}
+{{ end }}

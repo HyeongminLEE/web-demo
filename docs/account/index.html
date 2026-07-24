@@ -2,6 +2,7 @@
 <html lang="en-us">
 
 <head>
+ <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&family=Roboto+Mono:wght@400&display=swap" rel="stylesheet">
  
 <script async src="https://www.googletagmanager.com/gtag/js?id=UA-108616338-2"></script>
 <script>
@@ -11,7 +12,7 @@
 
   gtag('config', 'UA-108616338-2');
 </script>
-  <meta name="generator" content="Hugo 0.40.1" />
+  <meta name="generator" content="Hugo 0.133.0">
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -29,36 +30,18 @@
   <meta name="author" content="newpixcom">
 
 
-  <meta property="og:title" content="Sign In" />
-<meta property="og:description" content="Email   Password   Log in
-Forgot password?
-If you have any questions about authorization or you&#39;re our customer but haven&#39;t receive your login credentials, just send us a short email at support@company.com and we&#39;ll fix it right away.
- " />
-<meta property="og:type" content="article" />
-<meta property="og:url" content="http://mvp.yonsei.ac.kr/account/" />
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+  <meta property="og:url" content="http://mvp.yonsei.ac.kr/account/">
+  <meta property="og:site_name" content="MVP LAB">
+  <meta property="og:title" content="Sign In">
+  <meta property="og:description" content="&lt;div class=&#34;form-item&#34;&gt;&lt;label&gt;Email &lt;span id=&#34;user-email-validation-error&#34;&gt;&lt;/span&gt;&lt;/label&gt;&lt;input type=&#34;email&#34; name=&#34;user-email&#34; autofocus=&#34;true&#34; autocomplete=&#34;off&#34; style=&#34;background-image: url(&amp;quot;data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAASCAYAAABSO15qAAAAAXNSR0IArs4c6QAAAPhJREFUOBHlU70KgzAQPlMhEvoQTg6OPoOjT&#43;JWOnRqkUKHgqWP4OQbOPokTk6OTkVULNSLVc62oJmbIdzd95NcuGjX2/3YVI/Ts&#43;t0WLE2ut5xsQ0O&#43;90F6UxFjAI8qNcEGONia08e6MNONYwCS7EQAizLmtGUDEzTBNd1fxsYhjEBnHPQNG3KKTYV34F8ec/zwHEciOMYyrIE3/ehKAqIoggo9inGXKmFXwbyBkmSQJqmUNe15IRhCG3byphitm1/eUzDM4qR0TTNjEixGdAnSi3keS5vSk2UDKqqgizLqB4YzvassiKhGtZ/jDMtLOnHz7TE&#43;yf8BaDZXA509yeBAAAAAElFTkSuQmCC&amp;quot;); background-repeat: no-repeat; background-attachment: scroll; background-size: 16px 18px; background-position: 98% 50%; cursor: auto;&#34;&gt;&lt;/div&gt;&lt;div class=&#34;form-item&#34;&gt;&lt;label&gt;Password &lt;span id=&#34;user-password-validation-error&#34;&gt;&lt;/span&gt;&lt;/label&gt;&lt;input type=&#34;password&#34; name=&#34;user-password&#34; autocomplete=&#34;off&#34; style=&#34;background-image: url(&amp;quot;data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAASCAYAAABSO15qAAAAAXNSR0IArs4c6QAAAPhJREFUOBHlU70KgzAQPlMhEvoQTg6OPoOjT&#43;JWOnRqkUKHgqWP4OQbOPokTk6OTkVULNSLVc62oJmbIdzd95NcuGjX2/3YVI/Ts&#43;t0WLE2ut5xsQ0O&#43;90F6UxFjAI8qNcEGONia08e6MNONYwCS7EQAizLmtGUDEzTBNd1fxsYhjEBnHPQNG3KKTYV34F8ec/zwHEciOMYyrIE3/ehKAqIoggo9inGXKmFXwbyBkmSQJqmUNe15IRhCG3byphitm1/eUzDM4qR0TTNjEixGdAnSi3keS5vSk2UDKqqgizLqB4YzvassiKhGtZ/jDMtLOnHz7TE&#43;yf8BaDZXA509yeBAAAAAElFTkSuQmCC&amp;quot;); background-repeat: no-repeat; background-attachment: scroll; background-size: 16px 18px; background-position: 98% 50%; cursor: auto;&#34;&gt;&lt;/div&gt;&lt;p&gt;&lt;button class=&#34;button primary width-100&#34;&gt;Log in&lt;/button&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&#34;/password-recovery/&#34; class=&#34;small muted&#34;&gt;Forgot password?&lt;/a&gt;&lt;/p&gt;&lt;p class=&#34;small&#34;&gt;If you have any questions about authorization or you&#39;re our customer but haven&#39;t receive your login credentials, just send us a short email at &lt;b&gt;support@company.">
+  <meta property="og:locale" content="en_us">
+  <meta property="og:type" content="article">
 
   
 
 
 
 
-  
-  
   
   
   
@@ -100,15 +83,42 @@ If you have any questions about authorization or you&#39;re our customer but hav
       <ul>
        
        
-    <li><a href="/members/" >Members</a></li>
+    
+    <li class="members-menu has-submenu">
+      <a href="/members/students/" aria-expanded="false" >Members</a>
+      <ul class="nav-submenu" hidden>
+        <li><a href="/professor/">Professor</a></li>
+        <li><a href="/members/students/">Students</a></li>
+        <li><a href="/members/alumni/">Alumni</a></li>
+      </ul>
+    </li>
+    
+    
     
     <li><a href="/research/" >Research</a></li>
     
-    <li><a href="/publications/" >Publications</a></li>
+    
+    
+    <li class="publications-menu has-submenu">
+      <a href="/publications/" aria-expanded="false" >Publications</a>
+      <ul class="nav-submenu" hidden>
+        <li><a href="/publications/">International Conference</a></li>
+        <li><a href="/publications-int-conf/">International Journal</a></li>
+        <li><a href="/publications-dom/">Domestic Publication</a></li>
+        <li><a href="/publications-int-pat/">International Patent</a></li>
+        <li><a href="/publications-dom-pat/">Domestic Patent</a></li>
+        <li><a href="/publications-std/">Standardization</a></li>
+      </ul>
+    </li>
+    
+    
     
     <li><a href="/projects/" >Projects</a></li>
     
+    
+    
     <li><a href="/contact/" >Contact</a></li>
+    
     
       </ul>
     </nav>
@@ -118,6 +128,42 @@ If you have any questions about authorization or you&#39;re our customer but hav
       </ul>
     </nav>
   </div>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      document.querySelectorAll(".has-submenu").forEach(function (menu) {
+        var toggle = menu.firstElementChild;
+        var submenu = menu.querySelector(".nav-submenu");
+        var isMobile = function () {
+          return window.matchMedia("(max-width: 768px)").matches;
+        };
+        var setSubmenu = function (isOpen) {
+          submenu.hidden = !isOpen;
+          toggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
+        };
+        var showSubmenu = function () {
+          if (!isMobile()) setSubmenu(true);
+        };
+        var hideSubmenu = function () {
+          if (!isMobile()) setSubmenu(false);
+        };
+
+        menu.addEventListener("mouseenter", showSubmenu);
+        menu.addEventListener("mouseleave", hideSubmenu);
+        menu.addEventListener("focusin", showSubmenu);
+        menu.addEventListener("focusout", function () {
+          window.setTimeout(function () {
+            if (!menu.contains(document.activeElement)) hideSubmenu();
+          });
+        });
+        toggle.addEventListener("click", function (event) {
+          if (!isMobile()) return;
+
+          event.preventDefault();
+          setSubmenu(submenu.hidden);
+        });
+      });
+    });
+  </script>
  </header>
   <main>
 
@@ -138,21 +184,20 @@ If you have any questions about authorization or you&#39;re our customer but hav
 <ul id="posts">
 
  <form action="" data-component="validate" method="post" class="form form-centered"><input type="hidden" name="authorize-token" value="">
+<pre><code>&lt;div class=&quot;form-item&quot;&gt;
+    &lt;label&gt;Email &lt;span id=&quot;user-email-validation-error&quot;&gt;&lt;/span&gt;&lt;/label&gt;
+    &lt;input type=&quot;email&quot; name=&quot;user-email&quot; autofocus=&quot;true&quot; autocomplete=&quot;off&quot; style=&quot;background-image: url(&amp;quot;data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAASCAYAAABSO15qAAAAAXNSR0IArs4c6QAAAPhJREFUOBHlU70KgzAQPlMhEvoQTg6OPoOjT+JWOnRqkUKHgqWP4OQbOPokTk6OTkVULNSLVc62oJmbIdzd95NcuGjX2/3YVI/Ts+t0WLE2ut5xsQ0O+90F6UxFjAI8qNcEGONia08e6MNONYwCS7EQAizLmtGUDEzTBNd1fxsYhjEBnHPQNG3KKTYV34F8ec/zwHEciOMYyrIE3/ehKAqIoggo9inGXKmFXwbyBkmSQJqmUNe15IRhCG3byphitm1/eUzDM4qR0TTNjEixGdAnSi3keS5vSk2UDKqqgizLqB4YzvassiKhGtZ/jDMtLOnHz7TE+yf8BaDZXA509yeBAAAAAElFTkSuQmCC&amp;quot;); background-repeat: no-repeat; background-attachment: scroll; background-size: 16px 18px; background-position: 98% 50%; cursor: auto;&quot;&gt;
+&lt;/div&gt;
 
-    <div class="form-item">
-        <label>Email <span id="user-email-validation-error"></span></label>
-        <input type="email" name="user-email" autofocus="true" autocomplete="off" style="background-image: url(&quot;data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAASCAYAAABSO15qAAAAAXNSR0IArs4c6QAAAPhJREFUOBHlU70KgzAQPlMhEvoQTg6OPoOjT+JWOnRqkUKHgqWP4OQbOPokTk6OTkVULNSLVc62oJmbIdzd95NcuGjX2/3YVI/Ts+t0WLE2ut5xsQ0O+90F6UxFjAI8qNcEGONia08e6MNONYwCS7EQAizLmtGUDEzTBNd1fxsYhjEBnHPQNG3KKTYV34F8ec/zwHEciOMYyrIE3/ehKAqIoggo9inGXKmFXwbyBkmSQJqmUNe15IRhCG3byphitm1/eUzDM4qR0TTNjEixGdAnSi3keS5vSk2UDKqqgizLqB4YzvassiKhGtZ/jDMtLOnHz7TE+yf8BaDZXA509yeBAAAAAElFTkSuQmCC&quot;); background-repeat: no-repeat; background-attachment: scroll; background-size: 16px 18px; background-position: 98% 50%; cursor: auto;">
-    </div>
+&lt;div class=&quot;form-item&quot;&gt;
+    &lt;label&gt;Password &lt;span id=&quot;user-password-validation-error&quot;&gt;&lt;/span&gt;&lt;/label&gt;
+    &lt;input type=&quot;password&quot; name=&quot;user-password&quot; autocomplete=&quot;off&quot; style=&quot;background-image: url(&amp;quot;data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAASCAYAAABSO15qAAAAAXNSR0IArs4c6QAAAPhJREFUOBHlU70KgzAQPlMhEvoQTg6OPoOjT+JWOnRqkUKHgqWP4OQbOPokTk6OTkVULNSLVc62oJmbIdzd95NcuGjX2/3YVI/Ts+t0WLE2ut5xsQ0O+90F6UxFjAI8qNcEGONia08e6MNONYwCS7EQAizLmtGUDEzTBNd1fxsYhjEBnHPQNG3KKTYV34F8ec/zwHEciOMYyrIE3/ehKAqIoggo9inGXKmFXwbyBkmSQJqmUNe15IRhCG3byphitm1/eUzDM4qR0TTNjEixGdAnSi3keS5vSk2UDKqqgizLqB4YzvassiKhGtZ/jDMtLOnHz7TE+yf8BaDZXA509yeBAAAAAElFTkSuQmCC&amp;quot;); background-repeat: no-repeat; background-attachment: scroll; background-size: 16px 18px; background-position: 98% 50%; cursor: auto;&quot;&gt;
+&lt;/div&gt;
 
-    <div class="form-item">
-        <label>Password <span id="user-password-validation-error"></span></label>
-        <input type="password" name="user-password" autocomplete="off" style="background-image: url(&quot;data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAASCAYAAABSO15qAAAAAXNSR0IArs4c6QAAAPhJREFUOBHlU70KgzAQPlMhEvoQTg6OPoOjT+JWOnRqkUKHgqWP4OQbOPokTk6OTkVULNSLVc62oJmbIdzd95NcuGjX2/3YVI/Ts+t0WLE2ut5xsQ0O+90F6UxFjAI8qNcEGONia08e6MNONYwCS7EQAizLmtGUDEzTBNd1fxsYhjEBnHPQNG3KKTYV34F8ec/zwHEciOMYyrIE3/ehKAqIoggo9inGXKmFXwbyBkmSQJqmUNe15IRhCG3byphitm1/eUzDM4qR0TTNjEixGdAnSi3keS5vSk2UDKqqgizLqB4YzvassiKhGtZ/jDMtLOnHz7TE+yf8BaDZXA509yeBAAAAAElFTkSuQmCC&quot;); background-repeat: no-repeat; background-attachment: scroll; background-size: 16px 18px; background-position: 98% 50%; cursor: auto;">
-    </div>
-
-    <p><button class="button primary width-100">Log in</button></p>
-    <p><a href="/password-recovery/" class="small muted">Forgot password?</a></p>
-    <p class="small">If you have any questions about authorization or you're our customer but haven't receive your login credentials, just send us a short email at <b>support@company.com</b> and we'll fix it right away.</p>
-
+&lt;p&gt;&lt;button class=&quot;button primary width-100&quot;&gt;Log in&lt;/button&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;/password-recovery/&quot; class=&quot;small muted&quot;&gt;Forgot password?&lt;/a&gt;&lt;/p&gt;
+&lt;p class=&quot;small&quot;&gt;If you have any questions about authorization or you're our customer but haven't receive your login credentials, just send us a short email at &lt;b&gt;support@company.com&lt;/b&gt; and we'll fix it right away.&lt;/p&gt;
+</code></pre>
 </form>
 
   

@@ -5,6 +5,10 @@ theme = "kube"
 description = "Image and Video Pattern Recogntion"
 Paginate = 4
 publishDir = "docs"
+
+[markup.goldmark.renderer]
+  unsafe = true
+
 [Params]
   RSSLink = "/index.xml"
   author = "newpixcom" # add your company name

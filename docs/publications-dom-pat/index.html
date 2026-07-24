@@ -2,6 +2,7 @@
 <html lang="en-us">
 
 <head>
+ <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&family=Roboto+Mono:wght@400&display=swap" rel="stylesheet">
  
 <script async src="https://www.googletagmanager.com/gtag/js?id=UA-108616338-2"></script>
 <script>
@@ -11,7 +12,7 @@
 
   gtag('config', 'UA-108616338-2');
 </script>
-  <meta name="generator" content="Hugo 0.40.1" />
+  <meta name="generator" content="Hugo 0.133.0">
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -31,23 +32,12 @@
   <meta name="author" content="newpixcom">
 
 
-  <meta property="og:title" content="Publications" />
-<meta property="og:description" content="" />
-<meta property="og:type" content="website" />
-<meta property="og:url" content="http://mvp.yonsei.ac.kr/publications-dom-pat/" />
-
-
-
-
-
-
-
-
-
-
-
-
-
+  <meta property="og:url" content="http://mvp.yonsei.ac.kr/publications-dom-pat/">
+  <meta property="og:site_name" content="MVP LAB">
+  <meta property="og:title" content="Publications">
+  <meta property="og:description" content="International JournalInternational ConferenceDomestic PublicationInternational PatentDomestic PatentStandardizationDomestic Patent------등록자기 집중 방식 객체 추적 장치 및 방법10-2359982, Fab. 2022다중 CCTV 환경에서의 보행자 추적 장치 및 방법10-2355006, Jan. 2022요소 간 관계 추출 기반 이종 얼굴 인식 장치 및 방법10-2356438, Jan. 2022동적 객체 검출 장치 및 방법10-2345996, Dec. 2021포인트 클라우드 기반 검출 객체 오류 보정 장치 및 방법10-2310790, Oct.">
+  <meta property="og:locale" content="en_us">
+  <meta property="og:type" content="website">
 
   
 
@@ -57,9 +47,7 @@
   
   
   
-  
-  
-  <link href="http://mvp.yonsei.ac.kr/publications-dom-pat/index.xml" rel="alternate" type="application/rss+xml" title="MVP LAB" /> 
+  <link href="/publications-dom-pat/index.xml" rel="alternate" type="application/rss&#43;xml" title="MVP LAB" /> 
 
   <link rel="canonical" href="http://mvp.yonsei.ac.kr/publications-dom-pat/">  
 
@@ -98,15 +86,42 @@
       <ul>
        
        
-    <li><a href="/members/" >Members</a></li>
+    
+    <li class="members-menu has-submenu">
+      <a href="/members/students/" aria-expanded="false" >Members</a>
+      <ul class="nav-submenu" hidden>
+        <li><a href="/professor/">Professor</a></li>
+        <li><a href="/members/students/">Students</a></li>
+        <li><a href="/members/alumni/">Alumni</a></li>
+      </ul>
+    </li>
+    
+    
     
     <li><a href="/research/" >Research</a></li>
     
-    <li><a href="/publications/" >Publications</a></li>
+    
+    
+    <li class="publications-menu has-submenu">
+      <a href="/publications/" aria-expanded="false" class="active">Publications</a>
+      <ul class="nav-submenu" hidden>
+        <li><a href="/publications/">International Conference</a></li>
+        <li><a href="/publications-int-conf/">International Journal</a></li>
+        <li><a href="/publications-dom/">Domestic Publication</a></li>
+        <li><a href="/publications-int-pat/">International Patent</a></li>
+        <li><a href="/publications-dom-pat/">Domestic Patent</a></li>
+        <li><a href="/publications-std/">Standardization</a></li>
+      </ul>
+    </li>
+    
+    
     
     <li><a href="/projects/" >Projects</a></li>
     
+    
+    
     <li><a href="/contact/" >Contact</a></li>
+    
     
       </ul>
     </nav>
@@ -116,23 +131,59 @@
       </ul>
     </nav>
   </div>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      document.querySelectorAll(".has-submenu").forEach(function (menu) {
+        var toggle = menu.firstElementChild;
+        var submenu = menu.querySelector(".nav-submenu");
+        var isMobile = function () {
+          return window.matchMedia("(max-width: 768px)").matches;
+        };
+        var setSubmenu = function (isOpen) {
+          submenu.hidden = !isOpen;
+          toggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
+        };
+        var showSubmenu = function () {
+          if (!isMobile()) setSubmenu(true);
+        };
+        var hideSubmenu = function () {
+          if (!isMobile()) setSubmenu(false);
+        };
+
+        menu.addEventListener("mouseenter", showSubmenu);
+        menu.addEventListener("mouseleave", hideSubmenu);
+        menu.addEventListener("focusin", showSubmenu);
+        menu.addEventListener("focusout", function () {
+          window.setTimeout(function () {
+            if (!menu.contains(document.activeElement)) hideSubmenu();
+          });
+        });
+        toggle.addEventListener("click", function (event) {
+          if (!isMobile()) return;
+
+          event.preventDefault();
+          setSubmenu(submenu.hidden);
+        });
+      });
+    });
+  </script>
  </header>
   <main>
 
-<div id="hero" class="wrap">
-  <h1 id="top-of-page">Publications</h1>
-</div>
+
+<span id="top-of-page" aria-hidden="true"></span>
 <div id="kube-pub">
 
 
 <style>
     .paper-title{
         margin-bottom: 0;
-        color: darkblue;
-        }
+        color: black;
+        font-size: 17px;
+    }
     .paper-author{
-        font-weight: bold;
-        }
+        font-size: 16px;
+    }
     #teleport{
         text-decoration: none;
         color: #3794de;
@@ -152,17 +203,7 @@
         }
 </style>
 
-<div id="action-buttons" style="margin-bottom: 15px; margin-top: 10px;">
-<a class="button outline big" href="/publications">International Conference</a>
-<a class="button outline big" href="/publications-int-conf">International Journal</a>
-<a class="button outline big" href="/publications-dom">Domestic Publication</a>
-</div>
 
-<div id="action-buttons">
-<a class="button outline big" href="/publications-int-pat">International Patent</a>
-<a class="button primary big" href="/publications-dom-pat">Domestic Patent</a>
-<a class="button outline big" href="/publications-std">Standardization</a>
-</div>
 
 <h2 id="h2-style-font-size-35px-domestic-patent-h2"><h2 style="font-size: 35px;">Domestic Patent</h2></h2>
 
@@ -438,8 +479,9 @@
 <p><a href="#top-of-page" id="teleport">[top]</a></p>
 
 </div>
+
 </main>
-  <footer> 
+  <footer>
     <footer id="footer" style="display: block !important">
     <nav>
       <ul>
@@ -449,7 +491,7 @@
     <div>COPYRIGHT&copy; 2018 IMAGE AND VIDEO PATTERN RECOGNITION LAB. ALL RIGHTS RESERVED. (MVPRL)</div>
     <div>Icons made by <a href="https://www.flaticon.com/authors/smashicons" title="Smashicons">Smashicons</a> from <a href="https://www.flaticon.com/" title="Flaticon">www.flaticon.com</a> is licensed by <a href="http://creativecommons.org/licenses/by/3.0/" title="Creative Commons BY 3.0" target="_blank">CC 3.0 BY</a></div>
     <div>Made and managed by <a href="/members/hyeongminlee/">Hyeongmin Lee</a></div>
-  </footer> 
+  </footer>
 </footer>
 
 

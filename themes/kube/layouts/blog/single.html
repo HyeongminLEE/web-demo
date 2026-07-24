@@ -46,7 +46,7 @@
         {{ partial "post/related-content" . }}
     </div>
     
-    {{ if .Site.DisqusShortname }}
+    {{ if .Site.Config.Services.Disqus.Shortname }}
     <article>
         {{ template "_internal/disqus.html" . }}
     </article>

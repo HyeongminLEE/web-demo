@@ -1,6 +1,6 @@
 +++
 draft= false
 title = "Members"
-description = "Professor: 1, Post Doc: 0, Ph.D: 23,  M.S: 1,  Total: 24"
+description = "Professor: 1, Post Doc: 1, Ph.D: 15, M.S: 3, Total: 20"
 +++
 

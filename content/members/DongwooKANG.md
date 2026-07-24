@@ -1,6 +1,6 @@
 +++
 title = "Dongwoo Kang"
-description = "M.S/Ph.D 4th"
+description = "M.S/Ph.D"
 weight = 340
 draft = false
 toc = true
@@ -18,7 +18,7 @@ bref = "/members/DongwooKANG.jpg"
             <ul class="member_info">
                 <li style="font-size: 18px"><b>Research Area</b>
                     <ul class="interest">
-                        <li style="margin-bottom: 5px">TBD</li>
+                        <li style="margin-bottom: 5px">Video Frame Interpolation</li>
                     </ul>
                 </li>
                 <li style="font-size: 18px"><b>E-mail</b>
@@ -27,8 +27,6 @@ bref = "/members/DongwooKANG.jpg"
                     </ul>
                 </li>
             </ul>
-
-
          </td>
     </tr>
 </table>

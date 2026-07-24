@@ -1,6 +1,6 @@
 +++
 title = "WonJoon Lee"
-description = "M.S/Ph.D 2nd"
+description = "M.S/Ph.D"
 weight = 380
 draft = false
 toc = true
@@ -18,7 +18,7 @@ bref = "/members/WonjoonLEE.jpg"
             <ul class="member_info">
                 <li style="font-size: 18px"><b>Research Area</b>
                     <ul class="interest">
-                        <li style="margin-bottom: 5px">TBD</li>
+                        <li style="margin-bottom: 5px">3D Computer Vision</li>
                     </ul>
                 </li>
                 <li style="font-size: 18px"><b>E-mail</b>
@@ -26,9 +26,13 @@ bref = "/members/WonjoonLEE.jpg"
                         <li style="margin-bottom: 5px">lwjinkorea@yonsei.ac.kr</li>
                     </ul>
                 </li>
+                <li style="font-size: 18px"><b>Links</b>
+                    <ul class="interest">
+                        <li style="margin-bottom: 5px"><a href="https://leewonjoon9868.github.io">Homepage</a></li>
+                        <li style="margin-bottom: 5px"><a href="https://github.com/LeeWonJoon9868">Github</a></li>
+                    </ul>
+                </li>
             </ul>
-
-
          </td>
     </tr>
 </table>

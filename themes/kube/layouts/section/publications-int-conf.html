@@ -1,15 +1,659 @@
 {{ define "title"}} {{ .Title}} {{end}}
 {{ define "header"}} {{ partial "header" .}} {{end}}
-
 {{ define "main" }}
 
-<div id="hero" class="wrap">
-  <h1 id="top-of-page">{{.Title }}</h1>
-</div>
-<div id="kube-pub">
-{{.Content}}
-</div>
-{{ end }} 
-{{ define "footer" }} 
-  {{ partial "footer" . }} 
+
+<span id="top-of-page" aria-hidden="true"></span>
+    <div id="kube-pub">
+
+
+      <style>
+        .paper-title{
+          margin-bottom: 0;
+          color: black;
+          font-size: 17px;
+        }
+        .paper-author{
+          font-size: 15px;
+        }
+
+        #teleport {
+          text-decoration: none;
+          color: #3794de;
+          display: block;
+          text-align: right;
+          font-size: 19px;
+        }
+
+        #teleport:hover {
+          text-decoration: none;
+          font-weight: bold;
+          color: #3794de;
+          display: block;
+          text-align: right;
+        }
+
+        .button {
+          width: 250px;
+        }
+
+        .author {
+          color: #313439;
+          text-decoration: none;
+        }
+
+        .author:hover {
+          color: #313439;
+          text-decoration: underline;
+        }
+
+        .publication-archive {
+            margin-top: 32px;
+            }
+        .publication-archive summary {
+            cursor: pointer;
+            color: #313439;
+            font-size: 20px;
+            font-weight: bold;
+            }
+        .publication-archive[open] summary {
+            margin-bottom: 15px;
+            }
+      </style>
+
+
+<h2 id="h2-style-font-size-35px-international-journal-h2"><h2 style="font-size: 35px;">International Journal</h2></h2>
+
+<p><br/>
+<h3 style="border-bottom: 2px solid; font-size: 25px;">2026</h3></p>
+
+<p><h5 class="paper-title">GoP-Based Quality Enhancement on Video Compression</h5>
+  <div class="paper-author">
+    Sangjin Lee, Chajin Shin, Hong-Goo Kang, Sangyoun Lee
+  </div>
+  <span style="font-size: 16px"><em>Transactions on Image Processing (<b>TIP</b>)</em></span>
+  <span style="font-size: 15px">
+    [<a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11585898">Paper</a>]
+  </span>
+</p>
+
+<p><h5 class="paper-title">Bidirectional Token-Masking AutoEncoder for Referring Image Segmentation</h5>
+  <div class="paper-author">
+    Minhyeok Lee, Dogyoon Lee, Jungho Lee, Suhwan Cho, Sangyoun Lee
+  </div>
+  <span style="font-size: 16px"><em>Pattern Recognition (<b>PR</b>)</em></span>
+  <span style="font-size: 15px">
+    [<a href="https://www.sciencedirect.com/science/article/pii/S0031320326009714/pdfft?crasolve=1&r=a1f8c5b918e6deb6&ts=1784789651581&rtype=https&vrr=UKN&redir=UKN&redir_fr=UKN&redir_arc=UKN&vhash=UKN&host=d3d3LnNjaWVuY2VkaXJlY3QuY29t&tsoh=d3d3LnNjaWVuY2VkaXJlY3QuY29t&rh=d3d3LnNjaWVuY2VkaXJlY3QuY29t&re=X2JsYW5rXw%3D%3D&ns_h=d3d3LnNjaWVuY2VkaXJlY3QuY29t&ns_e=X2JsYW5rXw%3D%3D&rh_fd=rrr)n%5Ed%60i%5E%60_dm%60%5Eo)%5Ejh&tsoh_fd=rrr)n%5Ed%60i%5E%60_dm%60%5Eo)%5Ejh&hc=~rrr)n%5Ed%60i%5E%60_dm%60%5Eo)%5Ejhwrrr)n%5Ed%60i%5E%60_dm%60%5Eo)%5Ejhwrrr)n%5Ed%60i%5E%60_dm%60%5Eo)%5Ejh&iv=7d2acd9144b17d5899198166b61aa820&token=363165393039393562653164303165616334616635326665623761393335616136623035393937323366353138616432636131343633643239383830363839346236326436323438336238623830633864316531303236373966306362396433366333343036373564343739326664643864396365646638353261373a643530636136326337353337383763356435653262663539&text=7ddc688b19323fdc268432993767cf0984ec68afd6ea5c11681b0c547783838d33901a89c414d7281fcd1ada0a1e89713af881cad5df630f1f8330afdc50ad2ff74e5881c9d56b0ee00cfcf539f77c5145d8d2e49d52876099fc102d26306dd885406ffcf83dc7ab19b719a89c54807c129a3acbb36cd8eec37ff57da98e4b9161b34d601db5ce1eff46d566cb42405a53c3f14aabbe6780d4c2cbad42d579ee2da82eac7912da545d3c65fe5bfb0d33afae1539fdf3ef93a762b60c6190dc840a2fb61fa5f42813f81da3d1388b63052b6713e7b9e97c64e66c75f34cbd4de5d0d91c0e98af46ab820e3515fa773fbefdfdf6218b48188a0c679de984438f0ec89da8507c21e5097252f1f9b0967cb3cd5f43767a05c8265ad00ec9104f9a2a19dee1e9d30bdc7879ee538fe5f8bab7&original=3f6d64353d6435636334643032366565323038386362346362643566306137373135643732267069643d312d73322e302d53303033313332303332363030393731342d6d61696e2e706466&chkp=1c&rack=a1f8c5b918e6deb6">Paper</a>]
+  </span>
+</p>
+
+<p><h5 class="paper-title">Generalizing CLIP Prompts for Zero-Shot Anomaly Detection</h5>
+  <div class="paper-author">
+    Donghyeong Kim, Chaewon Park, Suhwan Cho, Hyeonjeong Lim, Minseok Kang, Jungho Lee, Sangyoun Lee
+  </div>
+  <span style="font-size: 16px"><em>Pattern Recognition (<b>PR</b>)</em></span>
+  <span style="font-size: 15px">
+    [<a href="https://www.sciencedirect.com/science/article/pii/S0031320326003717/pdfft?crasolve=1&r=a1f8c78fcf4ddeb6&ts=1784789726700&rtype=https&vrr=UKN&redir=UKN&redir_fr=UKN&redir_arc=UKN&vhash=UKN&host=d3d3LnNjaWVuY2VkaXJlY3QuY29t&tsoh=d3d3LnNjaWVuY2VkaXJlY3QuY29t&rh=d3d3LnNjaWVuY2VkaXJlY3QuY29t&re=X2JsYW5rXw%3D%3D&ns_h=d3d3LnNjaWVuY2VkaXJlY3QuY29t&ns_e=X2JsYW5rXw%3D%3D&rh_fd=rrr)n%5Ed%60i%5E%60_dm%60%5Eo)%5Ejh&tsoh_fd=rrr)n%5Ed%60i%5E%60_dm%60%5Eo)%5Ejh&hc=~rrr)n%5Ed%60i%5E%60_dm%60%5Eo)%5Ejhwrrr)n%5Ed%60i%5E%60_dm%60%5Eo)%5Ejhwrrr)n%5Ed%60i%5E%60_dm%60%5Eo)%5Ejh&iv=5919871e249ec0c74589dc86817df5f0&token=373030313233646434623933343037326239666464346335373963363437393563663831316361363736363833346162663963323763333464353233333463343033373238643734656236646336393737343132396334646465623030396464346436346465366530323237633265666461323636636136336436303a663836366138316538656461343837396433626466356663&text=29800f820e41302c537d6d2a17a797318bfdd0e9affe49c9473da96e2aa5bb18df754f936620192f81cf78240cb5128804a4320f788b2ed2e4583b336e5be9d4ca5500552aef3775af1723ab35c0b9e04d41ed4b034de376bc7d14edae39a99e90554f05637142d6cca2bf87ea1fe6dc22e4bb8edac21ce9b9f18eff8347fa357a0c3cfe0c7cce6f49ad12f3bafc0fccbbc5940aa48b6ba7926f70e053579c5d7b0db8ae78e83a4aec0722450c76fd50109b3ca4fe4c927d1e2417d06350e73c9e5469ee1c9dff03587dbf4b40d748c49cc7789a47a15c1d5de77fec9ef6814ac242a835607e09f8b8c15625a8bfd3a871d9e795d2d9fa29f028878b52b7ad489eb8953908702f7f063376c42e36d9b70adbedb961f1ce2756b0d033326f56ebd2383adbe97a0ace342d8b475d3e1827&original=3f6d64353d6437313835633335343534373034303834643264353364653839343666636164267069643d312d73322e302d53303033313332303332363030333731372d6d61696e2e706466&chkp=1c&rack=a1f8c78fcf4ddeb6">Paper</a>]
+  </span>
+</p>
+
+
+<p><br/>
+<h3 style="border-bottom: 2px solid; font-size: 25px;">2025</h3></p>
+
+<p><h5 class="paper-title">Adaptive Grid Selection Training Strategy for Tiny Object Detection</h5>
+  <div class="paper-author">
+    Sunhyuk Yim, Myeongah Cho, Dongwoo Kang, Sangyoun Lee
+  </div>
+  <span style="font-size: 16px"><em>IEEE Access</em></span>
+  <span style="font-size: 15px">
+    [<a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11177486">Paper</a>]
+  </span>
+</p>
+
+<p><h5 class="paper-title">Sparse-DeRF: Deblurred Neural Radiance Fields from Sparse View</h5>
+  <div class="paper-author">
+    Dogyoon Lee, Donghyeong Kim, Jungho Lee, Minhyeok Lee, Seunghoon Lee, Sangyoun Lee
+  </div>
+  <span style="font-size: 16px"><em>Transactions on Pattern Analysis and Machine Intelligence (<b>TPAMI</b>)</em></span>
+  <span style="font-size: 15px">
+    [<a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10973794">Paper</a>] [<a href="https://dogyoonlee.github.io/sparsederf/">Project Page</a>]
+  </span>
+</p>
+
+<p><h5 class="paper-title">Treating Motion as Option with Output Selection for Unsupervised Video Object Segmentation</h5>
+  <div class="paper-author">
+    Suwhan Cho, Minhyeok Lee, Jungho Lee, Myeongah Cho, Seungwook Park, Jaeyeob Kim, Hyunsung Jang, Sangyoun Lee
+  </div>
+  <span style="font-size: 16px"><em>Transactions on Circuits and Systems for Video Technology (<b>TCSVT</b>)</em></span>
+  <span style="font-size: 15px">
+    [<a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10969979">Paper</a>] [<a href="https://github.com/suhwan-cho/TMO">Code</a>]
+  </span>
+  </p>
+
+<p><h5 class="paper-title">Recurrent Flow Update Model Using Image Pyramid Structure for 4K Video Frame Interpolation</h5>
+  <div class="paper-author">
+    Sangjin Lee, Chajin Shin, Hong-Goo Kang, Sangyoun Lee
+  </div>
+  <span style="font-size: 16px"><em>Sensors</em></span>
+  <span style="font-size: 15px">
+    [<a href="https://www.mdpi.com/1424-8220/25/1/290">Paper</a>]
+  </span>
+</p>
+
+<p><br/>
+<h3 style="border-bottom: 2px solid; font-size: 25px;">2024</h3></p>
+
+<p><h5 class="paper-title">LSH-Net: Leveraging Structure-Prior With Hierarchical Features Updates for Salient Object Detection in Optical Remote Sensing Images</h5>
+  <div class="paper-author">
+    Seunghoon Lee, Suhwan Cho, Chaewon Park, Seungwook Park, Jaeyoeb Kim, Sangyoun Lee
+  </div>
+  <span style="font-size: 16px"><em>Transactions on Geoscience and Remote Sensing (<b>TGRS</b>)</em></span>
+  <span style="font-size: 15px">
+    [<a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10699430">Paper</a>]
+  </span>
+</p>
+
+<p><h5 class="paper-title">Fast Video Anomaly Detection via Context-Aware Shortcut Exploration and Abnormal Feature Distance Learning</h5>
+  <div class="paper-author">
+    Chaewon Park, Donghyeong Kim MyeongAh Cho, Minjung Kim, Minseok Lee, Seungwook Park, Sangyoun Lee
+  </div>
+  <span style="font-size: 16px"><em>Pattern Recognition (<b>PR</b>)</em></span>
+  <span style="font-size: 15px">
+    [<a href="https://www.sciencedirect.com/science/article/pii/S0031320324006289/pdfft?crasolve=1&r=a1f8ce5eb9cbc734&ts=1784790005570&rtype=https&vrr=UKN&redir=UKN&redir_fr=UKN&redir_arc=UKN&vhash=UKN&host=d3d3LnNjaWVuY2VkaXJlY3QuY29t&tsoh=d3d3LnNjaWVuY2VkaXJlY3QuY29t&rh=d3d3LnNjaWVuY2VkaXJlY3QuY29t&re=X2JsYW5rXw%3D%3D&ns_h=d3d3LnNjaWVuY2VkaXJlY3QuY29t&ns_e=X2JsYW5rXw%3D%3D&rh_fd=rrr)n%5Ed%60i%5E%60_dm%60%5Eo)%5Ejh&tsoh_fd=rrr)n%5Ed%60i%5E%60_dm%60%5Eo)%5Ejh&hc=~rrr)n%5Ed%60i%5E%60_dm%60%5Eo)%5Ejhwrrr)n%5Ed%60i%5E%60_dm%60%5Eo)%5Ejhwrrr)n%5Ed%60i%5E%60_dm%60%5Eo)%5Ejh&iv=1fec3a19dbcb6d2adb3c8cad655438ec&token=38643231333939643638323664313963653033343464376663616134363164663334333537636462373136323366636333633534343331376363633136386266386234343939376233383035356135393431323537333732383931613039366135396564626561653a333262363132346566306661613861663539303631646239&text=32965da701c940908c96c1e8651dbce902f9ff3a6cf03af6e99ffe7190fc9446fd94147c13c6e3dd7c611adbe9061fee81d32ef5b212948bdd798a670491d0e48375e4bbbb475f990b48029595e2308b159ff591c33da63cdfc2ebc8de840987e34c119a62bfdaaa375e83262888e5a9a6a105928b52e31c10ed4f6c3adf67d96fe67a77d94e941573ea12a1d8d26d0f9df5dabcee746c9fe113b1fdb7cb099afa069094383af346e5fe90d794b0a23a5ccbcaa6cd9cc6e05a15938590d952beb658518864a6e911786ac1db1c69e16c8a4a4082dcd84f6b70ee16ed4dcecb4c943fec5c1a1d677c9c0478848ca90ddf6c4647645e5eff54d8c1e530883febdd235f4bbb826839836cb23eae6cf44a7f61543963a8801221dd9cc737671765f8add518f3671fb114446294438772346a&original=3f6d64353d3861323062393866333033383562623637363966633238396135343333376437267069643d312d73322e302d53303033313332303332343030363238392d6d61696e2e706466&chkp=1c&rack=a1f8ce5eb9cbc734">Paper</a>]
+  </span>
+</p>
+
+<p><h5 class="paper-title">Multitask Learning Strategy with Pseudo-Labeling: Face Recognition, Facial Landmark Detection, and Head Pose Estimation</h5>
+  <div class="paper-author">
+    Yongju Lee, Sungjun Jang, Han Byeol Bae, Taejae Jeon Sangyoun Lee
+  </div>
+  <span style="font-size: 16px"><em>Sensors</em></span>
+  <span style="font-size: 15px">
+    [<a href="https://www.mdpi.com/1424-8220/24/10/3212">Paper</a>]
+  </span>
+</p>
+
+
+<p><h5 class="paper-title">Multi-Granularity Aggregation with Spatiotemporal Consistency for Video-Based Person Re-Identification</h5>
+  <div class="paper-author">
+    Heansung Lee, Minjung Kim, Sungjun Jang,  Han Byeol Bae, Sangyoun Lee
+  </div>
+  <span style="font-size: 16px"><em>Sensors</em></span>
+  <span style="font-size: 15px">
+    [<a href="https://www.mdpi.com/1424-8220/24/7/2229">Paper</a>]
+  </span>
+</p>
+
+
+<p><h5 class="paper-title">Multi-scale Structural Graph Convolutional Network for Skeleton-based Action Recognition</h5>
+  <div class="paper-author">
+    <a href="http://mvp.yonsei.ac.kr/members/sungjunjang/" class="author">Sungjun Jang</a>, <a href="http://mvp.yonsei.ac.kr/members/heansunglee/" class="author">Heansung Lee</a>, <a href="http://mvp.yonsei.ac.kr/members/woojinkim/" class="author">WooJin Kim</a>, <a href="http://mvp.yonsei.ac.kr/members/jungholee/" class="author">Jungho Lee</a>, <a href="http://mvp.yonsei.ac.kr/members/sungminwoo/" class="author">Sungmin Woo</a>, <a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a>
+  </div>
+  <span style="font-size: 16px"><em>Transactions on Circuits and Systems for Video Technology (<b>TCSVT</b>)</em></span>
+  <span style="font-size: 15px">
+    [<a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10464339">Paper</a>]
+  </span>
+</p>
+
+<p><h5 class="paper-title">A Nonlinear, Regularized, and Data-independent Modulation for Continuously Interactive Image Processing Network</h5>
+  <div class="paper-author">
+    Hyeongmin Lee, Taeoh Kim, Hanbin Son, Sangwook Baek, Minsu Cheon, Sangyoun Lee
+  </div>
+  <span style="font-size: 16px"><em>International Journal of Computer Vision (<b>IJCV</b>)</em></span>
+  <span style="font-size: 15px">
+    [<a href="https://link.springer.com/article/10.1007/s11263-023-01874-y">Paper</a>]
+  </span>
+</p>
+
+
+<p><br/>
+<h3 style="border-bottom: 2px solid; font-size: 25px;">2023</h3></p>
+
+
+<p><h5 class="paper-title">MKConv: Multidimensional Feature Representation for Point Cloud Analysis</h5>
+  <div class="paper-author">
+    Sungmin Woo, Dogyoon Lee, Sangwon Hwang, Woojin Kim, Sangyoun Lee
+  </div>
+  <span style="font-size: 16px"><em>Pattern Recognition (<b>PR</b>)</em></span>
+  <span style="font-size: 15px">
+    [<a href="https://www.sciencedirect.com/science/article/pii/S0031320323004983/pdfft?crasolve=1&r=a1f8d18c79c95db3&ts=1784790135762&rtype=https&vrr=UKN&redir=UKN&redir_fr=UKN&redir_arc=UKN&vhash=UKN&host=d3d3LnNjaWVuY2VkaXJlY3QuY29t&tsoh=d3d3LnNjaWVuY2VkaXJlY3QuY29t&rh=d3d3LnNjaWVuY2VkaXJlY3QuY29t&re=X2JsYW5rXw%3D%3D&ns_h=d3d3LnNjaWVuY2VkaXJlY3QuY29t&ns_e=X2JsYW5rXw%3D%3D&rh_fd=rrr)n%5Ed%60i%5E%60_dm%60%5Eo)%5Ejh&tsoh_fd=rrr)n%5Ed%60i%5E%60_dm%60%5Eo)%5Ejh&hc=~rrr)n%5Ed%60i%5E%60_dm%60%5Eo)%5Ejhwrrr)n%5Ed%60i%5E%60_dm%60%5Eo)%5Ejhwrrr)n%5Ed%60i%5E%60_dm%60%5Eo)%5Ejh&iv=fa4188a32598da648a249f6781b2226b&token=66306133303463623665343562393062396136363064653935396630313538333838396166333131316136313535356635373632376431333132313762613534313733323430346361356135376338663533303536343637616439396165663265356430303436333a613831343032326530386433623961363936393232623266&text=10b9bf130ae628032796efd67289e7bc7166e77d5b47534d82495cd61d44e6392f0c1cf06365f01e1908d84c9f9f69e36ca4b95298c56d2f22925dffd7b586732da6c0931da63387fbac26643f185652bd1cdb426ef651c66045fb6e33390e62fe1d5cfbbdfdd7f3690abf135c78c34c5242f8d72d45defa6212d268bd5456c7397d2e0916e510f99b808ecb942fe489e0ef6160c243b7963e3b14c64b6ce1e8ce667cc3966bc099d65a61867951cd5a88e4366229a233ba429fbd18c7341bb1cc96669418dc82863dc4bd3cc6599823983fc1a6779cb82f044bb3a9d7a1e2c7e4a09b638d0c9e3762ab6a4af0151e31f4e28498cd5ded7f76825c20fb946d2e9e1c7ddcf40c456e8e8e2485ec15bd40dfa54f722b056b1afb10f27f3d59aad7e2504721c6a72551324fdad7704c0338&original=3f6d64353d3361393761366333393531666466623030346466653662326130373336366361267069643d312d73322e302d53303033313332303332333030343938332d6d61696e2e706466&chkp=1c&rack=a1f8d18c79c95db3">Paper</a>]
+  </span>
+</p>
+
+<p><br/>
+<h3 style="border-bottom: 2px solid; font-size: 25px;">2022</h3></p>
+
+<p><h5 class="paper-title">SSAT: Self-Supervised Associating Network for Multi-Object Tracking</h5>
+  <div class="paper-author">
+    Tae-young Chung, MyeongAh Cho, Heansung Lee, Sangyoun Lee
+  </div>
+  <span style="font-size: 16px"><em>Transactions on Circuits and Systems for Video Technology (<b>TCSVT</b>)</em></span>
+  <span style="font-size: 15px">
+    [<a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9808162">Paper</a>]
+  </span>
+</p>
+
+<p><h5 class="paper-title">Unsupervised Video Anomaly Detection via Normalizing Flows with Implicit Latent Features</h5>
+  <div class="paper-author">
+    MyeongAh Cho, Taeoh Kim, Woo Jin Kim, Suhwan Cho, Sangyoun Lee
+  </div>
+  <span style="font-size: 16px"><em>Pattern Recognition (<b>PR</b>)</em></span>
+  <span style="font-size: 15px">
+    [<a href="https://pdf.sciencedirectassets.com/272206/1-s2.0-S0031320322X0006X/1-s2.0-S0031320322001844/main.pdf?X-Amz-Security-Token=IQoJb3JpZ2luX2VjEB8aCXVzLWVhc3QtMSJIMEYCIQDKj8YRXZ0BSn0GYRai%2FOo8GpGuCQ3NidbpKZHqDASEVwIhAIsN8F11CxcyPvHQosEs8UJT6gd%2FRfNgnByaKF0B1UVRKrsFCOj%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEQBRoMMDU5MDAzNTQ2ODY1IgxQgwtjeEi6AbARBn8qjwURw7Hrw44hJHIJ42HBE4bYifXYeUYu3%2FoTCeckl%2BMXz8rROF1ro%2BvcAwqXcFY%2BbrXlympZxjF7bOcLjQFNzWGMs%2FEiD02sMe1Spq3Cqd9EwIU86W%2BKZHwIBXWnfDl%2BGYNbVnSe4W1zq8U3Nekme2xZR5eDQhonTkAmWpuFPD9QO%2BqGz7PhTcGUPCUdWdb3QgxULi7RicTsCQpdKM545DqhKPGP1cjzRRrnCL7TWyDFTJJr4nFgkh7BywKOXtT95dnqQEvNQhvMcGvp1%2FuDTlXIB6dmd1kVS2XnxDMo22dKCEusQWqBtI4VHjq3yp8dujelry92DZPxZl49tRxYYIBs681w8PbZNeC8ZkXUn0Ladd%2FrRpvTA9NUcT3pwCaH3dfIsyUgdG1oKjmhGpxN6RRUatpeHj7IN3Ozzj2rxUfp8j3iLgcPZeyhA9Az2dhwdjFTMw%2BwG8yHIncWjqdMZQh6NNPPAFZZZIMsHNDoIrA6XTx5RQY02XHt1y8YfPsPANQMeUYmTKQv%2BBfO2iYqVdwgFiK0hiZbag4KezFjATJcmZCvrE5H50HuhZ8%2FLG4%2FCAk6Cck%2By6kjbSK90QMYyt5V%2FjkQU8uMbshfXBFFqLuNaW2nXa90FOL2IyQASiZMPc%2BQeDDP48AiBhWFwARYSShWLqADHbJv8fEJUO0WPglR6YsGMcVJXmVYiu%2BVVAoi3NvnALaBxVIuSgN9qnYmErpgDRv8gI9QIs8hylZIrF73bI1kINZsFK48L6g0QKs35xflJ%2FN6wH77CfM0bUzrnNBPnYmLsPLvYSsXe2HUH%2BTb9Zgkh8xq6dYXJrlCzjZgpOnpVOZ9CyWk8YOh%2BbXmOyE%2BuX4wFTHYndqRUmDGv04vMJDrhtMGOrABOdys9X%2BYbHvlpReryABwxrc26tfPFvuk3aiX3bIxT9v4seFNVm%2Fl26fyaaOYp2IO5%2F2ibjwfavL51LJ8CUEwxur4LbeUj%2B2xbW0c4VEju%2BDSLIZL2UGPdaY7q87WvWjIGNoJ7ftiDpc5iuptgpzRZxSqakjsd5CN8GITwqNKw5sjJj4kHQxn7K%2Fi57D5B%2F61%2FiCJK9TyusvnKv6MITpzHjZk3D7UvwwMWeYQ899SkdI%3D&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20260723T070255Z&X-Amz-SignedHeaders=host&X-Amz-Expires=300&X-Amz-Credential=ASIAQ3PHCVTYZYDHF6AR%2F20260723%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Signature=840cce1596a7d580624fba1a4cd6b8c98e8f8044a4896845d3a1470d724921d5&hash=49cc61d102836c120cea9451796b233378ca6b74fe64c2de665bdbc33a7aac90&host=68042c943591013ac2b2430a89b270f6af2c76d8dfd086a07176afe7c76c2c61&pii=S0031320322001844&tid=spdf-f427ee63-8fe9-4ddb-82b6-287265258c4c&sid=f9a539b31104944f7879e00924e1796d4498gxrqa&type=client&tsoh=d3d3LnNjaWVuY2VkaXJlY3QuY29t&rh=d3d3LnNjaWVuY2VkaXJlY3QuY29t&ua=0d15075e005a045d5d51&rr=a1f8d282f8145db3&cc=kr">Paper</a>]
+  </span>
+</p>
+
+<p><h5 class="paper-title">Geometry-Aware Deep Video Deblurring via Recurrent Feature Refinement</h5>
+  <div class="paper-author">
+    Taeoh Kim, Sangyoun Lee
+  </div>
+  <span style="font-size: 16px"><em>Transactions on Image Processing (<b>TIP</b>)</em></span>
+  <span style="font-size: 15px">
+    [<a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9674805">Paper</a>]
+  </span>
+</p>
+
+<p><br/>
+<h3 style="border-bottom: 2px solid; font-size: 30px;">2021</h3></p>
+
+<p><h5 class="paper-title">SAM-Net: LiDAR Depth Inpainting for 3D Static Map Generation</h5>
+  <div class="paper-author">
+    Junhyeop Lee, Sangwon Hwang, Woo Jin Kim, Sangyoun Lee
+  </div>
+  <span style="font-size: 16px"><em>Transactions on Intelligent Transportation Systems (<b>TITS</b>)</em></span>
+  <span style="font-size: 15px">
+    [<a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9635716">Paper</a>]
+  </span>
+</p>
+
+<p><h5 class="paper-title">Enhanced Standard Compatible Image Compression Framework based on Auxiliary Codec Networks</h5>
+  <div class="paper-author">
+    Hanbin Son, Taeoh Kim, Hyeongmin Lee, Sangyoun Lee
+  </div>
+  <span style="font-size: 16px"><em>Transactions on Image Processing (<b>TIP</b>)</em></span>
+  <span style="font-size: 15px">
+    [<a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=9653864">Paper</a>]
+  </span>
+</p>
+
+<p><h5 class="paper-title">LiDAR Depth Completion Using Color-Embedded Information via Knowledge Distillation</h5>
+  <div class="paper-author">
+    Sangwon Hwang, Junhyeop Lee, Woo Jin Kim, Sungmin Woo, Kyungjae Lee, Sangyoun Lee
+  </div>
+  <span style="font-size: 16px"><em>Transactions on Intelligent Transportation Systems (<b>TITS</b>)</em></span>
+  <span style="font-size: 15px">
+    [<a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9635718">Paper</a>]
+  </span>
+</p>
+
+<p><h5 class="paper-title">Deep-Learning-Based Stress Recognition with Spatial-Temporal Facial Information</h5>
+  <div class="paper-author">
+    Taejae Jeon, Han Byeol Bae, Yongju Lee, Sungjun Jang, Sangyoun Lee
+  </div>
+  <span style="font-size: 16px"><em>Sensors</em></span>
+  <span style="font-size: 15px">
+    [<a href="https://www.mdpi.com/1424-8220/21/22/7498">Paper</a>]
+  </span>
+</p>
+
+<p><h5 class="paper-title">An Efficient Approach using Knowledge Distillation Methods to Stabilize Performance in a Lightweight Top-Down Posture Estimation Network</h5>
+  <div class="paper-author">
+    Changhyun Park, Hean Sung Lee, Woo Jin Kim, Han Byeol Bae, Jaeho Lee, Sangyoun Lee
+  </div>
+  <span style="font-size: 16px"><em>Sensors</em></span>
+  <span style="font-size: 15px">
+    [<a href="https://www.mdpi.com/1424-8220/21/22/7640">Paper</a>]
+  </span>
+</p>
+
+<p><h5 class="paper-title">Block-Attentive Subpixel Prediction Networks for Computationally Efficient Image Restoration</h5>
+  <div class="paper-author">
+    Taeoh Kim, Chajin Shin, Sangjin Lee, Sangyoun Lee
+  </div>
+  <span style="font-size: 16px"><em>IEEE Access</em></span>
+  <span style="font-size: 15px">
+    [<a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9464349">Paper</a>]
+  </span>
+</p>
+
+<p><h5 class="paper-title">AIBM: Accurate and Instant Background Modeling for Moving Object Detection</h5>
+  <div class="paper-author">
+    Woo Jin Kim, Sangwon Hwang, Junhyeop Lee, Sungmin Woo, Sangyoun Lee
+  </div>
+  <span style="font-size: 16px"><em>Transactions on Intelligent Transportation Systems (<b>TITS</b>)</em></span>
+  <span style="font-size: 15px">
+    [<a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9468367">Paper</a>]
+  </span>
+</p>
+
+<p><h5 class="paper-title">Dog Nose-print Identification Using Deep Neural Networks</h5>
+  <div class="paper-author">
+    Hanbyeol Bae, Daehyun Pak, Sangyoun Lee
+  </div>
+  <span style="font-size: 16px"><em>IEEE Access</em></span>
+  <span style="font-size: 15px">
+    [<a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9385064">Paper</a>]
+  </span>
+</p>
+
+<p><h5 class="paper-title">3D Mesh Transformation Preprocessing System in the Real Space for Augmented Reality Services</h5>
+  <div class="paper-author">
+    Young-Suk Yoon, Sangwon Hwang, Dogyoon Lee, Sangyoun Lee, Jae-Won Suh, Sung-Uk Jung
+  </div>
+  <span style="font-size: 16px"><em>ICT Express</em></span>
+  <span style="font-size: 15px">
+    [<a href="https://pdf.sciencedirectassets.com/313521/1-s2.0-S2405959521X00021/1-s2.0-S2405959521000175/main.pdf?X-Amz-Security-Token=IQoJb3JpZ2luX2VjEB8aCXVzLWVhc3QtMSJHMEUCIF5tcjxKWKJe%2BMGhWBkG3UU9FanWIRRRtTQNUdwI9ErRAiEAto7bVeEW9StKyhYyGlmS2CYkePJodHkAGwyRKwoaaz4qugUI6P%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAFGgwwNTkwMDM1NDY4NjUiDKIfzdPzC%2BOzWNzMfCqOBfype5sbO%2B6yVXYOhWPa1MSAyanWEOCz7Oc0rIN01%2B0U2JUIgq4kyxrbSxRzUj1RProPvCJnbVTgLArbghK672ZgNnRRKIFUNmN42cktaabRoDiqaQ1BxhzABFBz0wuAUK6DSXT2TkRts88SgkMm%2BcxsrQbHRyjdmwxELnk1u2P%2FAzgmQvpE9QXDgew9J34q3ocb7n%2BFCnSks5rLG1AtuOoH2eWVPQeecMHUMogB5aAm5nifyB%2F%2BxMG7T%2F0mYFhJ8PYsgApE%2F06jk1oduqEVPJQGWC4hw50NzwHHSZHw57YlMsEWHTVcpQISKw2b05PrXGnpP55o6Fe9hJb%2FtEsbh2%2FB%2FDp1eKq0%2ByLfnWhauxIIRs8qgXUl8y3jCniAarC9ZvgkymQEJwjiHqw4MA8hm9aO61VcpKPdLU4TVyczwwE9CV5ldJgcFGVd8GG%2BVJ5gu6PCR23JFJKW9zrIftrzT8fFVsE%2BEgn97lUJW%2FmrhBwo1TF5yC9opPAqc%2FWZ9WAckFu5XHTAxUYM%2FaY8Xe0aQ1D2O%2FHJo8fiFIVnSzDQOOM%2BKuj1YGhh4NTl%2FDs1i%2FflN2EGBiZjXuDnniXHY5dpUo736oh3K0kWucOgOwQE9eVrm%2FLZ5HfT%2FbpV22KztaszhP7S7urUuuFv%2Bd2%2Fikod7kJVyUIzwcU479xRSKXCEunApW7dnyMAJjjigjEYwFuNDtAfjK8mpnlZXihemcJffn9fA9y6rv91NJkiOOLiar93jtjAzzxekdEqjZ3wPido3bIK0IRlfI3Xeh5oAi5OqVk3v7iPXGrL0s54k%2BLoiRwynr1Du7k2wpt%2FoVpLq6z9VL76prEbVJtGGPZMib23sCau5CQpUXuPslOJ8jbznjCf64bTBjqxAc%2FBFYjW%2FN%2BqTioPA58c1vTxwtlnMaFoVMwC4LV3Wwhx5liUzETfASF2ecaAH4V45L6NfMs%2Bic3OOFEUxSSGig7DvpFupUIPannk1AUUJqylpTFSozY2E%2FGNS4deuoof6OURIRCzf9HEgAzOqVqYMtxuVT%2BIejUNvdC8R2e90iE7pd7p1ZjjNYA6OyzeRIgSOkSHhGO6Cuvb%2FXTVvqI7wxDosHPBAbLRW%2B%2F8sf4eNDgTLw%3D%3D&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20260723T070647Z&X-Amz-SignedHeaders=host&X-Amz-Expires=300&X-Amz-Credential=ASIAQ3PHCVTY7TEBJUHL%2F20260723%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Signature=28a4130b0efc3d53c4f8a1d85153c76427374684bc574713377100b846c6831a&hash=f8c72e2aa5d13d68ea2da99ac419a41546dd4cd1af644949c342b7247101ff2f&host=68042c943591013ac2b2430a89b270f6af2c76d8dfd086a07176afe7c76c2c61&pii=S2405959521000175&tid=spdf-c28953c5-a966-4b43-9ce2-4f57b443dc33&sid=f9a539b31104944f7879e00924e1796d4498gxrqa&type=client&tsoh=d3d3LnNjaWVuY2VkaXJlY3QuY29t&rh=d3d3LnNjaWVuY2VkaXJlY3QuY29t&ua=0d15075e005a04575706&rr=a1f8d82e3f1d3658&cc=kr">Paper</a>]
+  </span>
+</p>
+
+<p><br/>
+<h3 style="border-bottom: 2px solid; font-size: 25px;">2020</h3></p>
+
+<p><h5 class="paper-title">Relational Deep Feature Learning for Heterogeneous Face Recognition</h5>
+  <div class="paper-author">
+    MyeongAh Cho, Taeoh Kim, Ig-Jae Kim, Kyungjae Lee, Sangyoun Lee
+  </div>
+  <span style="font-size: 16px"><em>Transactions on Information Forensics and Security (<b>TIFS</b>)</em></span>
+  <span style="font-size: 15px">
+    [<a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9153000">Paper</a>]
+  </span>
+</p>
+
+<p><h5 class="paper-title">Protuberance of depth: Detecting interest points from a depth image</h5>
+  <div class="paper-author">
+    Yuseok Ban, Sangyoun Lee
+  </div>
+  <span style="font-size: 16px"><em>Computer Vision and Image Understanding (<b>CVIU</b>)</em></span>
+  <span style="font-size: 15px">
+    [<a href="https://pdf.sciencedirectassets.com/271018/1-s2.0-S1077314220X00038/1-s2.0-S1077314220300187/main.pdf?X-Amz-Security-Token=IQoJb3JpZ2luX2VjEB8aCXVzLWVhc3QtMSJGMEQCIFphlZWdtXEcSDgPGcxkPRJ3d0kCvESnbMu59OjQLMn8AiBrwIAIV57SgSCWoFOJ4%2BAp4kcwUW3FdB8WfEjYCF%2BkgSq8BQjo%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F8BEAUaDDA1OTAwMzU0Njg2NSIMWaa1g3RCBzT%2FtCXeKpAFB8jfpR9VVMV8VyOVdSA41eLeSrmpv%2BN%2B9KjD2cEInhjSjM8KAis5vk77v9xUVUfiKgbPu76q%2B39MVFcCJWjCK%2Bxqx4tZ1ldhWHs%2FMf3wSVZDFWei%2F5hDntA6o4v%2FKtgnhAbqVeW9n8v9BLloeI%2F53%2FVz%2BV04Ug%2BTKUkFMqOlER%2BrxS19sTXj7rtbcgIGQR57Up9wvlPjy2altRhvh3ip9NRO%2BfobAsIs05D4WxPQJ5qBwKjZrcKI6K9N1BF4nPpZvXHbvFeyznAB23STfNrsVVB6VGwrULf%2BJTQobn3QO%2B92TPPCCeS28SDgBxu7nHDRhyPWZ%2Fa%2BU60lVCdELo3M1zN%2B2r4j1Rba11KfjuxOuSipMRg69fDUf6y03VLittJClG9isDtgPLxuDIFlOlRX037C%2BwAbUO0ZYERp4jmHTBXIN3DDXJpzb6CpKcQ1nzXF9aVdV%2B08%2FL48WG9HTebkPGOBda7Gch%2F5pHMHTDi%2Fksmho0yE03OoCE8laFSjJRpGCSPdrvXDdYdGvz%2BLNW0H4FA%2BEng2RkF77qDc7p2%2FQQbpUI8yVB7TXGLUgvC5N%2B8%2B%2BZPeMbAPNBrLdgYG56MRd1BaIIZZBynETHYm7W46kdLbrlNyUsxnC%2F0%2BQ4v81K1W1XPTnWjnDvLIVMMWpWw%2FwxRTxIJOjEbkoHs8zX%2BiNHzfh7PsWfNLwpe9evjB%2F9%2FQsi5pV9Hp5hFHzjWcAzLs3A%2BrR6wrpfMnk%2Ftf9hYFL%2BRqek10H%2B5OCTQV4Az%2FoDJCIOR2yeWQC2EJ8xSFiWwXHsnwR5%2Fn%2FV%2F9287CBsWry%2FUcWUSdI8H1B5KWMukJ3OUtstAcfDfcsrRMIVwypQdlV05vz1ceVbYFzpLXHD8b%2B40whO6G0wY6sgGil3b9WloND0RUVQUvowTAJf3vQoFK3HDAJA7QayijViArJkwhjDx%2BHRN8LbYMvA6CnkT8j23OSAdAj%2F1lQEdnzY7v2KFnX%2Fjpb6z6GlCKr5jXhfDSW7IXy04qKsin45sQdu%2BY6mM3s11%2B7tRhJvbr45EVlnyarh0Hz13fHFQRRLBHKZUcXh4PEA%2BXjz4tm66YSxuFBFu5U%2BnHcZYqfndwCcfc%2FoSb%2FToJ%2BWtEnFdIDk02&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20260723T070731Z&X-Amz-SignedHeaders=host&X-Amz-Expires=300&X-Amz-Credential=ASIAQ3PHCVTYU5HGRJYK%2F20260723%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Signature=f030ecd7d2c33f968bbfb9fe47ce978026afc4b3bf646e514c327a45ad4c8fde&hash=c44b094dfd5c10e3120e0c8c6f4d2e38f6b384e54294fdfd1dc17bf64a2a531f&host=68042c943591013ac2b2430a89b270f6af2c76d8dfd086a07176afe7c76c2c61&pii=S1077314220300187&tid=spdf-f234c797-5c9c-4b52-8262-c1e263676b4e&sid=f9a539b31104944f7879e00924e1796d4498gxrqa&type=client&tsoh=d3d3LnNjaWVuY2VkaXJlY3QuY29t&rh=d3d3LnNjaWVuY2VkaXJlY3QuY29t&ua=0d15075e005a04565605&rr=a1f8d93f2ff63658&cc=kr">Paper</a>]
+  </span>
+</p>
+
+<p><h5 class="paper-title">Non-Visual to Visual Translation for Cross-Domain Face Recognition</h5>
+  <div class="paper-author">
+    Hanbyeol Bae, Taejae Jeon, Yongju Lee, Sungjun Jang, Sangyoun Lee
+  </div>
+  <span style="font-size: 16px"><em>IEEE Access</em></span>
+  <span style="font-size: 15px">
+    [<a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9032120">Paper</a>]
+  </span>
+</p>
+
+<br>
+<details class="publication-archive">
+  <summary>Before 2020</summary>
+  <div class="publication-archive-content">
+
+<p><br/>
+<h3 style="border-bottom: 2px solid; font-size: 30px;">2019</h3></p>
+
+<p><h5 class="paper-title">Sampling Operator to Learn the Scalable Correlation Filter for Visual Tracking</h5>
+<div class="paper-author"><a href="http://mvp.yonsei.ac.kr/members/minkyulee/" class="author">Minkyu Lee</a>, <a href="http://mvp.yonsei.ac.kr/members/taeohkim/" class="author">Taeoh Kim</a>, <a href="http://mvp.yonsei.ac.kr/members/eungyeolsong/" class="author">Eungyeol Song</a>, Yuseok Ban, and <a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+<em>IEEE Access</em>, Jan. 2019</p>
+
+<p><br/>
+<h3 style="border-bottom: 2px solid; font-size: 30px;">2018</h3></p>
+
+<p><h5 class="paper-title">CarvingNet: Content-Guided Seam Carving using Deep Convolution Neural Network</h5>
+<div class="paper-author"><a href="http://mvp.yonsei.ac.kr/members/eungyeolsong/" class="author">Eungyeol Song</a>, <a href="http://mvp.yonsei.ac.kr/members/minkyulee/" class="author">Minkyu Lee</a>, and <a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+<em>IEEE Access</em>, Dec. 2018</p>
+
+<p><h5 class="paper-title">AHD: Thermal-Image Based Adaptive Hand Detection for Enhanced Tracking System</h5>
+<div class="paper-author"><a href="http://mvp.yonsei.ac.kr/members/eungyeolsong/" class="author">Eungyeol Song</a>, <a href="http://mvp.yonsei.ac.kr/members/hyeongminlee/" class="author">Hyeongmin Lee</a>, <a href="http://mvp.yonsei.ac.kr/members/jaesungchoi/" class="author">Jaesung Choi</a>, and <a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+<em>IEEE Access</em>, Mar. 2018</p>
+
+<p><h5 class="paper-title">L-Tree: A Local-Area-Learning-Based Tree Induction Algorithm for Image Classification</h5>
+<div class="paper-author"><a href="http://mvp.yonsei.ac.kr/members/jaesungchoi/" class="author">Jaesung Choi</a>, <a href="http://mvp.yonsei.ac.kr/members/eungyeolsong/" class="author">Eungyeol Song</a>, and <a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+<em>Sensors</em>, Jan. 2018
+<a href="#top-of-page" id="teleport">[top]</a></p>
+
+<p><br/>
+<h3 style="border-bottom: 2px solid; font-size: 30px;">2017</h3></p>
+
+<p><h5 class="paper-title">Brightness-Based Convolutional Neural Network for Thermal Image Enhancement</h5>
+<div class="paper-author">Kyungjae Lee, <a href="http://mvp.yonsei.ac.kr/members/junhyeoplee/" class="author">Junhyeop Lee</a>, Joosung Lee, <a href="http://mvp.yonsei.ac.kr/members/sangwonhwang/" class="author">Sangwon Hwang</a>, and <a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+<em>IEEE Access</em>, Nov. 2017</p>
+
+<p><h5 class="paper-title">SSIM-based Distortion Metric for Film Grain Noise in HEVC</h5>
+<div class="paper-author">Seongwan Kim, <a href="http://mvp.yonsei.ac.kr/members/daehyunpak/" class="author">Daehyun Pak</a>, and <a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+<em>Signal Image and Video Processing</em>, Oct. 2017</p>
+
+<p><h5 class="paper-title">Inversion of Spread-Direction and Alternate Neighborhood System for Cellular Automata-Based Image Segmentation Framework</h5>
+<div class="paper-author">Kyungjae Lee, Yuseok Ban, and <a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+<em>Sensors</em>, Jul. 2017</p>
+
+<p><h5 class="paper-title">Efficient Depth Enhancement Using a Combination of Color and Depth Information</h5>
+<div class="paper-author">Kyungjae Lee, <a href="http://mvp.yonsei.ac.kr/members/junhyeoplee/" class="author">Junhyeop Lee</a>, <a href="http://mvp.yonsei.ac.kr/members/sangwonhwang/" class="author">Sangwon Hwang</a>, and <a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+<em>Journal of International Society for Simulation Surgery</em>, Jun. 2017</p>
+
+<p><h5 class="paper-title">Tracking and Classification of In-Air Hand Gesture Based on Thermal Guided Joint Filter</h5>
+<div class="paper-author">Seongwan Kim, Yuseok Ban and <a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+<em>Sensors</em>, Jan. 2017</p>
+
+<p><h5 class="paper-title">An Adaptive Local Binary Pattern for 3D Hand Tracking</h5>
+<div class="paper-author">Joongrock Kim, Sunjin Yu, Dongchul Kim, Kar-Ann Toh, and <a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+<em>Pattern Recognition</em>, Jan. 2017
+<a href="#top-of-page" id="teleport">[top]</a></p>
+
+<p><br/>
+<h3 style="border-bottom: 2px solid; font-size: 30px;">2015</h3></p>
+
+<p><h5 class="paper-title">Fast PU Skip and Split Termination Algorithm for HEVC Intra Prediction</h5>
+<div class="paper-author">Kyungmin Lim, Jaeho Lee, Seongwan Kim, and <a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+<em>IEEE Transactions on Circuits and Systems for Video Technology</em>, Aug. 2015</p>
+
+<p><h5 class="paper-title">Perception-based 3D Tactile Rendering from a Single Image for Human Skin Examinations by Dynamic Touch</h5>
+<div class="paper-author">Kwangtaek Kim, and <a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+<em>Skin Research and Technology</em>, May. 2015</p>
+
+<p><h5 class="paper-title">A Fast CU Size Decision Algorithm for HEVC</h5>
+<div class="paper-author">Jaeho Lee, Seongwan Kim, Kyungmin Lim, and <a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+<em>IEEE Transactions on Circuits and Systems for Video Technology</em>, Mar. 2015</p>
+
+<p><h5 class="paper-title">Face Liveness Detection Using Defocus</h5>
+<div class="paper-author">Sooyeon Kim, Yuseok Ban, and <a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+<em>Sensors</em>, Jan. 2015</p>
+
+<p><h5 class="paper-title">Depth Camera-Based 3D Hand Gesture Controls with Immersive Tactile Feedback for Natural Mid-Air Gesture Interactions</h5>
+<div class="paper-author">Kwangtaek Kim, Joongrock Kim, <a href="http://mvp.yonsei.ac.kr/members/jaesungchoi/" class="author">Jaesung Choi</a>, Junghyun Kim, and <a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+<em>Sensors</em>, Jan. 2015
+<a href="#top-of-page" id="teleport">[top]</a></p>
+
+<p><br/>
+<h3 style="border-bottom: 2px solid; font-size: 30px;">2014</h3></p>
+
+<p><h5 class="paper-title">Face Liveness Detection Using a Light Field Camera</h5>
+<div class="paper-author">Sooyeon Kim, Yuseok Ban, and <a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+<em>Sensors</em>, Nov. 2014</p>
+
+<p><h5 class="paper-title">Stereo Camera Based Virtual Cane System with Identifiable Distance Tactile Feedback for the Blind</h5>
+<div class="paper-author">Donghun Kim, Kwangtaek Kim, and <a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+<em>Sensors</em>, Jun. 2014</p>
+
+<p><h5 class="paper-title">Face Detection based on Skin Color Likelihood</h5>
+<div class="paper-author">Yuseok Ban, Sang-Ki Kim, Sooyeon Kim, Kar-Ann Toh, and <a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+<em>Pattern Recognition</em>, Apr. 2014</p>
+
+<p><h5 class="paper-title">Random-Profiles-Based 3D Face Recognition System</h5>
+<div class="paper-author">Joongrock Kim, Sunjin Yu, and <a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+<em>Sensors</em>, Mar. 2014
+<a href="#top-of-page" id="teleport">[top]</a></p>
+
+<p><br/>
+<h3 style="border-bottom: 2px solid; font-size: 30px;">2013</h3></p>
+
+<p><h5 class="paper-title">3D Multi-Spectrum Sensor System with Face Recognition</h5>
+<div class="paper-author">Joongrock Kim, Sunjin Yu, Ig-Jae Kim, and <a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+<em>Sensors</em>, Sep. 2013</p>
+
+<p><h5 class="paper-title">Fast Intermode Decision Algorithm based on General and Local Residual Complexity in H.264/AVC</h5>
+<div class="paper-author">Jaeho Lee, Seongwan Kim, Kyungmin Lim, and <a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+<em>EURASIP Journal on Image and Video Processing</em>, May. 2013
+<a href="#top-of-page" id="teleport">[top]</a></p>
+
+<p><br/>
+<h3 style="border-bottom: 2px solid; font-size: 30px;">2012</h3></p>
+
+<p><h5 class="paper-title">Thermal 3D Modeling System based on 3-view Geometry</h5>
+<div class="paper-author">Sunjin Yu, Joongrock Kim, and <a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+<em>Optics Communications</em>, Nov. 2012</p>
+
+<p><h5 class="paper-title">3D Face Modeling Using the Multi-Deformable Method</h5>
+<div class="paper-author">Jinkyu Hwang, Sunjin Yu, Joongrock Kim, and <a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+<em>Sensors</em>, Sep. 2012</p>
+
+<p><h5 class="paper-title">Fast Block Size and Mode Decision Algorithm for Intra Prediction in H.264/AVC</h5>
+<div class="paper-author">Kyungmin Lim, Seongwan Kim, Jaeho Lee, <a href="http://mvp.yonsei.ac.kr/members/daehyunpak/" class="author">Daehyun Pak</a>, and <a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+<em>IEEE Transactions on Consumer Electronics</em>, May. 2012</p>
+
+<p><h5 class="paper-title">3D Hand Tracking using Kalman Filter in Depth Space</h5>
+<div class="paper-author">Sangheon Park, Sunjin Yu, Joongrock Kim, Sungjin Kim, and <a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+<em>EURASIP Journal on Advances in Signal Processing</em>, Feb. 2012
+<a href="#top-of-page" id="teleport">[top]</a></p>
+
+<p><br/>
+<h3 style="border-bottom: 2px solid; font-size: 30px;">2010</h3></p>
+
+<p><h5 class="paper-title">Support Vector Machine–based Facial-Expression Recognition Method Combining Shape and Appearance</h5>
+<div class="paper-author">Eun Jung Han, Byung Jun Kang, Kang Ryoung Park, and <a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+<em>Optical Engineering</em>, Nov. 2010</p>
+
+<p><h5 class="paper-title">SVM-based Feature Extraction for Face Recognition</h5>
+<div class="paper-author">Sang-Ki Kim, Younjung Park, Kar-Ann Toh, <a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+<em>Pattern Recognition</em>, Aug. 2010</p>
+
+<p><h5 class="paper-title">Fast Inter Mode Decision Using Motion Vector-based Moving Window (MVMW)</h5>
+<div class="paper-author">Jaeho Lee, Seongwan Kim, <a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+<em>IEEE Transactions on Consumer Electronics</em>, Aug. 2010
+<a href="#top-of-page" id="teleport">[top]</a></p>
+
+<p><br/>
+<h3 style="border-bottom: 2px solid; font-size: 30px;">~2009</h3></p>
+
+<p><h5 class="paper-title">Two-fold Regularization for Kernel Fisher Discriminant Analysis in Face Recognition</h5>
+<div class="paper-author">Sang-Ki Kim, Kar-Ann Toh, <a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+<em>IEICE Electronics Express</em>, May. 2009</p>
+
+<p><h5 class="paper-title">Iterative three-dimensional head pose estimation using a face normal vector</h5>
+<div class="paper-author">Sunjin Yu, Joongrock Kim, and <a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+<em>Optical Engineering</em>, Mar. 2009</p>
+
+<p><h5 class="paper-title">Maximizing Area Under ROC Curve for Biometric Scores Fusion</h5>
+<div class="paper-author">Kar-Ann Toh, Jaihie Kim, and <a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+<em>Pattern Recognition</em>, Nov. 2008</p>
+
+<p><h5 class="paper-title">Stereo Image Rectification based on Polar Transformation</h5>
+<div class="paper-author">Yunseok Lee, Kar-Ann Toh, and <a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+<em>Optical Engineering</em>, Aug. 2008</p>
+
+<p><h5 class="paper-title">Cancellable Biometrics and Annotations on BioHash</h5>
+<div class="paper-author">Andrew B. J. Teoh, Yip Wai Kuan and <a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+<em>Pattern Recognition</em>, Jun. 2008</p>
+
+<p><h5 class="paper-title">Fusion of Visual and Infra-red Face Scores by Weighted Power Series</h5>
+<div class="paper-author">Kar-Ann Toh, Youngsung Kim, <a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a>, and Jaihie Kim</div>
+<em>Pattern Recognition Letters</em>, Apr. 2008</p>
+
+<p><h5 class="paper-title">Biometric Scores Fusion Based on Total Error Rate Minimization</h5>
+<div class="paper-author">Kar-Ann Toh, Jaihie Kim, and <a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+<em>Pattern Recognition</em>, Feb. 2008</p>
+
+<p><h5 class="paper-title">Face Recognition Incorporating Ancillary Information</h5>
+<div class="paper-author">Sang-Ki Kim, Kar-Ann Toh, <a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+<em>EURASIP Journal on Advances in Signal Processing</em>, Jan. 2008</p>
+
+<p><h5 class="paper-title">Fingerprint Image Mosaicking by Recursive Ridge Mapping</h5>
+<div class="paper-author">Kyoungtaek Choi, Heeseung Choi, <a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a>, Jaihie Kim</div>
+<em>IEEE Transactions on Systems, Man and Cybernetics, Part B</em>, Oct. 2007</p>
+
+<p><h5 class="paper-title">Alignment-Free Cancelable Fingerprint Templates Based on Local Minutiae Information</h5>
+<div class="paper-author">Chulhan Lee, Jeung-Yoon Choi, Kar-Ann Toh, <a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+<em>IEEE Transactions on Systems, Man and Cybernetics, Part B</em>, Aug. 2007</p>
+
+<p><h5 class="paper-title">Face Recognition using Facial Shape Indices with Two Different Three-Dimensional Sensors</h5>
+<div class="paper-author">Hwanjong Song, Hyoungchul Shin, <a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a>, Kwanghoon Sohn</div>
+<em>Optical Engineering</em>, Jun. 2007</p>
+
+<p><h5 class="paper-title">Automatic Pose-normalized 3D Face Modeling and Recognition Systems</h5>
+<div class="paper-author">Sunjin Yu, Kwontaeg Choi, <a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+<em>Advances in Image and Video Technology</em>, Dec. 2006</p>
+
+<p><h5 class="paper-title">Robust Design of Face Recognition Systems</h5>
+<div class="paper-author">Sunjin Yu, Hyobin Lee, Jaihie Kim, and <a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+<em>Computational Science and Its Applications</em>, May. 2006</p>
+
+<p><h5 class="paper-title">Robust 3D Face Data Acquisition Using a Sequential Color-Coded Pattern and Stereo Camera System</h5>
+<div class="paper-author">Ildo Kim, Sangki Kim, Sunjin Yu, and <a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+<em>Computational Science and Its Applications</em>, May. 2006</p>
+
+<p><h5 class="paper-title">3D Face Recognition Based on Facial Shape Indexes with Dynamic Programming</h5>
+<div class="paper-author">Hwanjong Song, Ukil Yang, <a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a>, and Kwanghoon Sohn</div>
+<em>Advances in Biometrics</em>, Jan. 2006</p>
+
+<p><h5 class="paper-title">Rapid 3D Face Data Acquisition Using a Color Coded Pattern and a Stereo Camera System</h5>
+<div class="paper-author">Byoungwoo Kim, Sunjin Yu, <a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a>, and Jaihie Kim</div>
+<em>Advances in Biometrics</em>, Jan. 2006</p>
+
+<p><h5 class="paper-title">Invertible Watermarking Algorithm with Detecting Locations of Malicious Manipulation for Biometric Image Authentication</h5>
+<div class="paper-author">Jaehyuck Lim, Hyobin Lee, <a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a> and Jaihie Kim</div>
+<em>Advances in Biometrics</em>, Jan. 2006</p>
+
+<p><h5 class="paper-title">Three Dimensional Sensor based Face Recognition</h5>
+<div class="paper-author">Hwanjong Song, <a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a>, Jaihie kim, and Kwanghoon Sohn</div>
+<em>Applied Optics</em>, Jan. 2005</p>
+
+<p><h5 class="paper-title">Face recognition using the second-order mixture-of-eigenfaces method</h5>
+<div class="paper-author">Hyun-Chul Kim, Daijin Kim, Sung-Yang Bang, and <a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+<em>Pattern Recognition</em>, Feb. 2004</p>
+
+<p><h5 class="paper-title">Face Recognition Using the Embedded HMM with 2nd-order Block-Specific Observations</h5>
+<div class="paper-author">Min-Sub Kim, Daijin Kim, and <a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+<em>Pattern Recognition</em>, Nov. 2003</p>
+
+<p><h5 class="paper-title">Robust Face-Tracking Using Skin Color and Facial Shape</h5>
+<div class="paper-author">Hyung-Soo Lee, Daijin Kim, and <a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+<em>Audio- and Video-based Biometric Person Authentication</em>, Jun. 2003</p>
+
+<p><h5 class="paper-title">Posed Face Image Synthesis Using Nonlinear Manifold Learning</h5>
+<div class="paper-author">Eunok Cho, Daijin Kim, and <a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+<em>Audio- and Video-based Biometric Person Authentication</em>, Jun. 2003</p>
+
+<p><h5 class="paper-title">High Quality VoD Service Architecture on Broadband Internet</h5>
+<div class="paper-author"><a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+<em>Computational Science and Its Applications</em>, May. 2003</p>
+
+<p><h5 class="paper-title">Face Retrieval Using 1st- and 2nd-order PCA Mixture Model</h5>
+<div class="paper-author"><a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a> Hyun-Chul Kim, Daijin Kim, and YoungSik Choi</div>
+<em>Computational Science and Its Applications</em>, May. 2003</p>
+
+<p><h5 class="paper-title">Scalable Keyframe Extraction Using One-Class Support Vector Machine</h5>
+<div class="paper-author">YoungSik Choi, and <a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+<em>Computational Science</em>, Jan. 2003</p>
+
+<p><h5 class="paper-title">Hybrid Networked Cryptographic Devices in Practice</h5>
+<div class="paper-author">Taekyoung Kwon, <a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a>, Youngsik Choi, and Hae-kwang Kim</div>
+<em>IEICE Transactions on Communications</em>, Sep. 2002</p>
+
+<p><h5 class="paper-title">An Accurate COG Defuzzfier Design using Lamarckian Co-adaptation of Learning and Evolution</h5>
+<div class="paper-author">Daijin Kim, YoungSik Choi, and <a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+<em>Fuzzy Sets and Systems</em>, Sep. 2002</p>
+
+<p><h5 class="paper-title">Shape-Sequence based Key Image Generation Algorithm for Browsing and Retrieval of Video Clips</h5>
+<div class="paper-author"><a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a>, YoungSik Choi, Wooyoung Lim, Hae-Kwang Kim, and Taekyoung Kwon</div>
+<em>Electronics Letters</em>, Aug. 2002</p>
+
+<p><h5 class="paper-title">Hierarchical Shot Clustering for Video Summarization</h5>
+<div class="paper-author">YoungSik Choi, Sun Jeong Kim, and <a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a></div>
+<em>Computational Science</em>, Apr. 2002</p>
+
+<p><h5 class="paper-title">Parameter Optimization of Robust Low Bit-rate Video Coders</h5>
+<div class="paper-author"><a href="http://mvp.yonsei.ac.kr/professor/" class="author">Sangyoun Lee</a>, and Vijay K. Madisetti</div>
+<em>IEEE Transactions on Circuits and Systems for Video Technology</em>, Sep. 1999
+<a href="#top-of-page" id="teleport">[top]</a></p>
+
+  
+{{ end }}
+{{ define "footer" }}
+  {{ partial "footer" . }}
 {{ end }}

@@ -1,248 +1,368 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Members on MVP LAB</title>
     <link>http://mvp.yonsei.ac.kr/members/</link>
     <description>Recent content in Members on MVP LAB</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <generator>Hugo</generator>
     <language>en-us</language>
-    
-	<atom:link href="http://mvp.yonsei.ac.kr/members/index.xml" rel="self" type="application/rss+xml" />
-    
-    
+    <atom:link href="http://mvp.yonsei.ac.kr/members/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Eungyeol Song</title>
       <link>http://mvp.yonsei.ac.kr/members/eungyeolsong/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
       <guid>http://mvp.yonsei.ac.kr/members/eungyeolsong/</guid>
-      <description>    Eungyeol Song (송응열) Research Area Object Detection 3D Reconstruction Hand Gesture Recognition Image Retargeting   E-mail  wp2001@yonsei.ac.kr       </description>
+      <description>&#xD;Eungyeol Song (송응열)&#xD;Research Area&#xD;Object Detection&#xD;3D Reconstruction&#xD;Hand Gesture Recognition&#xD;Image Retargeting&#xD;E-mail&#xD;wp2001@yonsei.ac.kr&#xD;&amp;lt;/td&amp;gt;&#xD;&amp;lt;/tr&amp;gt;&#xD;</description>
     </item>
-    
     <item>
       <title>Jaesung Kim</title>
       <link>http://mvp.yonsei.ac.kr/members/jaesungkim/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
       <guid>http://mvp.yonsei.ac.kr/members/jaesungkim/</guid>
-      <description>    Jaesung Kim (김재성) Research Area 3D Hand Tracking Sign Language Recognition Vehicle Tracking   E-mail  tusltifid@yonsei.ac.kr       </description>
+      <description>&#xD;Jaesung Kim (김재성)&#xD;Research Area&#xD;3D Hand Tracking&#xD;Sign Language Recognition&#xD;Vehicle Tracking&#xD;E-mail&#xD;tusltifid@yonsei.ac.kr&#xD;&amp;lt;/td&amp;gt;&#xD;&amp;lt;/tr&amp;gt;&#xD;</description>
     </item>
-    
     <item>
       <title>Yongju Lee</title>
       <link>http://mvp.yonsei.ac.kr/members/yongjulee/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
       <guid>http://mvp.yonsei.ac.kr/members/yongjulee/</guid>
-      <description>    Yongju Lee (이용주) Research Area Face Recognition Facial Landmark Detection Head Pose Estimation Face Detection   E-mail  paulyongju@yonsei.ac.kr       </description>
+      <description>&#xD;Yongju Lee (이용주)&#xD;Research Area&#xD;Face Recognition&#xD;Facial Landmark Detection&#xD;Head Pose Estimation&#xD;Face Detection&#xD;E-mail&#xD;paulyongju@yonsei.ac.kr&#xD;&amp;lt;/td&amp;gt;&#xD;&amp;lt;/tr&amp;gt;&#xD;</description>
     </item>
-    
     <item>
       <title>Hean Sung Lee</title>
       <link>http://mvp.yonsei.ac.kr/members/heansunglee/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
       <guid>http://mvp.yonsei.ac.kr/members/heansunglee/</guid>
-      <description>    Hean Sung Lee (이현성) Research Area Depth Estimation Depth Enhancement Object Tracking   E-mail  hslee2860@yonsei.ac.kr       </description>
+      <description>&#xD;Hean Sung Lee (이현성)&#xD;Research Area&#xD;Depth Estimation&#xD;Depth Enhancement&#xD;Object Tracking&#xD;E-mail&#xD;hslee2860@yonsei.ac.kr&#xD;&amp;lt;/td&amp;gt;&#xD;&amp;lt;/tr&amp;gt;&#xD;</description>
     </item>
-    
     <item>
       <title>Dogyoon Lee</title>
       <link>http://mvp.yonsei.ac.kr/members/dogyoonlee/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
       <guid>http://mvp.yonsei.ac.kr/members/dogyoonlee/</guid>
-      <description>    Dogyoon Lee (이도균) Research Area Neural Rendering 3D Cmputer Vision/Graphics   E-mail  nemotio@yonsei.ac.kr   Links Homepage Github Google Scholar       </description>
+      <description>&#xD;Dogyoon Lee (이도균)&#xD;Research Area&#xD;Neural Rendering&#xD;3D Cmputer Vision/Graphics&#xD;E-mail&#xD;nemotio@yonsei.ac.kr&#xD;Links&#xD;Homepage&#xD;Github&#xD;Google Scholar&#xD;&amp;lt;/td&amp;gt;&#xD;&amp;lt;/tr&amp;gt;&#xD;</description>
     </item>
-    
     <item>
       <title>Sungjun Jang</title>
       <link>http://mvp.yonsei.ac.kr/members/sungjunjang/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
       <guid>http://mvp.yonsei.ac.kr/members/sungjunjang/</guid>
-      <description>    Sungjun Jang (장성준) Research Area Skeleton-based Action Recognition Face Recognition Light-weight Neural Architecture   E-mail  jeu2250@yonsei.ac.kr       </description>
+      <description>&#xD;Sungjun Jang (장성준)&#xD;Research Area&#xD;Skeleton-based Action Recognition&#xD;Face Recognition&#xD;Light-weight Neural Architecture&#xD;E-mail&#xD;jeu2250@yonsei.ac.kr&#xD;&amp;lt;/td&amp;gt;&#xD;&amp;lt;/tr&amp;gt;&#xD;</description>
     </item>
-    
     <item>
       <title>Suhwan Cho</title>
       <link>http://mvp.yonsei.ac.kr/members/suhwancho/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
       <guid>http://mvp.yonsei.ac.kr/members/suhwancho/</guid>
-      <description>    Suhwan Cho (조수환) Research Area Video Object Segmentation   E-mail  chosuhwan@yonsei.ac.kr       </description>
+      <description>&#xD;Suhwan Cho (조수환)&#xD;Research Area&#xD;Video Object Segmentation&#xD;E-mail&#xD;chosuhwan@yonsei.ac.kr&#xD;&amp;lt;/td&amp;gt;&#xD;&amp;lt;/tr&amp;gt;&#xD;</description>
     </item>
-    
     <item>
       <title>Sungmin Woo</title>
       <link>http://mvp.yonsei.ac.kr/members/sungminwoo/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
       <guid>http://mvp.yonsei.ac.kr/members/sungminwoo/</guid>
-      <description>    Sungmin Woo (우성민) Research Area 3D Object Detection 3D Multi-Object Tracking   E-mail  smw3250@yonsei.ac.kr       </description>
+      <description>&#xD;Sungmin Woo (우성민)&#xD;Research Area&#xD;3D Object Detection&#xD;3D Multi-Object Tracking&#xD;E-mail&#xD;smw3250@yonsei.ac.kr&#xD;&amp;lt;/td&amp;gt;&#xD;&amp;lt;/tr&amp;gt;&#xD;</description>
     </item>
-    
     <item>
       <title>Sangjin Lee</title>
       <link>http://mvp.yonsei.ac.kr/members/sangjinlee/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
       <guid>http://mvp.yonsei.ac.kr/members/sangjinlee/</guid>
-      <description>    Sangjin Lee (이상진) Research Area Video Frame Prediction Video inpainting   E-mail  sglee97@yonsei.ac.kr       </description>
+      <description>&#xD;Sangjin Lee (이상진)&#xD;Research Area&#xD;Video Frame Prediction&#xD;Video inpainting&#xD;E-mail&#xD;sglee97@yonsei.ac.kr&#xD;&amp;lt;/td&amp;gt;&#xD;&amp;lt;/tr&amp;gt;&#xD;</description>
     </item>
-    
     <item>
       <title>Min Jung Kim</title>
       <link>http://mvp.yonsei.ac.kr/members/minjungkim/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
       <guid>http://mvp.yonsei.ac.kr/members/minjungkim/</guid>
-      <description>    Min Jung Kim (김민정) Research Area TBD   E-mail  mjkima@yonsei.ac.kr       </description>
+      <description>&#xD;Min Jung Kim (김민정)&#xD;Research Area&#xD;TBD&#xD;E-mail&#xD;mjkima@yonsei.ac.kr&#xD;&amp;lt;/td&amp;gt;&#xD;&amp;lt;/tr&amp;gt;&#xD;</description>
     </item>
-    
     <item>
       <title>Chajin Shin</title>
       <link>http://mvp.yonsei.ac.kr/members/chajinshin/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
       <guid>http://mvp.yonsei.ac.kr/members/chajinshin/</guid>
-      <description>    Chajin Shin (신차진) Research Area TBD   E-mail  chajin@yonsei.ac.kr       </description>
+      <description>&#xD;Chajin Shin (신차진)&#xD;Research Area&#xD;TBD&#xD;E-mail&#xD;chajin@yonsei.ac.kr&#xD;&amp;lt;/td&amp;gt;&#xD;&amp;lt;/tr&amp;gt;&#xD;</description>
     </item>
-    
     <item>
       <title>Chaewon Park</title>
       <link>http://mvp.yonsei.ac.kr/members/chaewonpark/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
       <guid>http://mvp.yonsei.ac.kr/members/chaewonpark/</guid>
-      <description>    Chaewon Park (박채원) Research Area TBD   E-mail  chaewon28@yonsei.ac.kr       </description>
+      <description>&#xD;Chaewon Park (박채원)&#xD;Research Area&#xD;TBD&#xD;E-mail&#xD;chaewon28@yonsei.ac.kr&#xD;&amp;lt;/td&amp;gt;&#xD;&amp;lt;/tr&amp;gt;&#xD;</description>
     </item>
-    
     <item>
       <title>Minhyeok Lee</title>
       <link>http://mvp.yonsei.ac.kr/members/minhyeoklee/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
       <guid>http://mvp.yonsei.ac.kr/members/minhyeoklee/</guid>
-      <description>    Minhyeok Lee (이민혁) Research Area TBD   E-mail  hydragon516@yonsei.ac.kr   Links Homepage       </description>
+      <description>&#xD;Minhyeok Lee (이민혁)&#xD;Research Area&#xD;Image/Video Generative Model&#xD;Image/Video Segmentation&#xD;Video Understanding&#xD;E-mail&#xD;hydragon516@yonsei.ac.kr&#xD;Links&#xD;Homepage&#xD;Github&#xD;&amp;lt;/td&amp;gt;&#xD;&amp;lt;/tr&amp;gt;&#xD;</description>
     </item>
-    
     <item>
       <title>Seunghoon Lee</title>
       <link>http://mvp.yonsei.ac.kr/members/seunghoonlee/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
       <guid>http://mvp.yonsei.ac.kr/members/seunghoonlee/</guid>
-      <description>    Seunghoon Lee (이승훈) Research Area TBD   E-mail  shlee423@yonsei.ac.kr       </description>
+      <description>&#xD;Seunghoon Lee (이승훈)&#xD;Research Area&#xD;TBD&#xD;E-mail&#xD;shlee423@yonsei.ac.kr&#xD;&amp;lt;/td&amp;gt;&#xD;&amp;lt;/tr&amp;gt;&#xD;</description>
     </item>
-    
     <item>
       <title>Jungho Lee</title>
       <link>http://mvp.yonsei.ac.kr/members/jungholee/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
       <guid>http://mvp.yonsei.ac.kr/members/jungholee/</guid>
-      <description>    Jungho Lee (이정호) Research Area Neural Radiance Fields Human Motion Analysis   E-mail  2015142131@yonsei.ac.kr   Links Homepage Github       </description>
+      <description>&#xD;Jungho Lee (이정호)&#xD;Research Area&#xD;Neural Radiance Fields&#xD;Human Motion Analysis&#xD;E-mail&#xD;2015142131@yonsei.ac.kr&#xD;Links&#xD;Homepage&#xD;Github&#xD;</description>
     </item>
-    
     <item>
       <title>Dong Hyeong Kim</title>
       <link>http://mvp.yonsei.ac.kr/members/donghyeongkim/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
       <guid>http://mvp.yonsei.ac.kr/members/donghyeongkim/</guid>
-      <description>    Dong Hyeong Kim (김동형) Research Area Anomaly detection 3D Vision   E-mail  2donghyung87@yonsei.ac.kr       </description>
+      <description>&#xD;Dong Hyeong Kim (김동형)&#xD;Research Area&#xD;Anomaly detection&#xD;3D Vision&#xD;E-mail&#xD;2donghyung87@yonsei.ac.kr&#xD;&amp;lt;/td&amp;gt;&#xD;&amp;lt;/tr&amp;gt;&#xD;</description>
     </item>
-    
     <item>
       <title>Dongwoo Kang</title>
       <link>http://mvp.yonsei.ac.kr/members/dongwookang/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
       <guid>http://mvp.yonsei.ac.kr/members/dongwookang/</guid>
-      <description>    Dongwoo Kang (강동우) Research Area TBD   E-mail  dongwoo741@yonsei.ac.kr       </description>
+      <description>&#xD;Dongwoo Kang (강동우)&#xD;Research Area&#xD;Video Frame Interpolation&#xD;E-mail&#xD;dongwoo741@yonsei.ac.kr&#xD;</description>
     </item>
-    
     <item>
       <title>Minseok Kang</title>
       <link>http://mvp.yonsei.ac.kr/members/minseokkang/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
       <guid>http://mvp.yonsei.ac.kr/members/minseokkang/</guid>
-      <description>    Minseok Kang (강민석) Research Area TBD   E-mail  louis0503@yonsei.ac.kr       </description>
+      <description>&#xD;Minseok Kang (강민석)&#xD;Research Area&#xD;Video Understanding&#xD;E-mail&#xD;louis0503@yonsei.ac.kr&#xD;Links&#xD;Homepage&#xD;Github&#xD;</description>
     </item>
-    
     <item>
       <title>Sunhyuk Yim</title>
       <link>http://mvp.yonsei.ac.kr/members/sunhyukyim/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
       <guid>http://mvp.yonsei.ac.kr/members/sunhyukyim/</guid>
-      <description>    Sunhyuk Yim (임선혁) Research Area TBD   E-mail  TBD       </description>
+      <description>&#xD;Sunhyuk Yim (임선혁)&#xD;Research Area&#xD;TBD&#xD;E-mail&#xD;TBD&#xD;&amp;lt;/td&amp;gt;&#xD;&amp;lt;/tr&amp;gt;&#xD;</description>
     </item>
-    
     <item>
       <title>Yongwoo Lee</title>
       <link>http://mvp.yonsei.ac.kr/members/yongwoolee/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
       <guid>http://mvp.yonsei.ac.kr/members/yongwoolee/</guid>
-      <description>    Yongwoo Lee (이용우) Research Area TBD   E-mail  ywleee@yonsei.ac.kr       </description>
+      <description>&#xD;Yongwoo Lee (이용우)&#xD;Research Area&#xD;Pedestrain Attribute Recognition&#xD;E-mail&#xD;ywleee@yonsei.ac.kr&#xD;&amp;lt;/td&amp;gt;&#xD;&amp;lt;/tr&amp;gt;&#xD;</description>
     </item>
-    
     <item>
       <title>Minjeong Park</title>
       <link>http://mvp.yonsei.ac.kr/members/minjeongpark/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
       <guid>http://mvp.yonsei.ac.kr/members/minjeongpark/</guid>
-      <description>    Minjeong Park (박민정) Research Area TBD   E-mail  minjeongpark@yonsei.ac.kr       </description>
+      <description>&#xD;Minjeong Park (박민정)&#xD;Research Area&#xD;TBD&#xD;E-mail&#xD;minjeongpark@yonsei.ac.kr&#xD;&amp;lt;/td&amp;gt;&#xD;&amp;lt;/tr&amp;gt;&#xD;</description>
     </item>
-    
     <item>
       <title>WonJoon Lee</title>
       <link>http://mvp.yonsei.ac.kr/members/wonjoonlee/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
       <guid>http://mvp.yonsei.ac.kr/members/wonjoonlee/</guid>
-      <description>    WonJoon Lee (이원준) Research Area TBD   E-mail  lwjinkorea@yonsei.ac.kr       </description>
+      <description>&#xD;WonJoon Lee (이원준)&#xD;Research Area&#xD;3D Computer Vision&#xD;E-mail&#xD;lwjinkorea@yonsei.ac.kr&#xD;Links&#xD;Homepage&#xD;Github&#xD;</description>
     </item>
-    
     <item>
       <title>YongHwan Kim</title>
       <link>http://mvp.yonsei.ac.kr/members/yonghwankim/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
       <guid>http://mvp.yonsei.ac.kr/members/yonghwankim/</guid>
-      <description>    YongHwan Kim (김용환) Research Area TBD   E-mail  ywkimblue@yonsei.ac.kr       </description>
+      <description>&#xD;YongHwan Kim (김용환)&#xD;Research Area&#xD;Image/Video Codec&#xD;E-mail&#xD;ywkimblue@yonsei.ac.kr&#xD;</description>
     </item>
-    
     <item>
       <title>Hyeonjeong Lim</title>
       <link>http://mvp.yonsei.ac.kr/members/hyeonjeonglim/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
       <guid>http://mvp.yonsei.ac.kr/members/hyeonjeonglim/</guid>
-      <description>    Hyeonjeong Lim (임현정) Research Area TBD   E-mail  jeonggg119@yonsei.ac.kr       </description>
+      <description>&#xD;Hyeonjeong Lim (임현정)&#xD;Research Area&#xD;Anomaly Detection&#xD;E-mail&#xD;jeonggg119@yonsei.ac.kr&#xD;</description>
     </item>
-
     <item>
-      <title>SungHun Yang</title>
-      <link>http://mvp.yonsei.ac.kr/members/sunghunyang/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>http://mvp.yonsei.ac.kr/members/sunghunyang/</guid>
-      <description>    SungHun Yang (양성훈) Research Area TBD   E-mail  sunghun98@yonesi.ac.kr      </description>
-    </item>
-
-    <item>
-      <title>ChaeYeon Sung</title>
+      <title>Chaeyeon Sung</title>
       <link>http://mvp.yonsei.ac.kr/members/chaeyeonsung/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
       <guid>http://mvp.yonsei.ac.kr/members/chaeyeonsung/</guid>
-      <description>    ChaeYeon Sung (성채연) Research Area TBD   E-mail  chaen@yonsei.ac.kr       </description>
+      <description> Chaeyeon Sung (성채연) Research Area TBD E-mail chaen@yonsei.ac.kr </description>
     </item>
-    
+    <item>
+      <title>Changhyun Park</title>
+      <link>http://mvp.yonsei.ac.kr/members/changhyunpark/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://mvp.yonsei.ac.kr/members/changhyunpark/</guid>
+      <description> Changhyun Park (박창현) Research Area Human Pose Estimation E-mail qkrckd2002@yonsei.ac.kr &amp;lt;/td&amp;gt; &amp;lt;/tr&amp;gt; </description>
+    </item>
+    <item>
+      <title>Daehyun Pak</title>
+      <link>http://mvp.yonsei.ac.kr/members/daehyunpak/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://mvp.yonsei.ac.kr/members/daehyunpak/</guid>
+      <description> Daehyun Pak (박대현) Research Area Realtime and On-Demand Video Streaming System-Framework Error Concealment for Realtime Streaming E-mail koasing@yonsei.ac.kr Web https://daehyun-pak.github.io/ &amp;lt;/td&amp;gt; &amp;lt;/tr&amp;gt; </description>
+    </item>
+    <item>
+      <title>Dayeon LEE</title>
+      <link>http://mvp.yonsei.ac.kr/members/dayeonlee/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://mvp.yonsei.ac.kr/members/dayeonlee/</guid>
+      <description> Dayeon LEE (이다연) Research Area Vision Language Model E-mail rainbowgt@yonsei.ac.kr &amp;lt;/td&amp;gt; &amp;lt;/tr&amp;gt; </description>
+    </item>
+    <item>
+      <title>Han Byeol Bae</title>
+      <link>http://mvp.yonsei.ac.kr/members/hanbyeolbae/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://mvp.yonsei.ac.kr/members/hanbyeolbae/</guid>
+      <description> Han Byeol Bae (배한별) Research Area Face Matching/Recognition E-mail ygbfamily00@yonsei.ac.kr &amp;lt;/td&amp;gt; &amp;lt;/tr&amp;gt; </description>
+    </item>
+    <item>
+      <title>Hanbin Son</title>
+      <link>http://mvp.yonsei.ac.kr/members/hanbinson/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://mvp.yonsei.ac.kr/members/hanbinson/</guid>
+      <description> Hanbin Son (손한빈) Research Area Future Video Coding E-mail hbson@yonsei.ac.kr &amp;lt;/td&amp;gt; &amp;lt;/tr&amp;gt; </description>
+    </item>
+    <item>
+      <title>HwanSeok Lee</title>
+      <link>http://mvp.yonsei.ac.kr/members/hwanseoklee/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://mvp.yonsei.ac.kr/members/hwanseoklee/</guid>
+      <description> HwanSeok Lee (이환석) Research Area Image Inpainting E-mail sioo1014@yonsei.ac.kr &amp;lt;/td&amp;gt; &amp;lt;/tr&amp;gt; </description>
+    </item>
+    <item>
+      <title>Hyeongmin Lee</title>
+      <link>http://mvp.yonsei.ac.kr/members/hyeongminlee/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://mvp.yonsei.ac.kr/members/hyeongminlee/</guid>
+      <description> Hyeongmin Lee (이형민) Research Area Image/Video Restoration Image/Video Enhancement Motion Estimation E-mail minimonia@yonsei.ac.kr Links Homepage Github Google Scholar &amp;lt;/td&amp;gt; &amp;lt;/tr&amp;gt; </description>
+    </item>
+    <item>
+      <title>Inseok JEON</title>
+      <link>http://mvp.yonsei.ac.kr/members/inseokjeon/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://mvp.yonsei.ac.kr/members/inseokjeon/</guid>
+      <description> Inseok JEON (전인석) Research Area Video Object Segmentation Video Generative Model Video Understanding E-mail sunlight3919@gmail.com Links Homepage Github &amp;lt;/td&amp;gt; &amp;lt;/tr&amp;gt; </description>
+    </item>
+    <item>
+      <title>Jaeha Lee</title>
+      <link>http://mvp.yonsei.ac.kr/members/jaehalee/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://mvp.yonsei.ac.kr/members/jaehalee/</guid>
+      <description> Jaeha Lee (이재하) Research Area Object Detection E-mail jaeha0725@yonsei.ac.kr &amp;lt;/td&amp;gt; &amp;lt;/tr&amp;gt; </description>
+    </item>
+    <item>
+      <title>Jaesung Choi</title>
+      <link>http://mvp.yonsei.ac.kr/members/jaesungchoi/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://mvp.yonsei.ac.kr/members/jaesungchoi/</guid>
+      <description> Jaesung Choi (최재성) Research Area Image Classification Object Detection Hand Pose Estimation E-mail ciyciyciy@yonsei.ac.kr &amp;lt;/td&amp;gt; &amp;lt;/tr&amp;gt; </description>
+    </item>
+    <item>
+      <title>JeongHo Park</title>
+      <link>http://mvp.yonsei.ac.kr/members/jeonghopark/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://mvp.yonsei.ac.kr/members/jeonghopark/</guid>
+      <description> JeongHo Park (박정호) Research Area Depth Estimation E-mail jeongho8288@yonsei.ac.kr </description>
+    </item>
+    <item>
+      <title>Jinkyung Do</title>
+      <link>http://mvp.yonsei.ac.kr/members/jinkyungdo/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://mvp.yonsei.ac.kr/members/jinkyungdo/</guid>
+      <description> Jinkyung Do (도진경) Research Area Face Emotion Recognition E-mail jkdo@yonsei.ac.kr &amp;lt;/td&amp;gt; &amp;lt;/tr&amp;gt; </description>
+    </item>
+    <item>
+      <title>Joosung Lee</title>
+      <link>http://mvp.yonsei.ac.kr/members/joosunglee/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://mvp.yonsei.ac.kr/members/joosunglee/</guid>
+      <description> Joosung Lee (이주성) Research Area Odometry Estimation for Visual SLAM E-mail m3155@yonsei.ac.kr &amp;lt;/td&amp;gt; &amp;lt;/tr&amp;gt; </description>
+    </item>
+    <item>
+      <title>Junhyeop Lee</title>
+      <link>http://mvp.yonsei.ac.kr/members/junhyeoplee/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://mvp.yonsei.ac.kr/members/junhyeoplee/</guid>
+      <description> Junhyeop Lee (이준협) Research Area 2D/3D vision LiDAR point cloud processing Self-supervised Learning Multi-modality processing E-mail jun.lee@yonsei.ac.kr &amp;lt;/td&amp;gt; &amp;lt;/tr&amp;gt; </description>
+    </item>
+    <item>
+      <title>Minkyu Lee</title>
+      <link>http://mvp.yonsei.ac.kr/members/minkyulee/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://mvp.yonsei.ac.kr/members/minkyulee/</guid>
+      <description> Minkyu Lee (이민규) Research Area Facial Landmark Detection Single Object Tracking E-mail minkyulee@yonsei.ac.kr &amp;lt;/td&amp;gt; &amp;lt;/tr&amp;gt; </description>
+    </item>
+    <item>
+      <title>Myeongah Cho</title>
+      <link>http://mvp.yonsei.ac.kr/members/myeongahcho/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://mvp.yonsei.ac.kr/members/myeongahcho/</guid>
+      <description> Myeongah Cho (조명아) Research Area Heterogeneous Face Recognition Anomaly Detection E-mail maycho0305@yonsei.ac.kr &amp;lt;/td&amp;gt; &amp;lt;/tr&amp;gt; </description>
+    </item>
+    <item>
+      <title>Rushuang Xu</title>
+      <link>http://mvp.yonsei.ac.kr/members/rushuangxu/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://mvp.yonsei.ac.kr/members/rushuangxu/</guid>
+      <description> Rushuang Xu Research Area TBD E-mail rushuangxu@yonsei.ac.kr &amp;lt;/td&amp;gt; &amp;lt;/tr&amp;gt; </description>
+    </item>
+    <item>
+      <title>Sangwon Hwang</title>
+      <link>http://mvp.yonsei.ac.kr/members/sangwonhwang/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://mvp.yonsei.ac.kr/members/sangwonhwang/</guid>
+      <description> Sangwon Hwang (황상원) Research Area Camera Pose Estimation Depth Estimation / Completion 3D Object Detection / Segmentation E-mail sangwon1042@yonsei.ac.kr &amp;lt;/td&amp;gt; &amp;lt;/tr&amp;gt; </description>
+    </item>
+    <item>
+      <title>SeongHun So</title>
+      <link>http://mvp.yonsei.ac.kr/members/seonghunso/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://mvp.yonsei.ac.kr/members/seonghunso/</guid>
+      <description> SeongHun So (소성훈) Research Area Object Detection Image Classification E-mail sosunghun12@yonsei.ac.kr </description>
+    </item>
+    <item>
+      <title>Seongjun CHOI</title>
+      <link>http://mvp.yonsei.ac.kr/members/seongjunchoi/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://mvp.yonsei.ac.kr/members/seongjunchoi/</guid>
+      <description> Seongjun CHOI (최성준) Research Area 3D Reconstruction 3D Vision E-mail sjchoi.dp@yonsei.ac.kr &amp;lt;/td&amp;gt; &amp;lt;/tr&amp;gt; </description>
+    </item>
+    <item>
+      <title>Sunghun Yang</title>
+      <link>http://mvp.yonsei.ac.kr/members/sunghunyang/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://mvp.yonsei.ac.kr/members/sunghunyang/</guid>
+      <description> Sunghun Yang (양성훈) Research Area 3D Object Detection Video Segmentation E-mail sunghun98@yonesi.ac.kr Links Homepage github &amp;lt;/td&amp;gt; &amp;lt;/tr&amp;gt; </description>
+    </item>
+    <item>
+      <title>Sungju Park</title>
+      <link>http://mvp.yonsei.ac.kr/members/sungjupark/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://mvp.yonsei.ac.kr/members/sungjupark/</guid>
+      <description> Sungju Park (박성주) Research Area Facial Landmark Detection E-mail stray77769@yonsei.ac.kr &amp;lt;/td&amp;gt; &amp;lt;/tr&amp;gt; </description>
+    </item>
+    <item>
+      <title>Tae-young Chung</title>
+      <link>http://mvp.yonsei.ac.kr/members/taeyoungchung/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://mvp.yonsei.ac.kr/members/taeyoungchung/</guid>
+      <description> Tae-young Chung (정태영) Research Area Object Detection Object Segmentation Self-Supervised Learning E-mail tato0220@yonsei.ac.kr &amp;lt;/td&amp;gt; &amp;lt;/tr&amp;gt; </description>
+    </item>
+    <item>
+      <title>Taejae Jeon</title>
+      <link>http://mvp.yonsei.ac.kr/members/taejaejeon/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://mvp.yonsei.ac.kr/members/taejaejeon/</guid>
+      <description> Taejae Jeon (전태재) Research Area Facial Stress/Expression Recognition Video Classification E-mail jtj7587@yonsei.ac.kr &amp;lt;/td&amp;gt; &amp;lt;/tr&amp;gt; </description>
+    </item>
+    <item>
+      <title>Taeoh Kim</title>
+      <link>http://mvp.yonsei.ac.kr/members/taeohkim/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://mvp.yonsei.ac.kr/members/taeohkim/</guid>
+      <description> Taeoh Kim (김태오) Research Area Image/Video Restoration Object Detection/Tracking Model Compression E-mail kto@yonsei.ac.kr Web https://taeoh-kim.github.io &amp;lt;/td&amp;gt; &amp;lt;/tr&amp;gt; </description>
+    </item>
+    <item>
+      <title>Woo Jin Kim</title>
+      <link>http://mvp.yonsei.ac.kr/members/woojinkim/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://mvp.yonsei.ac.kr/members/woojinkim/</guid>
+      <description> Woo Jin Kim (김우진) Research Area Moving Object Detection E-mail woojinkim0207@yonsei.ac.kr &amp;lt;/td&amp;gt; &amp;lt;/tr&amp;gt; </description>
+    </item>
   </channel>
 </rss>

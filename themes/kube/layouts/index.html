@@ -2,16 +2,19 @@
 {{ define "header"}} {{ partial "header" .}} {{end}}
 {{ define "main"}}
 
+
 <style>
     .small-title{
         color: royalblue;
-        font-weight: 900;
         font-size: 45px;
         text-align: center;
     }
     #recent-update>li{
         font-size: 19px;
         margin-bottom: 15px;
+    }
+    #recent-update > li > span:first-child{
+        font-family: 'Roboto Mono', monospace;
     }
     #research-area>li{
         font-size: 30px;
@@ -87,7 +90,54 @@
     .tg:nth-child(3){
         width: 33.3333333%;
     }
+    .home-hero-photo{
+        --home-hero-radius: 20px;
+        --home-hero-overlay: rgba(0, 0, 0, 0.5);
+        width: 100%;
+        max-width: 1128px;
+        margin: 0 auto;
+        padding-bottom: 1px;
+        background-image: url(/general/2025_main.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center top;
+        border-radius: var(--home-hero-radius);
+        overflow: hidden;
+        position: relative;
+    }
+    .home-hero-photo::before{
+        content: "";
+        position: absolute;
+        inset: 0;
+        background-color: var(--home-hero-overlay);
+        pointer-events: none;
+    }
+    .home-hero-photo > *{
+        position: relative;
+        z-index: 1;
+    }
     @media all and (max-width: 768px){
+        .home-hero-photo{
+            width: 100%;
+        }
+        #hero .home-hero-title{
+            font-size: 30px !important;
+        }
+        #hero .home-hero-description{
+            font-size: 16px;
+        }
+        #hero .home-hero-affiliation{
+            font-size: 17px !important;
+        }
+        .home-news-title{
+            font-size: 25px !important;
+        }
+        #recent-update > li{
+            font-size: 13px;
+        }
+        #recent-update > li > span:first-child{
+            font-size: 12px !important;
+        }
         .tg:nth-child(1), .tg:nth-child(2), .tg:nth-child(3){
             display: block;
             width: 100%;
@@ -99,118 +149,121 @@
 </style>
 
 
-<div class="width-rsp" style="background-image: url(/general/2019_main.png); background-repeat: no-repeat; background-size: cover; background-position: center top; padding-bottom: 1px; width: 100%;">
+<div class="home-hero-photo">
       <div id="hero">
-      <h1 style="color: white">{{.Title}}</h1>
-      <p style="color: white">{{.Description}}</p>
-      <div style="color: white; font-size: 20px;">School of Electrical and Electronic Engineering, Yonsei University, Seoul, Korea</div>
+        <br><br><br><br><br><br><br><br><br><br>
+        <h2 class="home-hero-title" style="color: white; font-size: 40px">{{.Title}}</h2>
+        <p class="home-hero-description" style="color: white">{{.Description}}</p>
+        <br>
+        <div class="home-hero-affiliation" style="color: white; font-size: 20px;">Yonsei University, Seoul, Korea</div>
     </div>
     <div id="action-buttons">
-      <a class="button primary big" href="/members" onclick="_gaq.push(['_trackEvent', 'kube', 'download']);">Our members</a>
+      <a class="button primary big" style="margin-right: 5px; font-size: 15px"href="/publications" onclick="_gaq.push(['_trackEvent', 'kube', 'download']);">Our Research</a>
+      <a class="button primary big" style="margin-left: 5px; font-size: 15px" href="/members/students" onclick="_gaq.push(['_trackEvent', 'kube', 'download']);">Our Members</a>
     </div>
 </div>
 
-<div id="main" style="padding-left: 2rem; padding-right: 2rem;">
+<div id="main" style="padding-left: 0rem; padding-right: 0rem; text-align: left;">
 
   <br/>
   <br/>
-  <h2 class="small-title" style="margin-bottom: 30px; margin-top: 40px;">Recent Publications</h2>
+  <h2 class="small-title home-news-title" style="margin-bottom: 20px; margin-top: 10px; margin-left: 10px; text-align: left; font-size: 30px">News</h2>
   <ul id="recent-update">
     <li>
-        M. Lee et al. <b>Guided Slot Attention for Unsupervised Video Object Segmentation</b>, <i>CVPR</i>, Jun 2024
-      </li>
-      <li>
-        M. Lee, S. Cho et al. <b>Dual Prototype Attention for Unsupervised Video Object Segmentation</b>, <i>CVPR</i>, Jun 2024
-      </li>
-      <li>
-        Y. Kim et al. <b>Efficient Image Compression through Differential Encoding of Super-Resolution Images</b>, <i>ICEIC</i>, Jan 2024
-      </li>
-      <li>
-        D. Kang et al. <b>Enhancing Video Frame Interpolation With Flow-Guided Deformable Convolution</b>, <i>ICEIC</i>, Jan 2024
-      </li>
-      <li>
-        M. Kang et al. <b>Real-time Semantic Segmentation with Bilateral Patch Attention</b>, <i>ICEIC</i>, Jan 2024
-      </li>
-      <li>
-        M. Kang et al. <b>Monocular 3D Indoor Scene Reconstruction with Slot Attention</b>, <i>ICEIC</i>, Jan 2024
-      </li>
-      <li>
-        M. Lee et al. <b>Boundary-aware Camouflaged Object Detection via Deformable Point Sampling</b>, <i>ICEIC</i>, Jan 2024
-      </li>
-      <li>
-        M. Lee et al. <b>Referring Video Inpainting</b>, <i>ICEIC</i>, Jan 2024
-      </li>
-      <li>
-        W. Lee et al. <b>MSV-RGNN: Multi-Scale Voxel Graph Neural Network for 3D Object Detection</b>, <i>ICIP</i>, Oct 2023
-      </li>
-      <li>
-        Y. Lee et al. <b>Adaptive Graph Convolution Module for Salient Object Detection</b>, <i>ICIP</i>, Oct 2023
-      </li>
-      <li>
-        S. Lee et al. <b>TSANET: Temporal and Scale Alignment for Unsupervised Video Object Segmentation</b>, <i>ICIP</i>, Oct 2023
-      </li>
-      <li>
-        J. Lee et al. <b>Leveraging Spatio-Temporal Dependency for Skeleton-Based Action Recognition</b>, <i>ICCV</i>, Oct 2023
-      </li>
-      <li>
-        J. Lee et al. <b>Hierarchically Decomposed Graph Convolutional Networks for Skeleton-Based Action Recognition</b>, <i>ICCV</i>, Oct 2023
-      </li>
-      <li>
-        J. Lee et al. <b>One‑Stage Mobile Palmprint Recognition via Keypoint Detection Network</b>, <i>ITC-CSCC</i>, Jun 2023
-      </li>
-      <li>
-        S. Yim et al. <b>Object-Oriented Cutout Data Augmentation for Tiny Object Detection</b>, <i>ITC-CSCC</i>, Jun 2023
-      </li>
-    <li>
-          S. Lee, H. Lee et al. <b>Exploring Discontinuity for Video Frame Interpolation</b>, <i>CVPR</i>, Jun 2023
+      <span style="width: 100px; text-align: right; font-size: 16px">[Jul.2026]</span> <b style="font-weight: 600"><span style="color: #336FFF;">One</span> paper </b> was accepted at <b style="font-weight: 600">ECCV 2026</b>.
     </li>
     <li>
-          D. Lee et al. <b>DP-NeRF: Deblurred Neural Radiance Field with Physical Scene Priors</b>, <i>CVPR</i>, Jun 2023
+      <span style="width: 100px; text-align: right; font-size: 16px">[May.2026]</span> <b style="font-weight: 600">Prof. Sangyoun Lee</b> will serve as an <b style="font-weight: 600">Area Chair</b> for <b style="font-weight: 600">NeurIPS 2026</b>.
     </li>
     <li>
-          M. Cho et al. <b>Look Around for Anomalies: Weakly-supervised Anomaly Detection via Context-Motion Relational Learning</b>, <i>CVPR</i>, Jun 2023
+      <span style="width: 100px; text-align: right; font-size: 16px">[Mar.2026]</span> <b style="font-weight: 600"><span style="color: #336FFF;">Three</span> papers </b> (including two Findings) were accepted at <b style="font-weight: 600">CVPR 2026</b>.
     </li>
     <li>
-          D. Kim et al. <b>FAPM: Fast Adaptive Patch Memory for Real-time Industrial Anomaly Detection</b>, <i>ICASSP</i>, Jun 2023
+      <span style="width: 100px; text-align: right; font-size: 16px">[Nov.2025]</span> <b style="font-weight: 600"><span style="color: #336FFF;">One</span> paper</b> was accepted at <b style="font-weight: 600">AAAI 2026</b>. 
     </li>
     <li>
-          C. Park et al. <b>Two-stream Decoder Feature Normality Estimating Network for Industrial Anomaly Detection</b>, <i>ICASSP</i>, Jun 2023
+      <span style="width: 100px; text-align: right; font-size: 16px">[Sep.2025]</span> <b style="font-weight: 600"><span style="color: #336FFF;">Two</span> papers</b> were accepted at <b style="font-weight: 600">NeurIPS 2025</b>. 
     </li>
-        <li>
-          T. Kim et al. <b>Exploring Temporally Dynamic Data Augmentation for Video Recognition</b>, <i>ICLR</i>, May 2023
-      </li>
-        <li>
-          S. Cho et al. <b>Tackling Background Distraction in Video Object Segmentation</b>, <i>ECCV</i>, Oct 2022
-      </li>
-        <li>
-          C. Shin et al. <b>Expanded Adaptive Scaling Normalization for End to End Image Compression</b>, <i>ECCV</i>, Oct 2022
-      </li>
-        <li>
-          M. Lee et al. <b>SPSN: Superpixel Prototype Sampling Network for RGB-D Salient Object Detection</b>, <i>ECCV</i>, Oct 2022
-      </li>
-        <li>
-          S. Hwang et al. <b>LiDAR Depth Completion Using Color-Embedded Information via Knowledge Distillation</b>, <i>IEEE T-ITS</i>, Mar 2021
-      </li>
-       <li>
-          W. Kim et al. <b>AIBM: Accurate and Instant Background Modeling for Moving Object Detection</b>, <i>IEEE T-ITS</i>, Jun 2021
-      </li>
-      <li>
-          H. Bae et al. <b>Dog Nose-print Identification Using Deep Neural Networks</b>, <i>IEEE Access</i>, May 2021
-      </li>
-     <li>
-          D. Lee et al. <b>Regularization Strategy for Point Cloud via Rigidly Mixed Sample</b>, <i>IEEE CVPR</i>, Jun 2021
-      </li>
+    <li>
+      <span style="width: 100px; text-align: right; font-size: 16px">[Jun.2025]</span> <b style="font-weight: 600"><span style="color: #336FFF;">One</span> paper</b> was accepted at <b style="font-weight: 600">ICCV 2025</b>. 
+    </li>
+    <li>
+      <span style="width: 100px; text-align: right; font-size: 16px">[Jun.2025]</span> <b style="font-weight: 600">Jungho Lee</b> and <b style="font-weight: 600">Minhyeok Lee</b> have been selected as Outstanding Reviewers for <b style="font-weight: 600">CVPR 2025</b>.
+    </li>
+    <li>
+      <span style="width: 100px; text-align: right; font-size: 16px">[Apr.2025]</span> <b style="font-weight: 600"><span style="color: #336FFF;">One</span> paper</b> was accepted at <b style="font-weight: 600">CVPR 2025</b> as an <b style="font-weight: 600">Oral Presentation</b> (Top 0.7%)!
+    </li>
+    <li>
+      <span style="width: 100px; text-align: right; font-size: 16px">[Feb.2025]</span> <b style="font-weight: 600"><span style="color: #336FFF;">Two</span> papers</b> were accepted at <b style="font-weight: 600">CVPR 2025</b>. 
+    </li>
+    <li>
+      <span style="width: 100px; text-align: right; font-size: 16px">[Dec.2024]</span> <b style="font-weight: 600"><span style="color: #336FFF;">Two</span> papers</b> were accepted at <b style="font-weight: 600">AAAI 2025</b>. 
+    </li>
+    <li>
+      <span style="width: 100px; text-align: right; font-size: 16px">[Sep.2024]</span> <b style="font-weight: 600"><span style="color: #336FFF;">One</span> paper</b> was accepted at <b style="font-weight: 600">NeurIPS 2024</b>. 
+    </li>
+    <li>
+      <span style="width: 100px; text-align: right; font-size: 16px">[Aug.2024]</span> <b style="font-weight: 600">Jungho Lee</b> will start his 2024 internship at <b style="font-weight: 600">NAVER Cloud</b>.
+    </li>
+    <li>
+      <span style="width: 100px; text-align: right; font-size: 16px">[Jul.2024]</span> <b style="font-weight: 600"><span style="color: #336FFF;">One</span> paper</b> was accepted at <b style="font-weight: 600">ECCV 2024</b>. 
+    </li>
+    <li>
+      <span style="width: 100px; text-align: right; font-size: 16px">[Feb.2024]</span> <b style="font-weight: 600"><span style="color: #336FFF;">Two</span> papers</b> were accepted at <b style="font-weight: 600">CVPR 2024</b>. 
+    </li>
+    <li>
+      <span style="width: 100px; text-align: right; font-size: 16px">[Jan.2024]</span> <b style="font-weight: 600"><span style="color: #336FFF;">One</span> paper</b> was accepted at <b style="font-weight: 600">ICRA 2024</b>. 
+    </li>
+    <li>
+      <span style="width: 100px; text-align: right; font-size: 16px">[Jan. 2024]</span> <b style="font-weight: 600"><span style="color: #336FFF;">One</span> paper</b> was accepted at <b style="font-weight: 600">IJCV</b>. 
+    </li>
+    <li>
+      <span style="width: 100px; text-align: right; font-size: 16px">[Aug. 2023]</span> <b style="font-weight: 600">Myeongah Cho</b> will join <b style="font-weight: 600">Kyung-Hee University</b> at an <b style="font-weight: 600">assistant professor</b>!
+    </li>
+    <li>
+      <span style="width: 100px; text-align: right; font-size: 16px">[Jul. 2023]</span> <b style="font-weight: 600"><span style="color: #336FFF;">Two</span> papers</b> were accepted at <b style="font-weight: 600">ICCV 2023</b>. 
+    </li>
+    <li>
+      <span style="width: 100px; text-align: right; font-size: 16px">[May. 2023]</span> <b style="font-weight: 600">Suhwan Cho</b> will start his 2023 internship at <b style="font-weight: 600">Adobe Research USA</b>.
+    </li>
+    <li>
+      <span style="width: 100px; text-align: right; font-size: 16px">[Mar. 2023]</span> <b style="font-weight: 600"><span style="color: #336FFF;">Three</span> papers</b> were accepted at <b style="font-weight: 600">CVPR 2023</b>. 
+    </li>
+    <li>
+      <span style="width: 100px; text-align: right; font-size: 16px">[Jan. 2023]</span> <b style="font-weight: 600"><span style="color: #336FFF;">One</span> paper</b> was accepted at <b style="font-weight: 600">ICLR 2023</b>. 
+    </li>
+    <li>
+      <span style="width: 100px; text-align: right; font-size: 16px">[Dec. 2022]</span> <b style="font-weight: 600">Myeongah Cho</b> will start his 2022 internship at <b style="font-weight: 600">NAVER Clova</b>.
+    </li>
+    <li>
+      <span style="width: 100px; text-align: right; font-size: 16px">[Jul. 2022]</span> <b style="font-weight: 600"><span style="color: #336FFF;">Three</span> papers</b> were accepted at <b style="font-weight: 600">ECCV 2022</b>. 
+    </li>
+    <li>
+      <span style="width: 100px; text-align: right; font-size: 16px">[Jan. 2022]</span> <b style="font-weight: 600"><span style="color: #336FFF;">One</span> paper</b> was accepted at <b style="font-weight: 600">TIP</b>. 
+    </li>
+    <li>
+      <span style="width: 100px; text-align: right; font-size: 16px">[Dec. 2021]</span> <b style="font-weight: 600"><span style="color: #336FFF;">One</span> paper</b> was accepted at <b style="font-weight: 600">TIP</b>. 
+    </li>
+    <li>
+      <span style="width: 100px; text-align: right; font-size: 16px">[Mar. 2021]</span> <b style="font-weight: 600"><span style="color: #336FFF;">One</span> paper</b> was accepted at <b style="font-weight: 600">CVPR 2021</b>. 
+    </li>
+    <li>
+      <span style="width: 100px; text-align: right; font-size: 16px">[Jul. 2020]</span> <b style="font-weight: 600"><span style="color: #336FFF;">One</span> paper</b> was accepted at <b style="font-weight: 600">ECCVW 2020</b>. 
+    </li>
+    <li>
+      <span style="width: 100px; text-align: right; font-size: 16px">[Mar. 2020]</span> <b style="font-weight: 600"><span style="color: #336FFF;">One</span> paper</b> was accepted at <b style="font-weight: 600">CVPR 2020</b>. 
+    </li>
   </ul>
    <br/>
-    <div id="action-buttons">
+    <!-- <div id="action-buttons">
       <a class="button primary big" href="/publications" onclick="_gaq.push(['_trackEvent', 'kube', 'download']);">More Publications</a>
-    </div>
-  
+    </div> -->
+
 <br/>
 <br/>
 
 </div>
-
+<!-- 
 <div id="section-stats">
     <h2 class="small-title">Stats</h2>
     <div id="main">
@@ -247,66 +300,17 @@
             </div>
         </div>
     </div>
-</div>
-
-<br/>
-<br/>
-<br/>
-
-
-<!--
-<div class="research-area">
-    <h2 class="small-title" style="margin-bottom: 70px;">Research Area</h2>
-    <div id="main">
-        <table class="tg">
-          <tr>
-            <td class="tg-img">img1</td>
-            <td class="tg-img">img2</td>
-            <td class="tg-img">img3</td>
-          </tr>
-          <tr>
-            <td class="tg-title">Scene Understanding</td>
-            <td class="tg-title">Human Analysis</td>
-            <td class="tg-title">Image/Video Processing</td>
-          </tr>
-          <tr>
-            <td class="tg-content">Scene Understanding consists of detection, tracking and recognition of the general objects in various environment.<br><br>By understanding the spatiotemporal and semantic relationship in between the objects, object and scene can be modeled and reconstructed in 3D.<br><br>Based on the understanding of the scene and the object, our researches can be applied to real-time applications such as Autonomous Driving and Surveillance systems.</td>
-            <td class="tg-content">Human Analysis is to detect, track and recognize the features by analyzing the action and behavior of the people including face, hands and the entire body.<br><br>Based on these recognition and detection, the extracted features can be utilized for landmark and pose estimation and gesture recognition,Furthermore, human behavior can be restored from analyzing the emotions.<br><br>Our researches of the Human Analysis can be applied to various applications such as Human-Computer and Human-Mobile Device Interaction.</td>
-            <td class="tg-content">Image/Video Processing analyzes the low-level features of the multimedia.<br><br>It plays an important role for Scene Understanding and Human Analysis, by taking pre-processing and post processing.<br><br>From analyzing the correlation of the images, having various modality, it enhances and restores the images.<br><br>Our researches of the Image/Video Processing are applied to Image Enhancement and Video Coding/Streaming.</td>
-          </tr>
-        </table>
-    </div>
-</div>
--->
-<!-- <div class="research-area">
-    <h2 class="small-title" style="margin-bottom: 70px;">Research Area</h2>
-    <div id="main">
-        <table class="tg">
-            <tr><td class="tg-img"></td></tr>
-            <tr><td class="tg-title">Scene Understanding</td></tr>
-            <tr><td class="tg-content">Scene Understanding consists of detection, tracking and recognition of the general objects in various environment.<br><br>By understanding the spatiotemporal and semantic relationship in between the objects, object and scene can be modeled and reconstructed in 3D.<br><br>Based on the understanding of the scene and the object, our researches can be applied to real-time applications such as Autonomous Driving and Surveillance systems.</td></tr>
-        </table>
-        <table class="tg">
-            <tr><td class="tg-img"></td></tr>
-            <tr><td class="tg-title">Human Analysis</td></tr>
-            <tr><td class="tg-content">Human Analysis is to detect, track and recognize the features by analyzing the action and behavior of the people including face, hands and the entire body.<br><br>Based on these recognition and detection, the extracted features can be utilized for landmark and pose estimation and gesture recognition,Furthermore, human behavior can be restored from analyzing the emotions.<br><br>Our researches of the Human Analysis can be applied to various applications such as Human-Computer and Human-Mobile Device Interaction.</td></tr>
-        </table>
-        <table class="tg">
-            <tr><td class="tg-img"></td></tr>
-            <tr><td class="tg-title">Image/Video Processing</td></tr>
-            <tr><td class="tg-content">Image/Video Processing analyzes the low-level features of the multimedia.<br><br>It plays an important role for Scene Understanding and Human Analysis, by taking pre-processing and post processing.<br><br>From analyzing the correlation of the images, having various modality, it enhances and restores the images.<br><br>Our researches of the Image/Video Processing are applied to Image Enhancement and Video Coding/Streaming.</td></tr>
-        </table>
-    </div>
-    <br/>
-    <div id="action-buttons" style="margin-bottom: 0">
-      <a class="button primary big" href="/research" onclick="_gaq.push(['_trackEvent', 'kube', 'download']);">About More...</a>
-    </div>
 </div> -->
+
+<br/>
+<br/>
+<br/>
+
+
+
+
  
-<!--  <br/>
- <br/>
- <br/>
- <br/> -->
+
   
 <div class="contact">
     <div id="main">
@@ -335,5 +339,6 @@
     });
 </script>
 
-{{ end }}
+
+{{ end}}
 {{ define "footer"}} {{ partial "footer" .}} {{end}}

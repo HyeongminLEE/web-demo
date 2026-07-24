@@ -2,6 +2,7 @@
 <html lang="en-us">
 
 <head>
+ <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&family=Roboto+Mono:wght@400&display=swap" rel="stylesheet">
  
 <script async src="https://www.googletagmanager.com/gtag/js?id=UA-108616338-2"></script>
 <script>
@@ -11,7 +12,7 @@
 
   gtag('config', 'UA-108616338-2');
 </script>
-  <meta name="generator" content="Hugo 0.40.1" />
+  <meta name="generator" content="Hugo 0.133.0">
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -30,34 +31,24 @@
   <meta name="author" content="newpixcom">
 
 
-  <meta property="og:title" content="Prototyping with markdown" />
-<meta property="og:description" content="An idea to make website protoype with markdown" />
-<meta property="og:type" content="article" />
-<meta property="og:url" content="http://mvp.yonsei.ac.kr/blog/prototyping/" />
-
-
-
-<meta property="article:published_time" content="2017-04-02T22:01:15&#43;01:00"/>
-
-<meta property="article:modified_time" content="2017-04-02T22:01:15&#43;01:00"/>
-
-
-
-
-
-
-
-
-
-
+  <meta property="og:url" content="http://mvp.yonsei.ac.kr/blog/prototyping/">
+  <meta property="og:site_name" content="MVP LAB">
+  <meta property="og:title" content="Prototyping with markdown">
+  <meta property="og:description" content="An idea to make website protoype with markdown">
+  <meta property="og:locale" content="en_us">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="blog">
+    <meta property="article:published_time" content="2017-04-02T22:01:15+01:00">
+    <meta property="article:modified_time" content="2017-04-02T22:01:15+01:00">
+    <meta property="article:tag" content="Markdown">
+    <meta property="article:tag" content="Prototype">
+    <meta property="article:tag" content="Hugo">
 
   
 
 
 
 
-  
-  
   
   
   
@@ -99,15 +90,42 @@
       <ul>
        
        
-    <li><a href="/members/" >Members</a></li>
+    
+    <li class="members-menu has-submenu">
+      <a href="/members/students/" aria-expanded="false" >Members</a>
+      <ul class="nav-submenu" hidden>
+        <li><a href="/professor/">Professor</a></li>
+        <li><a href="/members/students/">Students</a></li>
+        <li><a href="/members/alumni/">Alumni</a></li>
+      </ul>
+    </li>
+    
+    
     
     <li><a href="/research/" >Research</a></li>
     
-    <li><a href="/publications/" >Publications</a></li>
+    
+    
+    <li class="publications-menu has-submenu">
+      <a href="/publications/" aria-expanded="false" >Publications</a>
+      <ul class="nav-submenu" hidden>
+        <li><a href="/publications/">International Conference</a></li>
+        <li><a href="/publications-int-conf/">International Journal</a></li>
+        <li><a href="/publications-dom/">Domestic Publication</a></li>
+        <li><a href="/publications-int-pat/">International Patent</a></li>
+        <li><a href="/publications-dom-pat/">Domestic Patent</a></li>
+        <li><a href="/publications-std/">Standardization</a></li>
+      </ul>
+    </li>
+    
+    
     
     <li><a href="/projects/" >Projects</a></li>
     
+    
+    
     <li><a href="/contact/" >Contact</a></li>
+    
     
       </ul>
     </nav>
@@ -117,22 +135,52 @@
       </ul>
     </nav>
   </div>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      document.querySelectorAll(".has-submenu").forEach(function (menu) {
+        var toggle = menu.firstElementChild;
+        var submenu = menu.querySelector(".nav-submenu");
+        var isMobile = function () {
+          return window.matchMedia("(max-width: 768px)").matches;
+        };
+        var setSubmenu = function (isOpen) {
+          submenu.hidden = !isOpen;
+          toggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
+        };
+        var showSubmenu = function () {
+          if (!isMobile()) setSubmenu(true);
+        };
+        var hideSubmenu = function () {
+          if (!isMobile()) setSubmenu(false);
+        };
+
+        menu.addEventListener("mouseenter", showSubmenu);
+        menu.addEventListener("mouseleave", hideSubmenu);
+        menu.addEventListener("focusin", showSubmenu);
+        menu.addEventListener("focusout", function () {
+          window.setTimeout(function () {
+            if (!menu.contains(document.activeElement)) hideSubmenu();
+          });
+        });
+        toggle.addEventListener("click", function (event) {
+          if (!isMobile()) return;
+
+          event.preventDefault();
+          setSubmenu(submenu.hidden);
+        });
+      });
+    });
+  </script>
  </header>
   <main>
 <div class="push-center" itemscope itemtype="http://schema.org/BlogPosting">
     
-<meta itemprop="name" content="Prototyping with markdown">
-<meta itemprop="description" content="An idea to make website protoype with markdown">
-
-
-<meta itemprop="datePublished" content="2017-04-02T22:01:15&#43;01:00" />
-<meta itemprop="dateModified" content="2017-04-02T22:01:15&#43;01:00" />
-<meta itemprop="wordCount" content="314">
-
-
-
-<meta itemprop="keywords" content="markdown,prototype,hugo," />
-
+  <meta itemprop="name" content="Prototyping with markdown">
+  <meta itemprop="description" content="An idea to make website protoype with markdown">
+  <meta itemprop="datePublished" content="2017-04-02T22:01:15+01:00">
+  <meta itemprop="dateModified" content="2017-04-02T22:01:15+01:00">
+  <meta itemprop="wordCount" content="313">
+  <meta itemprop="keywords" content="Markdown,Prototype,Hugo">
 <div id="hero">
     <h1 itemprop="headline">  Prototyping with markdown</h1>
     
@@ -153,17 +201,15 @@
 <div id="post-box">
 <div id="post" itemprop="articleBody">
     
-    <p><img data-src="https://cldup.com/3tov0aCFh8.png" class="lazyload"></p>
-
+    <img data-src="https://cldup.com/3tov0aCFh8.png" class="lazyload">
 <p>I have been working on a large set of documentation for a prototype that will eventually make it into a product. One issue with the publishing system at my company is that it makes doing prototypes, or really anything not within the rigidly and narrowly scoped model, difficult to set up. It takes a lot of work just to get to the point where you can begin writing.</p>
-
-<p>Since time was of the essence and writing is expensive, I decided to do the prototype outside of the publishing system. I also decided to avoid using the rigid DocBook variant we use. Instead, <strong>I figured I do the prototype in Markdown using Hugo generator</strong>. It gives me reasonably ~full featured Markdown support, flexibility to work wherever I want, easy HTML~ ,nd the stack/sheet metaphor fits nicely with topic based writing.</p>
-
-<p>I wasn&rsquo;t sure how well the experiment was going to work when I started, but a few weeks in I think it is great. ~I was able to rapidly prototype fifteen topics in about ten days.~ The prototype pages look fairly close to what our actual system generates. ~I can quickly make changes to the content as needed and republish.~ ~The fact that I can work multi-platform is great. I am not chained to my desk. I can demo changes easily.~</p>
-
-<p>~The fact that I am working in text that doesn&rsquo;t have to be structured in a rigid format makes the work flow faster~. It provides flexibility for quick changes, yet also allows for topic orientation.
-For final production and long term maintenance, unstructured Markdown is not a great solution. There the benefits of the rigidity outweigh the cost. The rigidity enforces uniformity that large groups of variously skilled writers need to create and maintain content at scale.
-&gt; For small, fast projects or prototyping Markdown, with Hugo, have proven to be an excellent solution.</p>
+<p>Since time was of the essence and writing is expensive, I decided to do the prototype outside of the publishing system. I also decided to avoid using the rigid DocBook variant we use. Instead, <strong>I figured I do the prototype in Markdown using Hugo generator</strong>. It gives me reasonably <del>full featured Markdown support, flexibility to work wherever I want, easy HTML</del> ,nd the stack/sheet metaphor fits nicely with topic based writing.</p>
+<p>I wasn&rsquo;t sure how well the experiment was going to work when I started, but a few weeks in I think it is great. <del>I was able to rapidly prototype fifteen topics in about ten days.</del> The prototype pages look fairly close to what our actual system generates. <del>I can quickly make changes to the content as needed and republish.</del> <del>The fact that I can work multi-platform is great. I am not chained to my desk. I can demo changes easily.</del></p>
+<p><del>The fact that I am working in text that doesn&rsquo;t have to be structured in a rigid format makes the work flow faster</del>. It provides flexibility for quick changes, yet also allows for topic orientation.
+For final production and long term maintenance, unstructured Markdown is not a great solution. There the benefits of the rigidity outweigh the cost. The rigidity enforces uniformity that large groups of variously skilled writers need to create and maintain content at scale.</p>
+<blockquote>
+<p>For small, fast projects or prototyping Markdown, with Hugo, have proven to be an excellent solution.</p>
+</blockquote>
 
 
 </div>
@@ -203,12 +249,12 @@ For final production and long term maintenance, unstructured Markdown is not a g
     2 Apr, 2017
   </time>
   
-    in <span itemprop="articleSection"><a href="/categories/design/">design</a></span>
+    in <span itemprop="articleSection">&lt;a href=&#34;/categories/design/&#34;&gt;design&lt;/a&gt;</span>
   
   
-    and tagged <a href="/tags/hugo/">hugo</a>, <a href="/tags/markdown/">markdown</a> and <a href="/tags/prototype/">prototype</a>
+    and tagged &lt;a href=&#34;/tags/hugo/&#34;&gt;hugo&lt;/a&gt;, &lt;a href=&#34;/tags/markdown/&#34;&gt;markdown&lt;/a&gt; and &lt;a href=&#34;/tags/prototype/&#34;&gt;prototype&lt;/a&gt;
   
-  using <span itemprop="wordCount">314</span> words.
+  using <span itemprop="wordCount">313</span> words.
 </p>
 
         

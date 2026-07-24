@@ -1,6 +1,6 @@
 +++
 title = "Yongwoo Lee"
-description = "M.S/Ph.D 3rd"
+description = "M.S/Ph.D"
 weight = 360
 draft = false
 toc = true
@@ -18,7 +18,7 @@ bref = "/members/YongwooLEE.jpg"
             <ul class="member_info">
                 <li style="font-size: 18px"><b>Research Area</b>
                     <ul class="interest">
-                        <li style="margin-bottom: 5px">TBD</li>
+                        <li style="margin-bottom: 5px">Pedestrain Attribute Recognition</li>
                     </ul>
                 </li>
                 <li style="font-size: 18px"><b>E-mail</b>

@@ -1,15 +1,120 @@
 {{ define "title"}} {{ .Title}} {{end}}
 {{ define "header"}} {{ partial "header" .}} {{end}}
-
 {{ define "main" }}
 
-<div id="hero" class="wrap">
-  <h1 id="top-of-page">{{.Title }}</h1>
-</div>
+
+<span id="top-of-page" aria-hidden="true"></span>
 <div id="kube-pub">
-{{.Content}}
+
+
+<style>
+    .paper-title{
+        margin-bottom: 0;
+        color: black;
+        font-size: 17px;
+    }
+    .paper-author{
+        font-size: 16px;
+    }
+    #teleport{
+        text-decoration: none;
+        color: #3794de;
+        display: block;
+        text-align: right;
+        font-size: 19px;
+        }
+    #teleport:hover{
+        text-decoration: none;
+        font-weight: bold;
+        color: #3794de;
+        display: block;
+        text-align: right;
+        }
+    .button{
+        width: 250px;
+        }
+</style>
+
+
+
+
+<h2 id="h2-style-font-size-35px-standardization-h2"><h2 style="font-size: 35px;">Standardization</h2></h2>
+
+<p><br/></p>
+
+<p><h5 class="paper-title">AHG5: Cross-check of Samsung’s proposal on redundancy removal on InterDir syntax (JCTVC-J0312)</h5>
+<em>10th JCT-VC meeting, Stockholm(Sweden)</em>, July, 2012</p>
+
+<p><h5 class="paper-title">CE5: CAVLC coding table modification (JCTVC-G389)</h5>
+<em>7th JCT-VC meeting, Geneva(Switzerland)</em>, November, 2011</p>
+
+<p><h5 class="paper-title">Cross-verification of Qualcomm’s proposal on simplification of transform coefficient coding in CAVLC (JCTVC-F406)</h5>
+<em>6th JCT-VC meeting, Torino(Italy)</em>, July, 2011</p>
+
+<p><h5 class="paper-title">Run-mode coding improvement with table reduction in CAVLC (JCTVC-F407)</h5>
+<em>6th JCT-VC meeting, Torino(Italy)</em>, July, 2011</p>
+
+<p><h5 class="paper-title">CE5: Run and level mode coding improvement in CAVLC (JCTVC-F408)</h5>
+<em>6th JCT-VC meeting, Torino(Italy)</em>, July, 2011</p>
+
+<p><h5 class="paper-title">CE5: Crosscheck for Sharp&rsquo;s proposal(JCTVC-F390) </h5>
+<em>6th JCT-VC meeting, Torino(Italy)</em>, July, 2011</p>
+
+<p><h5 class="paper-title">Coefficient coding table improvement in LCEC (JCTVC-E446)</h5>
+<em>5th JCT-VC meeting, Geneva(Switzerland)</em>, March, 2011</p>
+
+<p><h5 class="paper-title">Cross verification result for ETRI VCE-4 proposal</h5>
+<em>ISO/IEC JTC1/SC29/WG11/ M17872, Geneva</em>, July, 2010</p>
+
+<p><h5 class="paper-title">Face Descriptor Using Nonlinear MRDF</h5>
+<em>ISO/IEC JTC1/SC29/WG11/ M9176, Awajii</em>, December, 2002</p>
+
+<p><h5 class="paper-title">Face Description Using Non-parametric Discriminant Analysys</h5>
+<em>ISO/IEC JTC1/SC29/WG11/ M9047, Shanghai</em>, October, 2002</p>
+
+<p><h5 class="paper-title">Face description using 2nd order LDA model</h5>
+*ISO/IEC JTC1/SC29/WG11/ M8570, Klagenfurtv, July, 2002</p>
+
+<p><h5 class="paper-title">Core Experiment results of the merged Shape Sequence Descriptor</h5>
+<em>ISO/IEC JTC1/SC29/WG11/ M8340, Fairfax</em>, May, 2002</p>
+
+<p><h5 class="paper-title">Experiment Results of Face Descriptor Using the Embedded HMM with the 2nd-order Block-specific</h5>
+<em>ISO/IEC JTC1/SC29/WG11/ M8328, Fairfax</em>, May, 2002</p>
+
+<p><h5 class="paper-title">Face Recognition Descriptor Using the Embedded HMM with the 2nd-order Block-specific Eigenvectors</h5>
+<em>ISO/IEC JTC1/SC29/WG11/ M7997, Jeju</em>, March, 2002</p>
+
+<p><h5 class="paper-title">Proposal of the merged Shape Descriptor and its Core Experiment result</h5>
+<em>ISO/IEC JTC1/SC29/WG11/ M8226, Jeju</em>, March, 2002</p>
+
+<p><h5 class="paper-title">Comments on VCE-1 Core Experiment for shape-sequence descriptor</h5>
+<em>ISO/IEC JTC1/SC29/WG11/ M8012, Jeju</em>, March, 2002</p>
+
+<p><h5 class="paper-title">Proposal for texture sequence descriptors for a video segment</h5>
+<em>ISO/IEC JTC1/SC29/WG11/ M7700, Pattaya</em>, December, 2001</p>
+
+<p><h5 class="paper-title">Experimental Results of Face Description Using 2nd-order PCA Mixture Model</h5>
+<em>ISO/IEC JTC1/SC29/WG11/ M7611, Pattaya</em>, December, 2001</p>
+
+<p><h5 class="paper-title">CE-1 Core Experiment Results for shape-sequence descriptor</h5>
+<em>ISO/IEC JTC1/SC29/WG11/ M7699, Pattaya</em>, December, 2001</p>
+
+<p><h5 class="paper-title">Proposal for shape-sequence descriptor for core experiment VCE1</h5>
+<em>ISO/IEC JTC1/SC29/WG11/ M7012, Singapore</em>, March, 2001</p>
+
+<p><h5 class="paper-title">Shape-Sequence Descriptors for a spatio-temporal region segment</h5>
+<em>ISO/IEC JTC1/SC29/WG11/ M6425, La Baule</em>, October, 2000</p>
+
+<p><h5 class="paper-title">Cross-check on Core Experiments CT-4 (edge histogram descriptors)</h5>
+<em>ISO/IEC JTC1/SC29/WG11/ M6143, Beijing</em>, July, 2000</p>
+
+<p><h5 class="paper-title">Cross check result of CE on CT4, Edge Histogram Descriptor</h5>
+<em>ISO/IEC JTC1/SC29/WG11/ M5978, Geneva</em>, May, 2000
+<a href="#top-of-page" id="teleport">[top]</a></p>
+
 </div>
-{{ end }} 
-{{ define "footer" }} 
-  {{ partial "footer" . }} 
+
+{{ end }}
+{{ define "footer" }}
+  {{ partial "footer" . }}
 {{ end }}

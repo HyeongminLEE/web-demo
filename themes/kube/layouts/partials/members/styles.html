@@ -1,0 +1,35 @@
+<style>
+  .professor {
+    margin: auto;
+  }
+
+  #components .item {
+    --member-card-background: #f5f7f9;
+    --member-card-hover-background: var(--site-background);
+    background-color: var(--member-card-background);
+    border-radius: 13px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(39, 82, 116, 0.12);
+    transition: background-color 0.2s linear, box-shadow 0.2s linear;
+  }
+
+  #components .item:hover {
+    background-color: var(--member-card-hover-background);
+  }
+
+  #components .item > img {
+    display: block;
+    width: 150px;
+    height: 180px;
+    margin: 0 auto;
+    object-fit: cover;
+    object-position: center;
+  }
+
+  @media (max-width: 768px) {
+    .professor {
+      margin: 0;
+      width: 100%;
+    }
+  }
+</style>
