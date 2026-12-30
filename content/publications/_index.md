@@ -439,7 +439,7 @@ title = "Publications"
       </p>
 
   <h5 class="paper-title"><a href="https://arxiv.org/pdf/2610.07958" class="title-link">DensiTok: Making Feed-Forward 3D Gaussian Splatting See More Views Than It Is Given</a></h5>
-  <div class="paper-author">Minhyeok Lee, Jungho Lee, Minseok Kang, Heeseung Choi, Ig-Jae Kim, Sangyoun Lee</div>
+  <div class="paper-author">Minhyeok Lee*, Jungho Lee*, Minseok Kang, Heeseung Choi, Ig-Jae Kim, Sangyoun Lee</div>
   <em>International Conference on Learning Representations (ICLR 2027)</em>, Dec. 2026<br />
 
   <h5 class="paper-title"><a href="https://openreview.net/pdf?id=pPyZ9BOUBW" class="title-link">What is the Event and When does it Happen?</a></h5>
