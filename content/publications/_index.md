@@ -447,7 +447,7 @@ title = "Publications"
   <em>International Conference on Learning Representations (ICLR 2027)</em>, Dec. 2026<br />
 
   <h5 class="paper-title"><a href="https://openreview.net/pdf?id=FszvpTQqwg" class="title-link">What is this Object and Where is it Going?</a></h5>
-  <div class="paper-author">Hwan Seok Lee, Inseok Jeon, Sangyoun Lee</div>
+  <div class="paper-author">Hwan Seok Lee*, Inseok Jeon*, Sangyoun Lee</div>
   <em>International Conference on Learning Representations (ICLR 2027)</em>, Dec. 2026<br />
 
       <p><br />
